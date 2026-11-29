@@ -1,6 +1,32 @@
 {
- "generated": "2026-11-27T23:59:13Z",
+ "generated": "2026-11-28T23:49:11Z",
  "incidents": [
+  {
+   "d": "2026-11-28",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-27",
+     "t": "当社サービスに対する不正アクセスによるお客様情報の漏えいについて",
+     "u": "https://pepabo.com/news/information/202611271430"
+    }
+   ],
+   "o": "GMOペパボ",
+   "oe": "GMO Pepabo, Inc.",
+   "on": "https://pepabo.com/news/information/202611271430",
+   "os": "found",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-11-28",
+     "t": "GMOペパボへの不正アクセスについてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "no"
+  },
   {
    "d": "2026-11-27",
    "ls": "none_found",
@@ -42,7 +68,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "webapp",
    "vl": [
     {
      "b": "report",
@@ -59,7 +85,7 @@
      "v": ""
     }
    ],
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "d": "2026-11-27",
@@ -76,8 +102,8 @@
     }
    ],
    "t": "leak",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "vendor_cloud",
+   "x": "yes"
   },
   {
    "d": "2026-11-27",
@@ -138,8 +164,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "vendor_cloud",
+   "x": "yes"
   },
   {
    "d": "2026-11-27",
@@ -234,7 +260,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -13705,11 +13731,6 @@
      "d": "2026-10-13",
      "t": "SpeeCAN RAIDENへの不正アクセスによる個人情報漏洩の可能性について",
      "u": "https://www.arcadia.co.jp/info/4076"
-    },
-    {
-     "d": "2026-10-13",
-     "t": "唐津市情報メール配信サービスへの不正アクセスについて",
-     "u": "https://www.city.karatsu.lg.jp/page/52939.html"
     },
     {
      "d": "2026-10-13",
