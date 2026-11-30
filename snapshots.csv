@@ -213,3 +213,4 @@ date_jst,radar,file,generated_utc,asof,sha256,bytes,source_url
 2026-11-30,waf,data/waf/2026/2026-11-30.json,2026-11-30T01:30:18Z,2026-11-30,92ce349113d7edfed5473fb9bd712964f5d0e305fa7be9cca7f696c1097fc2b3,102977,https://ba-cybersecurity.com/radar/waf/data.json
 2026-11-30,php2shell,data/php2shell/2026/2026-11-30.json,2026-11-30T02:30:38Z,2026-11-30,4b92ea6dee2770efce5190189aebfc7ff00bc4c4aaf7c05872fcda3ebc867b86,67188,https://ba-cybersecurity.com/radar/php2shell/data.json
 2026-11-30,ransomware,data/ransomware/2026/2026-11-30.json,2026-11-30T03:03:32Z,2026-11-29,5230bede999d925d194bfc98d180e1db2cb8208f4ecf9238f743a1c471c9934c,122345,https://ba-cybersecurity.com/radar/ransomware/data.json
+2026-11-30,php2shell,data/php2shell/2026/2026-11-30.json,2026-11-30T14:30:59Z,2026-11-30,67a688d26a61675db678e5e80c566a38236386db81f2a7b19e2f8396a309ebf7,67188,https://ba-cybersecurity.com/radar/php2shell/data.json
