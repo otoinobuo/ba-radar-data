@@ -1,6 +1,270 @@
 {
- "generated": "2026-11-29T23:54:35Z",
+ "generated": "2026-11-30T23:53:58Z",
  "incidents": [
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-18",
+     "t": "当社が提供するクラウドサービスへの不正アクセスに関するお知らせ",
+     "u": "https://terilogy-sw.com/wp-content/uploads/2026/11/20261118_service_info.pdf"
+    },
+    {
+     "d": "",
+     "t": "当社が提供するクラウドサービスへの不正アクセスに関するお知らせ",
+     "u": "https://terilogy-sw.com/news/information/security-incident-notice"
+    }
+   ],
+   "o": "株式会社テリロジーサービスウェア",
+   "oe": "Terilogy Service Ware",
+   "on": "https://terilogy-sw.com/wp-content/uploads/2026/11/20261118_service_info.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-01",
+     "t": "複数のパスワードリセット通知を検知したことを契機に調査 ～ テリロジーサービスウェアの「CloudTriage」に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/01/56941.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-26",
+     "t": "業務委託先への不正アクセスによる情報漏えいについて",
+     "u": "https://www.mizuhobank.co.jp/release/pdf/20261126release_jp.pdf"
+    }
+   ],
+   "o": "株式会社みずほ銀行",
+   "oe": "Mizuho Bank, Ltd.",
+   "on": "https://www.mizuhobank.co.jp/release/pdf/20261126release_jp.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-01",
+     "t": "みずほ銀行の一部顧客情報が漏えい ～ プレイド提供の「KARTE」に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "SBC Medical Group、日本国内で発生した情報セキュリティ上のインシデントについてお知らせ",
+     "u": "https://ir.sbc-holdings.com/ja/sbc-medical-group-reports-cybersecurity-incidents-in-japan"
+    },
+    {
+     "d": "",
+     "t": "SBCメディカルグループへの不正アクセス被害による個人情報流出に関するお詫びとお知らせ（第1報）",
+     "u": "https://sbc-holdings.com/ja/news/605"
+    }
+   ],
+   "o": "SBCメディカルグループ",
+   "oe": "SBC Medical Group",
+   "on": "https://ir.sbc-holdings.com/ja/sbc-medical-group-reports-cybersecurity-incidents-in-japan",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-01",
+     "t": "SBCメディカルグループに不正アクセス、顧客の情報を不正取得",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/01/56939.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "【重要】不正アクセスによる個人情報の漏えい等に関するお詫びとお知らせ（第2報）",
+     "u": "https://research-panel.jp/faq?mode=article_simple&genre_id=0&article_id=1743"
+    }
+   ],
+   "o": "リサーチパネル",
+   "oe": "Research Panel",
+   "on": "https://research-panel.jp/faq?mode=article_simple&genre_id=0&article_id=1743",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-01",
+     "t": "「リサーチパネル」に不正アクセス、退会者含む会員情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/01/56938.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-11-30",
+   "ls": "none_found",
+   "o": "大丸松坂屋",
+   "oe": "Daimaru Matsuzaka-ya Co., Ltd.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-11-30",
+     "t": "通販サイトのアドレス帳情報が外部流出 - 大丸松坂屋",
+     "u": "https://www.security-next.com/193488"
+    }
+   ],
+   "t": "leak",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-11-30",
+   "ls": "none_found",
+   "o": "CBcloud",
+   "oe": "CBcloud",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-11-30",
+     "t": "「ピックゴー」、顧客やドライバーの個人情報が流出か",
+     "u": "https://www.security-next.com/193492"
+    }
+   ],
+   "t": "leak",
+   "v": "credential",
+   "x": "yes"
+  },
+  {
+   "d": "2026-11-30",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-30",
+     "t": "当社に対するサイバー攻撃に関するお知らせ(第4報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261130588308.pdf"
+    }
+   ],
+   "o": "池上通",
+   "oe": "Ikegami Tsushinki Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261130588308.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-11-30",
+     "t": "当社に対するサイバー攻撃に関するお知らせ(第4報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261130588308.pdf"
+    }
+   ],
+   "t": "other",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-11-30",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-30",
+     "t": "当社システムへの不正アクセスによる個人情報漏えいに関する調査結果及び再発防止策について（最終報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261130588555.pdf"
+    }
+   ],
+   "o": "トレファク",
+   "oe": "Treasure Factory Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261130588555.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-11-30",
+     "t": "当社システムへの不正アクセスによる個人情報漏えいに関する調査結果及び再発防止策について（最終報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261130588555.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-11-30",
+   "ls": "none_found",
+   "o": "内閣府",
+   "oe": "Cabinet Office",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-11-30",
+     "t": "15件のMS 365アカウントに不正アクセス - 内閣府",
+     "u": "https://www.security-next.com/193490"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-11-30",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-30",
+     "t": "株式会社大丸松坂屋百貨店のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261130588278.pdf"
+    }
+   ],
+   "o": "Jフロント",
+   "oe": "J.Front Retailing Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261130588278.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-11-30",
+     "t": "株式会社大丸松坂屋百貨店のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261130588278.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-11-30",
+   "ls": "none_found",
+   "o": "NHK文化センター",
+   "oe": "NHK Culture Center",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-11-30",
+     "t": "NHK文化センターのサイトが不正アクセス被害 約121万人分の個人情報が漏えいか",
+     "u": "https://cybersecurity-jp.com/news/119120"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
   {
    "d": "2026-11-30",
    "ls": "none_found",
@@ -1412,6 +1676,12 @@
      "p": "2026-11-26",
      "t": "当社子会社が運用するinfoCMSへの不正アクセスに関するお知らせ（第2報）",
      "u": "https://www.release.tdnet.info/inbs/140120261126587182.pdf"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-11-30",
+     "t": "当社子会社が運用するinfoCMSへの不正アクセスに関するお知らせ（第3報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261130588907.pdf"
     }
    ],
    "t": "unauthorized_access",
@@ -2076,6 +2346,12 @@
      "p": "2026-11-27",
      "t": "「六花亭オンラインショップ」カード情報漏えい 不正利用 1 件確認 ～ クレカ再発行時の伝え方を案内 見舞金名目の不審な連絡にも注意喚起",
      "u": "https://scan.netsecurity.ne.jp/article/2026/11/27/56918.html"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-11-30",
+     "t": "通販サイトに不正アクセス、個人情報流出のおそれ - 六花亭",
+     "u": "https://www.security-next.com/193155"
     }
    ],
    "t": "unauthorized_access",
@@ -3021,6 +3297,12 @@
      "p": "2026-11-24",
      "t": "「Wallet Station」への不正アクセスによる個人情報漏えいに関するお詫びと緊急点検の状況について（第３報）",
      "u": "https://www.release.tdnet.info/inbs/140120261122584562.pdf"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-11-30",
+     "t": "「Wallet Station」への不正アクセスに関する緊急点検の完了および本システムの提供再開について（第５報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261130588406.pdf"
     }
    ],
    "t": "unauthorized_access",

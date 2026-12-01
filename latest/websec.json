@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-01",
+ "asof": "2026-12-01",
  "context": {
   "finance": "金融庁 金融分野サイバーセキュリティガイドライン(2024)",
   "gov": "国家サイバー統括室 対策基準ガイドライン 令和7年度版(2026改定)",
@@ -12,26 +12,26 @@
    "foreign": 85,
    "ipv6": 85,
    "n": 20,
-   "pqc": 90,
+   "pqc": 95,
    "rpki": 100,
    "sector": "官庁/Central gov"
   },
   {
-   "dnssec": 6,
-   "foreign": 84,
-   "ipv6": 29,
+   "dnssec": 7,
+   "foreign": 85,
+   "ipv6": 31,
    "n": 68,
-   "pqc": 74,
-   "rpki": 96,
+   "pqc": 75,
+   "rpki": 97,
    "sector": "金融/Finance"
   },
   {
    "dnssec": 2,
    "foreign": 72,
-   "ipv6": 11,
+   "ipv6": 18,
    "n": 61,
    "pqc": 72,
-   "rpki": 87,
+   "rpki": 85,
    "sector": "重要インフラ/Critical infra"
   },
   {
@@ -46,42 +46,42 @@
   {
    "dnssec": 1,
    "foreign": 63,
-   "ipv6": 6,
+   "ipv6": 1,
    "n": 1741,
    "pqc": null,
    "rpki": 97,
    "sector": "自治体/Municipalities"
   },
   {
-   "dnssec": 7,
-   "foreign": 29,
-   "ipv6": 7,
+   "dnssec": 5,
+   "foreign": 30,
+   "ipv6": 3,
    "n": 3000,
-   "pqc": 18,
+   "pqc": 20,
    "rpki": 63,
    "sector": "民間/Private (.co.jp)"
   },
   {
-   "dnssec": 3,
-   "foreign": 19,
-   "ipv6": 10,
+   "dnssec": 2,
+   "foreign": 20,
+   "ipv6": 6,
    "n": 892,
-   "pqc": 19,
-   "rpki": 77,
+   "pqc": 21,
+   "rpki": 78,
    "sector": "大学等/Universities"
   }
  ],
- "edition": "2026-11",
+ "edition": "2026-12",
  "gap_broad": [
   {
    "by": {
     "地方/Prefectures": 100,
-    "大学等/Universities": 77,
+    "大学等/Universities": 78,
     "官庁/Central gov": 100,
     "民間/Private (.co.jp)": 63,
     "自治体/Municipalities": 97,
-    "重要インフラ/Critical infra": 87,
-    "金融/Finance": 96
+    "重要インフラ/Critical infra": 85,
+    "金融/Finance": 97
    },
    "req": "ROA登録(経路検証)",
    "src": "総務省 RPKIガイドライン(2024・カバー70%超で必須)"
@@ -89,12 +89,12 @@
   {
    "by": {
     "地方/Prefectures": 0,
-    "大学等/Universities": 3,
+    "大学等/Universities": 2,
     "官庁/Central gov": 15,
-    "民間/Private (.co.jp)": 7,
+    "民間/Private (.co.jp)": 5,
     "自治体/Municipalities": 1,
     "重要インフラ/Critical infra": 2,
-    "金融/Finance": 6
+    "金融/Finance": 7
    },
    "req": "DNSSEC署名",
    "src": "総務省 DNSSECガイドライン(2024)"
@@ -150,13 +150,13 @@
    "src": "IPA GL"
   },
   {
-   "finance": 51,
+   "finance": 54,
    "gov": 80,
    "req": "OCSP Stapling",
    "src": "IPA GL 推奨(7.4.2)"
   }
  ],
- "generated": "2026-10-31T21:45:23Z",
+ "generated": "2026-11-30T21:50:08Z",
  "method": {
   "en": "Passive measurement of public data only (DNS, certificate transparency, routing/VRP, single TLS connection). Aggregates only; no organisation is named.",
   "ja": "公開データのみの受動観測（DNS・証明書透明性ログ・経路/VRP・TLS接続1回）。"
@@ -244,12 +244,6 @@
    "vendor": "Akamai"
   },
   {
-   "n": 38,
-   "pref": "新潟県",
-   "share": 97,
-   "vendor": "Google"
-  },
-  {
    "n": 20,
    "pref": "愛媛県",
    "share": 95,
@@ -316,6 +310,12 @@
    "vendor": "Mirai"
   },
   {
+   "n": 74,
+   "pref": "大阪府",
+   "share": 88,
+   "vendor": "J-Stream"
+  },
+  {
    "n": 59,
    "pref": "千葉県",
    "share": 86,
@@ -334,6 +334,18 @@
    "vendor": "Digital Alliance"
   },
   {
+   "n": 25,
+   "pref": "秋田県",
+   "share": 80,
+   "vendor": "Akamai"
+  },
+  {
+   "n": 59,
+   "pref": "福島県",
+   "share": 80,
+   "vendor": "Akamai"
+  },
+  {
    "n": 29,
    "pref": "三重県",
    "share": 79,
@@ -346,22 +358,10 @@
    "vendor": "Imperva"
   },
   {
-   "n": 74,
-   "pref": "大阪府",
-   "share": 77,
-   "vendor": "J-Stream"
-  },
-  {
    "n": 34,
    "pref": "群馬県",
    "share": 76,
    "vendor": "Imperva"
-  },
-  {
-   "n": 33,
-   "pref": "岩手県",
-   "share": 76,
-   "vendor": "Google"
   },
   {
    "n": 44,
@@ -376,22 +376,16 @@
    "vendor": "Cloudflare"
   },
   {
-   "n": 19,
-   "pref": "鳥取県",
+   "n": 38,
+   "pref": "新潟県",
    "share": 68,
-   "vendor": "J-Stream"
+   "vendor": "Google"
   },
   {
    "n": 31,
    "pref": "岡山県",
    "share": 68,
    "vendor": "J-Stream"
-  },
-  {
-   "n": 40,
-   "pref": "青森県",
-   "share": 68,
-   "vendor": "Google"
   },
   {
    "n": 45,
@@ -415,7 +409,7 @@
    "n": 35,
    "pref": "山形県",
    "share": 66,
-   "vendor": "Google"
+   "vendor": "Akamai"
   },
   {
    "n": 70,
@@ -424,16 +418,22 @@
    "vendor": "Imperva"
   },
   {
-   "n": 59,
-   "pref": "福島県",
-   "share": 63,
+   "n": 33,
+   "pref": "岩手県",
+   "share": 64,
    "vendor": "Google"
   },
   {
-   "n": 49,
-   "pref": "熊本県",
-   "share": 61,
-   "vendor": "Sakura"
+   "n": 19,
+   "pref": "鳥取県",
+   "share": 63,
+   "vendor": "J-Stream"
+  },
+  {
+   "n": 40,
+   "pref": "宮城県",
+   "share": 60,
+   "vendor": "Akamai"
   },
   {
    "n": 62,
@@ -443,9 +443,9 @@
   },
   {
    "n": 40,
-   "pref": "宮城県",
+   "pref": "青森県",
    "share": 58,
-   "vendor": "Google"
+   "vendor": "Akamai"
   },
   {
    "n": 30,
@@ -460,15 +460,15 @@
    "vendor": "Akamai"
   },
   {
-   "n": 25,
-   "pref": "秋田県",
-   "share": 48,
-   "vendor": "Akamai"
+   "n": 49,
+   "pref": "熊本県",
+   "share": 49,
+   "vendor": "Sakura"
   },
   {
    "n": 34,
    "pref": "高知県",
-   "share": 41,
+   "share": 44,
    "vendor": "Imperva"
   },
   {
@@ -503,37 +503,37 @@
  },
  "size_tiers": [
   {
-   "conc": 40,
+   "conc": 45,
    "foreign": 45,
-   "ipv6": 15,
+   "ipv6": 20,
    "n": 20,
    "tier": "政令市/Designated"
   },
   {
    "conc": 30,
    "foreign": 35,
-   "ipv6": 35,
+   "ipv6": 0,
    "n": 23,
    "tier": "特別区/Tokyo wards"
   },
   {
-   "conc": 76,
+   "conc": 77,
    "foreign": 60,
-   "ipv6": 6,
+   "ipv6": 1,
    "n": 772,
    "tier": "市/Cities"
   },
   {
-   "conc": 82,
-   "foreign": 66,
-   "ipv6": 4,
+   "conc": 80,
+   "foreign": 67,
+   "ipv6": 2,
    "n": 743,
    "tier": "町/Towns"
   },
   {
-   "conc": 80,
+   "conc": 79,
    "foreign": 69,
-   "ipv6": 5,
+   "ipv6": 3,
    "n": 183,
    "tier": "村/Villages"
   }
