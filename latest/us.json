@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30",
+ "asof": "2026-12-01",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -9,8 +9,79 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-01T00:49:57Z",
+ "generated": "2026-12-02T00:55:42Z",
  "incidents": [
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-01",
+   "dd": "",
+   "id": 3911,
+   "nd": "",
+   "nn": [],
+   "o": "Cook County",
+   "on": "",
+   "s": [
+    {
+     "h": "therecord.media",
+     "p": "2026-12-01",
+     "t": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+     "u": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"
+    }
+   ],
+   "sec": "government",
+   "st": "",
+   "t": "ransomware",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-07-16",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-11-30",
+   "dd": "",
+   "id": 3910,
+   "nd": "2026-11-30",
+   "nn": [
+    {
+     "d": "2026-11-30",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633583"
+    },
+    {
+     "d": "2026-11-30",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/L01%20-%20General.pdf"
+    }
+   ],
+   "o": "Ultra Clean Holdings, Inc.",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633583",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-11-30",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633583"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
   {
    "a": null,
    "bd": "2026-07-30",
@@ -999,6 +1070,18 @@
      "p": "2026-11-27",
      "t": "Microsoft removes WSUS server role in Windows Server 2028",
      "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-01",
+     "t": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-01",
+     "t": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+     "u": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
     }
    ],
    "sec": "technology",
@@ -1039,6 +1122,13 @@
      "c": "CVE-2026-118737",
      "p": "",
      "s": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
+     "v": ""
+    },
+    {
+     "b": "report",
+     "c": "",
+     "p": "GL.iNet",
+     "s": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
      "v": ""
     }
    ],
@@ -113281,21 +113371,6 @@
  "monthly": [
   {
    "hhs": 10,
-   "m": "2024-12",
-   "n": 48,
-   "pc": {
-    "hhs": 10,
-    "press": 0,
-    "sec8k": 2,
-    "stateag": 36
-   },
-   "press": 0,
-   "ransomware": 4,
-   "sec8k": 2,
-   "stateag": 36
-  },
-  {
-   "hhs": 10,
    "m": "2025-01",
    "n": 46,
    "pc": {
@@ -113627,17 +113702,32 @@
   {
    "hhs": 0,
    "m": "2026-11",
-   "n": 88,
+   "n": 89,
    "pc": {
     "hhs": 0,
     "press": 26,
     "sec8k": 0,
-    "stateag": 62
+    "stateag": 63
    },
    "press": 32,
    "ransomware": 8,
    "sec8k": 0,
-   "stateag": 62
+   "stateag": 63
+  },
+  {
+   "hhs": 0,
+   "m": "2026-12",
+   "n": 1,
+   "pc": {
+    "hhs": 0,
+    "press": 1,
+    "sec8k": 0,
+    "stateag": 0
+   },
+   "press": 1,
+   "ransomware": 1,
+   "sec8k": 0,
+   "stateag": 0
   }
  ],
  "playbooks": {
@@ -113740,17 +113830,17 @@
    },
    "both": 6,
    "ch": {
-    "ca": 62,
+    "ca": 63,
     "hhs": 0,
     "me": 0,
-    "press": 32,
+    "press": 33,
     "sec8k": 0,
-    "stateag": 62
+    "stateag": 63
    },
    "claim": 5,
-   "claim_checked": 88,
+   "claim_checked": 90,
    "ext_no": 1,
-   "ext_unknown": 79,
+   "ext_unknown": 81,
    "ext_yes": 8,
    "lag": {
     "by_ch": {
@@ -113772,25 +113862,25 @@
     "median": 84,
     "p90": 303
    },
-   "n": 88,
-   "official_only": 56,
-   "press_only": 26,
-   "prev": 115,
-   "route_unknown": 63,
+   "n": 90,
+   "official_only": 57,
+   "press_only": 27,
+   "prev": 112,
+   "route_unknown": 65,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 3,
     "email_phishing": 10,
     "misdirected": 1,
     "third_party": 6,
-    "unknown": 63,
+    "unknown": 65,
     "webapp_vuln": 4
    },
    "sectors": {
     "education": 12,
     "finance": 8,
-    "government": 7,
-    "healthcare": 26,
+    "government": 8,
+    "healthcare": 27,
     "manufacturing": 3,
     "other": 4,
     "professional_services": 7,
@@ -113799,8 +113889,8 @@
    },
    "types": {
     "bec": 5,
-    "data_breach": 75,
-    "ransomware": 8
+    "data_breach": 76,
+    "ransomware": 9
    },
    "vuln": 6,
    "vulns_top": [
@@ -113850,6 +113940,12 @@
      "c": "",
      "kev": false,
      "n": 1,
+     "p": "GL.iNet"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
      "p": "Juniper Session Smart Conductor"
     },
     {
@@ -113857,45 +113953,39 @@
      "kev": false,
      "n": 1,
      "p": "Microsoft Entra Connect Health"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Oracle PeopleSoft"
     }
    ],
-   "yoy": 70
+   "yoy": 72
   },
   "365": {
    "affected": {
     "buckets": {
      "100k": 38,
      "10k": 134,
-     "1k": 192,
+     "1k": 191,
      "1m": 16,
      "lt1k": 125
     },
-    "known": 505,
+    "known": 504,
     "max": 15000000,
-    "median": 4943,
-    "p90": 123143,
-    "sum": 82260962
+    "median": 4961,
+    "p90": 123906,
+    "sum": 82259896
    },
    "both": 10,
    "ch": {
     "ca": 581,
-    "hhs": 505,
+    "hhs": 504,
     "me": 0,
-    "press": 51,
+    "press": 52,
     "sec8k": 20,
     "stateag": 581
    },
    "claim": 8,
-   "claim_checked": 370,
+   "claim_checked": 372,
    "ext_no": 35,
-   "ext_unknown": 1003,
-   "ext_yes": 53,
+   "ext_unknown": 1004,
+   "ext_yes": 52,
    "lag": {
     "by_ch": {
      "ca": {
@@ -113927,10 +114017,10 @@
     "p90": 358
    },
    "n": 1091,
-   "official_only": 1040,
-   "press_only": 41,
-   "prev": 789,
-   "route_unknown": 814,
+   "official_only": 1039,
+   "press_only": 42,
+   "prev": 791,
+   "route_unknown": 815,
    "routes": {
     "cloud_misconfig": 4,
     "credential": 22,
@@ -113940,13 +114030,13 @@
     "misdirected": 22,
     "physical": 3,
     "third_party": 48,
-    "unknown": 814,
-    "webapp_vuln": 27
+    "unknown": 815,
+    "webapp_vuln": 26
    },
    "sectors": {
-    "education": 49,
+    "education": 48,
     "finance": 92,
-    "government": 31,
+    "government": 32,
     "healthcare": 646,
     "manufacturing": 21,
     "other": 48,
@@ -113957,8 +114047,8 @@
    "types": {
     "bec": 5,
     "data_breach": 573,
-    "intrusion": 489,
-    "ransomware": 24
+    "intrusion": 488,
+    "ransomware": 25
    },
    "vuln": 17,
    "vulns_top": [
@@ -114023,7 +114113,7 @@
      "p": "Entra Connect Health"
     }
    ],
-   "yoy": 789
+   "yoy": 791
   },
   "7": {
    "affected": {
@@ -114040,61 +114130,61 @@
     "p90": 0,
     "sum": 0
    },
-   "both": 2,
+   "both": 1,
    "ch": {
-    "ca": 12,
+    "ca": 9,
     "hhs": 0,
     "me": 0,
-    "press": 8,
+    "press": 6,
     "sec8k": 0,
-    "stateag": 12
+    "stateag": 9
    },
    "claim": 0,
-   "claim_checked": 18,
+   "claim_checked": 14,
    "ext_no": 0,
-   "ext_unknown": 18,
+   "ext_unknown": 14,
    "ext_yes": 0,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 7,
-      "median": 30,
-      "p90": 297
+      "known": 4,
+      "median": 38,
+      "p90": 152
      }
     },
     "hist": {
      "31_60": 1,
      "61_90": 0,
-     "8_30": 4,
+     "8_30": 2,
      "91_180": 0,
-     "gt180": 2,
+     "gt180": 1,
      "lt8": 0
     },
-    "known": 7,
-    "median": 30,
-    "p90": 297
+    "known": 4,
+    "median": 38,
+    "p90": 152
    },
-   "n": 18,
-   "official_only": 10,
-   "press_only": 6,
-   "prev": 17,
-   "route_unknown": 17,
+   "n": 14,
+   "official_only": 8,
+   "press_only": 5,
+   "prev": 20,
+   "route_unknown": 13,
    "routes": {
     "email_phishing": 1,
-    "unknown": 17
+    "unknown": 13
    },
    "sectors": {
-    "education": 2,
-    "finance": 5,
-    "government": 4,
-    "healthcare": 2,
+    "education": 1,
+    "finance": 3,
+    "government": 3,
+    "healthcare": 3,
     "other": 1,
-    "professional_services": 3,
+    "professional_services": 2,
     "retail": 1
    },
    "types": {
-    "data_breach": 15,
-    "ransomware": 3
+    "data_breach": 12,
+    "ransomware": 2
    },
    "vuln": 1,
    "vulns_top": [
@@ -114117,41 +114207,41 @@
      "p": "Juniper Session Smart Conductor"
     }
    ],
-   "yoy": 17
+   "yoy": 13
   },
   "90": {
    "affected": {
     "buckets": {
      "100k": 11,
-     "10k": 20,
+     "10k": 19,
      "1k": 35,
      "1m": 2,
-     "lt1k": 41
+     "lt1k": 40
     },
-    "known": 109,
+    "known": 107,
     "max": 8179772,
     "median": 2303,
-    "p90": 145712,
-    "sum": 13914179
+    "p90": 152747,
+    "sum": 13893638
    },
    "both": 10,
    "ch": {
-    "ca": 172,
-    "hhs": 109,
+    "ca": 170,
+    "hhs": 107,
     "me": 0,
-    "press": 51,
+    "press": 52,
     "sec8k": 2,
-    "stateag": 172
+    "stateag": 170
    },
    "claim": 8,
-   "claim_checked": 313,
+   "claim_checked": 310,
    "ext_no": 11,
-   "ext_unknown": 279,
-   "ext_yes": 23,
+   "ext_unknown": 277,
+   "ext_yes": 22,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 91,
+      "known": 90,
       "median": 78,
       "p90": 336
      },
@@ -114164,46 +114254,46 @@
     "hist": {
      "31_60": 20,
      "61_90": 12,
-     "8_30": 16,
+     "8_30": 15,
      "91_180": 12,
      "gt180": 31,
      "lt8": 0
     },
-    "known": 91,
+    "known": 90,
     "median": 78,
     "p90": 336
    },
-   "n": 313,
-   "official_only": 262,
-   "press_only": 41,
-   "prev": 277,
-   "route_unknown": 230,
+   "n": 310,
+   "official_only": 258,
+   "press_only": 42,
+   "prev": 280,
+   "route_unknown": 229,
    "routes": {
     "cloud_misconfig": 1,
-    "credential": 9,
-    "email_phishing": 34,
+    "credential": 8,
+    "email_phishing": 33,
     "misdirected": 10,
     "physical": 1,
     "third_party": 15,
-    "unknown": 230,
+    "unknown": 229,
     "webapp_vuln": 13
    },
    "sectors": {
-    "education": 25,
+    "education": 24,
     "finance": 26,
-    "government": 18,
-    "healthcare": 155,
+    "government": 19,
+    "healthcare": 154,
     "manufacturing": 5,
     "other": 12,
-    "professional_services": 28,
+    "professional_services": 27,
     "retail": 13,
-    "technology": 31
+    "technology": 30
    },
    "types": {
     "bec": 5,
-    "data_breach": 191,
-    "intrusion": 102,
-    "ransomware": 15
+    "data_breach": 189,
+    "intrusion": 100,
+    "ransomware": 16
    },
    "vuln": 10,
    "vulns_top": [
@@ -114259,16 +114349,16 @@
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Juniper Session Smart Conductor"
+     "p": "GL.iNet"
     },
     {
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Microsoft Entra Connect Health"
+     "p": "Juniper Session Smart Conductor"
     }
    ],
-   "yoy": 204
+   "yoy": 203
   },
   "all": {
    "affected": {
@@ -114287,17 +114377,17 @@
    },
    "both": 10,
    "ch": {
-    "ca": 1732,
+    "ca": 1733,
     "hhs": 836,
     "me": 0,
-    "press": 51,
+    "press": 52,
     "sec8k": 63,
-    "stateag": 1732
+    "stateag": 1733
    },
    "claim": 8,
-   "claim_checked": 370,
+   "claim_checked": 372,
    "ext_no": 85,
-   "ext_unknown": 2347,
+   "ext_unknown": 2349,
    "ext_yes": 158,
    "lag": {
     "by_ch": {
@@ -114329,11 +114419,11 @@
     "median": 126,
     "p90": 351
    },
-   "n": 2590,
-   "official_only": 2539,
-   "press_only": 41,
+   "n": 2592,
+   "official_only": 2540,
+   "press_only": 42,
    "prev": null,
-   "route_unknown": 1936,
+   "route_unknown": 1938,
    "routes": {
     "cloud_misconfig": 9,
     "credential": 71,
@@ -114343,14 +114433,14 @@
     "misdirected": 51,
     "physical": 7,
     "third_party": 121,
-    "unknown": 1936,
+    "unknown": 1938,
     "webapp_vuln": 78
    },
    "sectors": {
     "education": 139,
     "finance": 295,
-    "government": 76,
-    "healthcare": 1253,
+    "government": 77,
+    "healthcare": 1254,
     "manufacturing": 63,
     "other": 205,
     "professional_services": 210,
@@ -114359,9 +114449,9 @@
    },
    "types": {
     "bec": 5,
-    "data_breach": 1660,
+    "data_breach": 1661,
     "intrusion": 821,
-    "ransomware": 104
+    "ransomware": 105
    },
    "vuln": 65,
    "vulns_top": [

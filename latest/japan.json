@@ -1,6 +1,311 @@
 {
- "generated": "2026-11-30T23:53:58Z",
+ "generated": "2026-12-01T23:58:00Z",
  "incidents": [
+  {
+   "d": "2026-12-02",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-20",
+     "t": "【重要】「モスのネット注文」管理システムへの不正アクセスによるお客さま情報の漏洩に関するお知らせとお詫び",
+     "u": "https://www.mos.jp/topics/past/20261120_1"
+    }
+   ],
+   "o": "株式会社モスフードサービス",
+   "oe": "MOS Food Services, Inc.",
+   "on": "https://www.mos.jp/topics/past/20261120_1",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-02",
+     "t": "異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件漏えいの可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-02",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-22",
+     "t": "【重要】11月22日（日）に誤送信した通知に関するお詫びとお知らせ",
+     "u": "https://kabu.com/company/pressrelease/20261124_1.html"
+    }
+   ],
+   "o": "三菱UFJ eスマート証券株式会社",
+   "oe": "Mitsubishi UFJ eSmart Securities Co., Ltd.",
+   "on": "https://kabu.com/company/pressrelease/20261124_1.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-02",
+     "t": "三菱UFJ eスマート証券がメンテナンス作業中に実際の取引と異なる「約定通知」「失効通知」を誤送信",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/02/56946.html"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-02",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "当社グループが利用するマーケティング支援ツール「KARTE」への不正アクセスによるお客さまの個人情報の一部漏えいについて",
+     "u": "https://www.0101maruigroup.co.jp/nr/26_1120_1.html"
+    }
+   ],
+   "o": "株式会社エポスカード",
+   "oe": "Epos Card Co., Ltd.",
+   "on": "https://www.0101maruigroup.co.jp/nr/26_1120_1.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-02",
+     "t": "エポスカード利用者の個人情報が漏えい ～ 丸井グループが利用するマーケティング支援ツール「KARTE」に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "o": "ミツカン",
+   "oe": "Mizkan Co., Ltd.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-01",
+     "t": "コミュニティサイトで登録情報の改ざんや情報流出 - ミツカン",
+     "u": "https://www.security-next.com/193576"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "o": "厚生労働省",
+   "oe": "Ministry of Health, Labour and Welfare",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-01",
+     "t": "個人情報を含む行政文書ファイルが所在不明 - 厚労省",
+     "u": "https://www.security-next.com/193571"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "no"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "o": "佐久総合病院",
+   "oe": "Saku General Hospital",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-01",
+     "t": "患者情報含むバックアップHDDを紛失 - 佐久総合病院",
+     "u": "https://www.security-next.com/193454"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "no"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "o": "日本漢字能力検定協会",
+   "oe": "Japan Kanji Aptitude Testing Foundation",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-01",
+     "t": "日本漢字能力検定協会が不正アクセスを確認し漢検のウェブサービス一部を停止",
+     "u": "https://cybersecurity-jp.com/news/119253"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "株式会社アールビーズ RUNNETサービス一部再開のお知らせ",
+     "u": "https://runnet.jp/project/notice/pdf/1130_17_rev2.pdf"
+    },
+    {
+     "d": "",
+     "t": "株式会社アールビーズ RUNNETへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第一報）",
+     "u": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf"
+    }
+   ],
+   "o": "アールビーズ",
+   "oe": "R-bees",
+   "on": "https://runnet.jp/project/notice/pdf/1130_17_rev2.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-01",
+     "t": "アールビーズのRUNNETで不正アクセス、最大1万4,097人分の個人情報が漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/119255"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "o": "米空軍",
+   "oe": "United States Air Force",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-01",
+     "t": "米空軍のクラウド基盤「Cloud One」への不正侵入についてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/01/110744"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "IIJ「ISP向けMailSaaSソリューション」への不正アクセスについて",
+     "u": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html"
+    }
+   ],
+   "o": "IIJ",
+   "oe": "IIJ",
+   "on": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-01",
+     "t": "IIJのISP向けメール基盤に不正アクセス、最大30万9,342件の情報漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/119191"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-27",
+     "t": "大丸松坂屋百貨店 お詫びとお知らせ（2026年11月27日）",
+     "u": "https://www.daimaru-matsuzakaya.com/assets/news/news_87.pdf"
+    }
+   ],
+   "o": "大丸松坂屋百貨店",
+   "oe": "Daimaru Matsuzakaya Department Store Co., Ltd.",
+   "on": "https://www.daimaru-matsuzakaya.com/assets/news/news_87.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-01",
+     "t": "大丸松坂屋百貨店のオンラインストアで不正アクセス アドレス帳88万件超が漏えい",
+     "u": "https://cybersecurity-jp.com/news/119193"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-01",
+     "t": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ｜スマートニュース株式会社",
+     "u": "https://about.smartnews.com/ja/news/2623.html"
+    },
+    {
+     "d": "2026-11-01",
+     "t": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第2報）｜スマートニュース株式会社",
+     "u": "https://about.smartnews.com/ja/news/2629.html"
+    },
+    {
+     "d": "2026-11-01",
+     "t": "セキュリティ上の問題への対応について（続報：2026年11月1日15時時点）｜SmartNewsヘルプ",
+     "u": "https://support.smartnews.com/hc/ja/articles/63832353795993---202611115"
+    }
+   ],
+   "o": "スマートニュース",
+   "oe": "SmartNews, Inc.",
+   "on": "https://about.smartnews.com/ja/news/2623.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-01",
+     "t": "スマートニュースが不正アクセスの第2報を公表し漏えいの可能性がある情報が拡大",
+     "u": "https://cybersecurity-jp.com/news/119194"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-01",
+   "ls": "none_found",
+   "o": "厚木市立病院",
+   "oe": "Atsugi Municipal Hospital",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-01",
+     "t": "厚木市立病院の予約システムに不正アクセス、最大2,800件の個人情報漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/119192"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-01",
    "ls": "none_found",
@@ -52,6 +357,12 @@
      "p": "2026-12-01",
      "t": "みずほ銀行の一部顧客情報が漏えい ～ プレイド提供の「KARTE」に不正アクセス",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-01",
+     "t": "みずほ銀行が委託先KARTEへの不正アクセスで顧客管理番号最大33,224件の漏えいを発表",
+     "u": "https://cybersecurity-jp.com/news/119196"
     }
    ],
    "t": "unauthorized_access",
@@ -83,6 +394,12 @@
      "p": "2026-12-01",
      "t": "SBCメディカルグループに不正アクセス、顧客の情報を不正取得",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/01/56939.html"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-01",
+     "t": "SBCメディカルグループに不正アクセス、顧客約162万人の個人情報が不正取得",
+     "u": "https://cybersecurity-jp.com/news/119197"
     }
    ],
    "t": "unauthorized_access",
@@ -200,7 +517,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -244,7 +561,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -259,6 +576,12 @@
      "p": "2026-11-30",
      "t": "NHK文化センターのサイトが不正アクセス被害 約121万人分の個人情報が漏えいか",
      "u": "https://cybersecurity-jp.com/news/119120"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-01",
+     "t": "サイバー攻撃で受講者の個人情報が流出 - NHK文化センター",
+     "u": "https://www.security-next.com/193565"
     }
    ],
    "t": "unauthorized_access",
@@ -522,6 +845,12 @@
      "p": "2026-11-27",
      "t": "三井不動産の三井ショッピングパークアプリで不正アクセス約311万9千人分の会員情報漏えい",
      "u": "https://cybersecurity-jp.com/news/119097"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-01",
+     "t": "三井ショッピングパークアプリで会員情報が流出",
+     "u": "https://www.security-next.com/193159"
     }
    ],
    "t": "unauthorized_access",
@@ -5906,6 +6235,12 @@
      "p": "2026-11-11",
      "t": "ティンパンアレイに不正アクセス、延べ約120万件の会員情報が流出した可能性",
      "u": "https://scan.netsecurity.ne.jp/article/2026/11/11/56738.html"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-02",
+     "t": "同環境のブログ用ソフトの脆弱性を悪用か ～「RAGTAG Online」不正アクセスで延べ約120万件流出か",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html"
     }
    ],
    "t": "unauthorized_access",
@@ -8791,6 +9126,15 @@
    ],
    "t": "unauthorized_access",
    "v": "webapp",
+   "vl": [
+    {
+     "b": "official",
+     "c": "",
+     "p": "UpdraftPlus/UpdraftCentral",
+     "s": "https://www.tsslk.jp/news/info/security_notice_202610",
+     "v": ""
+    }
+   ],
    "x": "yes"
   },
   {
