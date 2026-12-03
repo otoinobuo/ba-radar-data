@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-01",
+ "asof": "2026-12-02",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -9,7 +9,7 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-02T00:55:42Z",
+ "generated": "2026-12-03T00:49:26Z",
  "incidents": [
   {
    "a": null,
@@ -78,7 +78,7 @@
    "sec": "healthcare",
    "st": "",
    "t": "data_breach",
-   "v": "unknown",
+   "v": "email_phishing",
    "vl": [],
    "x": "unknown"
   },
@@ -86,7 +86,8 @@
    "a": null,
    "bd": "2026-07-30",
    "ch": [
-    "ca"
+    "ca",
+    "press"
    ],
    "cl": "no",
    "d": "2026-11-30",
@@ -115,20 +116,27 @@
      "p": "2026-11-30",
      "t": "California Attorney General breach list entry",
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633493"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-02",
+     "t": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+     "u": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
     }
    ],
    "sec": "healthcare",
    "st": "",
-   "t": "data_breach",
-   "v": "unknown",
+   "t": "ransomware",
+   "v": "webapp_vuln",
    "vl": [],
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "a": null,
    "bd": "2026-11-01",
    "ch": [
-    "ca"
+    "ca",
+    "press"
    ],
    "cl": "no",
    "d": "2026-11-30",
@@ -157,12 +165,18 @@
      "p": "2026-11-30",
      "t": "California Attorney General breach list entry",
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633513"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-02",
+     "t": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+     "u": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
     }
    ],
    "sec": "finance",
    "st": "",
-   "t": "data_breach",
-   "v": "unknown",
+   "t": "ransomware",
+   "v": "email_phishing",
    "vl": [],
    "x": "unknown"
   },
@@ -233,14 +247,56 @@
      "p": "2026-11-30",
      "t": "SAT Administrator College Board Breached in AI-Assisted Attack",
      "u": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-02",
+     "t": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+     "u": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
     }
    ],
    "sec": "education",
    "st": "",
    "t": "data_breach",
-   "v": "unknown",
-   "vl": [],
-   "x": "unknown"
+   "v": "webapp_vuln",
+   "vl": [
+    {
+     "b": "report",
+     "c": "",
+     "p": "WordPress WP Rocket",
+     "s": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+     "v": ""
+    },
+    {
+     "b": "report",
+     "c": "",
+     "p": "React2Shell",
+     "s": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+     "v": ""
+    },
+    {
+     "b": "analysis",
+     "c": "",
+     "p": "MiCollab",
+     "s": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+     "v": ""
+    },
+    {
+     "b": "analysis",
+     "c": "",
+     "p": "Drupal Installer",
+     "s": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+     "v": ""
+    },
+    {
+     "b": "analysis",
+     "c": "",
+     "p": "Cacti",
+     "s": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+     "v": ""
+    }
+   ],
+   "x": "yes"
   },
   {
    "a": null,
@@ -325,7 +381,7 @@
    "ch": [
     "ca"
    ],
-   "cl": "no",
+   "cl": "yes",
    "d": "2026-11-25",
    "dd": "2026-10-09",
    "id": 3906,
@@ -936,6 +992,12 @@
      "p": "2026-11-23",
      "t": "FBI reportedly facing second data breach involving National Crime Information Center",
      "u": "https://therecord.media/fbi-cyberattack-data-breach"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-02",
+     "t": "FBI warns of scammers impersonating European venture capitalists",
+     "u": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
     }
    ],
    "sec": "government",
@@ -1082,6 +1144,12 @@
      "p": "2026-12-01",
      "t": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
      "u": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-02",
+     "t": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+     "u": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
     }
    ],
    "sec": "technology",
@@ -8330,7 +8398,7 @@
    "ch": [
     "ca"
    ],
-   "cl": "no",
+   "cl": "yes",
    "d": "2026-10-06",
    "dd": "",
    "id": 2621,
@@ -113709,8 +113777,8 @@
     "sec8k": 0,
     "stateag": 63
    },
-   "press": 32,
-   "ransomware": 8,
+   "press": 34,
+   "ransomware": 10,
    "sec8k": 0,
    "stateag": 63
   },
@@ -113828,24 +113896,24 @@
     "p90": 0,
     "sum": 0
    },
-   "both": 6,
+   "both": 7,
    "ch": {
-    "ca": 63,
+    "ca": 60,
     "hhs": 0,
     "me": 0,
-    "press": 33,
+    "press": 30,
     "sec8k": 0,
-    "stateag": 63
+    "stateag": 60
    },
-   "claim": 5,
-   "claim_checked": 90,
+   "claim": 6,
+   "claim_checked": 83,
    "ext_no": 1,
-   "ext_unknown": 81,
+   "ext_unknown": 74,
    "ext_yes": 8,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 34,
+      "known": 32,
       "median": 84,
       "p90": 303
      }
@@ -113853,64 +113921,58 @@
     "hist": {
      "31_60": 4,
      "61_90": 4,
-     "8_30": 10,
+     "8_30": 9,
      "91_180": 4,
-     "gt180": 12,
+     "gt180": 11,
      "lt8": 0
     },
-    "known": 34,
+    "known": 32,
     "median": 84,
     "p90": 303
    },
-   "n": 90,
-   "official_only": 57,
-   "press_only": 27,
-   "prev": 112,
-   "route_unknown": 65,
+   "n": 83,
+   "official_only": 53,
+   "press_only": 23,
+   "prev": 118,
+   "route_unknown": 57,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 3,
-    "email_phishing": 10,
+    "email_phishing": 12,
     "misdirected": 1,
-    "third_party": 6,
-    "unknown": 65,
+    "third_party": 5,
+    "unknown": 57,
     "webapp_vuln": 4
    },
    "sectors": {
-    "education": 12,
+    "education": 11,
     "finance": 8,
     "government": 8,
-    "healthcare": 27,
+    "healthcare": 25,
     "manufacturing": 3,
     "other": 4,
     "professional_services": 7,
-    "retail": 6,
-    "technology": 15
+    "retail": 4,
+    "technology": 13
    },
    "types": {
     "bec": 5,
-    "data_breach": 76,
-    "ransomware": 9
+    "data_breach": 67,
+    "ransomware": 11
    },
-   "vuln": 6,
+   "vuln": 5,
    "vulns_top": [
     {
      "c": "",
      "kev": false,
-     "n": 1,
-     "p": "Azure API Management"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
+     "n": 2,
      "p": "Cacti"
     },
     {
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Cisco SD-WAN"
+     "p": "Azure API Management"
     },
     {
      "c": "",
@@ -113922,19 +113984,13 @@
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Drupal Commerce Core"
+     "p": "Drupal Installer"
     },
     {
      "c": "",
      "kev": false,
      "n": 1,
      "p": "Entra Connect Health"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "File Manager"
     },
     {
      "c": "",
@@ -113952,44 +114008,56 @@
      "c": "",
      "kev": false,
      "n": 1,
+     "p": "MiCollab"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
      "p": "Microsoft Entra Connect Health"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "Oracle PeopleSoft"
     }
    ],
-   "yoy": 72
+   "yoy": 76
   },
   "365": {
    "affected": {
     "buckets": {
      "100k": 38,
-     "10k": 134,
+     "10k": 133,
      "1k": 191,
      "1m": 16,
-     "lt1k": 125
+     "lt1k": 124
     },
-    "known": 504,
+    "known": 502,
     "max": 15000000,
     "median": 4961,
-    "p90": 123906,
-    "sum": 82259896
+    "p90": 125433,
+    "sum": 82185676
    },
-   "both": 10,
+   "both": 12,
    "ch": {
-    "ca": 581,
-    "hhs": 504,
+    "ca": 579,
+    "hhs": 502,
     "me": 0,
-    "press": 52,
+    "press": 54,
     "sec8k": 20,
-    "stateag": 581
+    "stateag": 579
    },
-   "claim": 8,
+   "claim": 10,
    "claim_checked": 372,
    "ext_no": 35,
-   "ext_unknown": 1004,
-   "ext_yes": 52,
+   "ext_unknown": 998,
+   "ext_yes": 54,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 294,
+      "known": 293,
       "median": 106,
       "p90": 358
      },
@@ -114008,49 +114076,49 @@
      "31_60": 59,
      "61_90": 39,
      "8_30": 33,
-     "91_180": 66,
+     "91_180": 65,
      "gt180": 94,
      "lt8": 3
     },
-    "known": 294,
+    "known": 293,
     "median": 106,
     "p90": 358
    },
-   "n": 1091,
-   "official_only": 1039,
+   "n": 1087,
+   "official_only": 1033,
    "press_only": 42,
-   "prev": 791,
-   "route_unknown": 815,
+   "prev": 792,
+   "route_unknown": 807,
    "routes": {
     "cloud_misconfig": 4,
     "credential": 22,
     "device": 1,
-    "email_phishing": 141,
+    "email_phishing": 143,
     "insider": 9,
     "misdirected": 22,
     "physical": 3,
     "third_party": 48,
-    "unknown": 815,
-    "webapp_vuln": 26
+    "unknown": 807,
+    "webapp_vuln": 28
    },
    "sectors": {
     "education": 48,
     "finance": 92,
     "government": 32,
-    "healthcare": 646,
+    "healthcare": 644,
     "manufacturing": 21,
-    "other": 48,
+    "other": 47,
     "professional_services": 80,
     "retail": 37,
-    "technology": 87
+    "technology": 86
    },
    "types": {
     "bec": 5,
-    "data_breach": 573,
-    "intrusion": 488,
-    "ransomware": 25
+    "data_breach": 569,
+    "intrusion": 486,
+    "ransomware": 27
    },
-   "vuln": 17,
+   "vuln": 18,
    "vulns_top": [
     {
      "c": "",
@@ -114068,6 +114136,12 @@
      "c": "",
      "kev": false,
      "n": 2,
+     "p": "Cacti"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 2,
      "p": "Oracle PeopleSoft"
     },
     {
@@ -114075,12 +114149,6 @@
      "kev": false,
      "n": 1,
      "p": "Azure API Management"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Cacti"
     },
     {
      "c": "",
@@ -114104,16 +114172,16 @@
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "E-Business Suite"
+     "p": "Drupal Installer"
     },
     {
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Entra Connect Health"
+     "p": "E-Business Suite"
     }
    ],
-   "yoy": 791
+   "yoy": 792
   },
   "7": {
    "affected": {
@@ -114130,61 +114198,59 @@
     "p90": 0,
     "sum": 0
    },
-   "both": 1,
+   "both": 2,
    "ch": {
-    "ca": 9,
+    "ca": 4,
     "hhs": 0,
     "me": 0,
     "press": 6,
     "sec8k": 0,
-    "stateag": 9
+    "stateag": 4
    },
    "claim": 0,
-   "claim_checked": 14,
+   "claim_checked": 8,
    "ext_no": 0,
-   "ext_unknown": 14,
-   "ext_yes": 0,
+   "ext_unknown": 6,
+   "ext_yes": 2,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 4,
-      "median": 38,
-      "p90": 152
+      "known": 1,
+      "median": 30,
+      "p90": 30
      }
     },
     "hist": {
-     "31_60": 1,
+     "31_60": 0,
      "61_90": 0,
-     "8_30": 2,
+     "8_30": 1,
      "91_180": 0,
-     "gt180": 1,
+     "gt180": 0,
      "lt8": 0
     },
-    "known": 4,
-    "median": 38,
-    "p90": 152
+    "known": 1,
+    "median": 30,
+    "p90": 30
    },
-   "n": 14,
-   "official_only": 8,
-   "press_only": 5,
-   "prev": 20,
-   "route_unknown": 13,
+   "n": 8,
+   "official_only": 2,
+   "press_only": 4,
+   "prev": 22,
+   "route_unknown": 4,
    "routes": {
-    "email_phishing": 1,
-    "unknown": 13
+    "email_phishing": 2,
+    "unknown": 4,
+    "webapp_vuln": 2
    },
    "sectors": {
     "education": 1,
-    "finance": 3,
+    "finance": 2,
     "government": 3,
-    "healthcare": 3,
-    "other": 1,
-    "professional_services": 2,
-    "retail": 1
+    "healthcare": 2
    },
    "types": {
-    "data_breach": 12,
-    "ransomware": 2
+    "data_breach": 5,
+    "ransomware": 3
    },
    "vuln": 1,
    "vulns_top": [
@@ -114198,46 +114264,58 @@
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Defunct Idunno AntiCsrf Library"
+     "p": "Drupal Installer"
     },
     {
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Juniper Session Smart Conductor"
+     "p": "MiCollab"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "React2Shell"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "WordPress WP Rocket"
     }
    ],
-   "yoy": 13
+   "yoy": 15
   },
   "90": {
    "affected": {
     "buckets": {
      "100k": 11,
      "10k": 19,
-     "1k": 35,
+     "1k": 34,
      "1m": 2,
      "lt1k": 40
     },
-    "known": 107,
+    "known": 106,
     "max": 8179772,
-    "median": 2303,
-    "p90": 152747,
-    "sum": 13893638
+    "median": 2236,
+    "p90": 156265,
+    "sum": 13891093
    },
-   "both": 10,
+   "both": 12,
    "ch": {
     "ca": 170,
-    "hhs": 107,
+    "hhs": 106,
     "me": 0,
-    "press": 52,
+    "press": 54,
     "sec8k": 2,
     "stateag": 170
    },
-   "claim": 8,
-   "claim_checked": 310,
+   "claim": 10,
+   "claim_checked": 309,
    "ext_no": 11,
-   "ext_unknown": 277,
-   "ext_yes": 22,
+   "ext_unknown": 274,
+   "ext_yes": 24,
    "lag": {
     "by_ch": {
      "ca": {
@@ -114263,26 +114341,26 @@
     "median": 78,
     "p90": 336
    },
-   "n": 310,
-   "official_only": 258,
+   "n": 309,
+   "official_only": 255,
    "press_only": 42,
-   "prev": 280,
-   "route_unknown": 229,
+   "prev": 269,
+   "route_unknown": 224,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 8,
-    "email_phishing": 33,
+    "email_phishing": 35,
     "misdirected": 10,
     "physical": 1,
     "third_party": 15,
-    "unknown": 229,
-    "webapp_vuln": 13
+    "unknown": 224,
+    "webapp_vuln": 15
    },
    "sectors": {
     "education": 24,
     "finance": 26,
     "government": 19,
-    "healthcare": 154,
+    "healthcare": 153,
     "manufacturing": 5,
     "other": 12,
     "professional_services": 27,
@@ -114291,11 +114369,11 @@
    },
    "types": {
     "bec": 5,
-    "data_breach": 189,
-    "intrusion": 100,
-    "ransomware": 16
+    "data_breach": 187,
+    "intrusion": 99,
+    "ransomware": 18
    },
-   "vuln": 10,
+   "vuln": 11,
    "vulns_top": [
     {
      "c": "",
@@ -114306,14 +114384,14 @@
     {
      "c": "",
      "kev": false,
-     "n": 1,
-     "p": "Azure API Management"
+     "n": 2,
+     "p": "Cacti"
     },
     {
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Cacti"
+     "p": "Azure API Management"
     },
     {
      "c": "",
@@ -114337,6 +114415,12 @@
      "c": "",
      "kev": false,
      "n": 1,
+     "p": "Drupal Installer"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
      "p": "Entra Connect Health"
     },
     {
@@ -114350,12 +114434,6 @@
      "kev": false,
      "n": 1,
      "p": "GL.iNet"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Juniper Session Smart Conductor"
     }
    ],
    "yoy": 203
@@ -114375,20 +114453,20 @@
     "p90": 143906,
     "sum": 198644084
    },
-   "both": 10,
+   "both": 12,
    "ch": {
     "ca": 1733,
     "hhs": 836,
     "me": 0,
-    "press": 52,
+    "press": 54,
     "sec8k": 63,
     "stateag": 1733
    },
-   "claim": 8,
+   "claim": 10,
    "claim_checked": 372,
    "ext_no": 85,
-   "ext_unknown": 2349,
-   "ext_yes": 158,
+   "ext_unknown": 2347,
+   "ext_yes": 160,
    "lag": {
     "by_ch": {
      "ca": {
@@ -114420,21 +114498,21 @@
     "p90": 351
    },
    "n": 2592,
-   "official_only": 2540,
+   "official_only": 2538,
    "press_only": 42,
    "prev": null,
-   "route_unknown": 1938,
+   "route_unknown": 1934,
    "routes": {
     "cloud_misconfig": 9,
     "credential": 71,
     "device": 8,
-    "email_phishing": 290,
+    "email_phishing": 292,
     "insider": 19,
     "misdirected": 51,
     "physical": 7,
     "third_party": 121,
-    "unknown": 1938,
-    "webapp_vuln": 78
+    "unknown": 1934,
+    "webapp_vuln": 80
    },
    "sectors": {
     "education": 139,
@@ -114449,11 +114527,11 @@
    },
    "types": {
     "bec": 5,
-    "data_breach": 1661,
+    "data_breach": 1659,
     "intrusion": 821,
-    "ransomware": 105
+    "ransomware": 107
    },
-   "vuln": 65,
+   "vuln": 66,
    "vulns_top": [
     {
      "c": "",
@@ -114489,6 +114567,12 @@
      "c": "",
      "kev": false,
      "n": 2,
+     "p": "Cacti"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 2,
      "p": "Online Flow"
     },
     {
@@ -114508,12 +114592,6 @@
      "kev": false,
      "n": 1,
      "p": "Adobe Commerce"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Azure API Management"
     }
    ],
    "yoy": null

@@ -1,6 +1,151 @@
 {
- "generated": "2026-12-01T23:58:00Z",
+ "generated": "2026-12-02T23:53:14Z",
  "incidents": [
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-20",
+     "t": "サーバご登録情報の流出の可能性に関するお詫びとお知らせ",
+     "u": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf"
+    }
+   ],
+   "o": "Dynabook",
+   "oe": "Dynabook",
+   "on": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-03",
+     "t": "Dynabook「保守パック Web」に不正アクセス、契約企業など約23万件の担当者情報・パスワードが漏えいした可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "【お知らせ】エコ・アクション・ポイントにおける不正アクセス及び個人情報漏えいの可能性に関するご報告とお詫び",
+     "u": "https://www.tm-erde.co.jp/2026/11/24/3533"
+    },
+    {
+     "d": "",
+     "t": "【お知らせ】エコ・アクション・ポイントサービス緊急停止のお知らせ",
+     "u": "https://www.tm-erde.co.jp/2026/11/16/3513"
+    }
+   ],
+   "o": "ティーエムエルデ株式会社",
+   "oe": "TM Erde",
+   "on": "https://www.tm-erde.co.jp/2026/11/24/3533",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-03",
+     "t": "「エコ・アクション・ポイント」に不正アクセス、最大9.8万人の会員情報が漏えいした可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/03/56956.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "unchecked",
+   "nn": [
+    {
+     "d": "",
+     "t": "【重要】メール誤送信による個人情報漏えいに関するお詫びとご報告",
+     "u": "https://usen-networks.co.jp/news/pkobo_news/upload/104-0link_file.pdf"
+    }
+   ],
+   "o": "株式会社USEN NETWORKS",
+   "oe": "USEN NETWORKS",
+   "on": "https://usen-networks.co.jp/news/pkobo_news/upload/104-0link_file.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-03",
+     "t": "USEN NETWORKSでメール誤送信、顧客情報を含むファイルを添付（リンク送信）",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/03/56955.html"
+    }
+   ],
+   "t": "leak",
+   "v": "email",
+   "x": "no"
+  },
+  {
+   "d": "2026-12-02",
+   "ls": "none_found",
+   "o": "MBS",
+   "oe": "MBS",
+   "os": "not_found",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-02",
+     "t": "映像素材の受渡システムが侵害、個人情報流出か - MBS",
+     "u": "https://www.security-next.com/193632"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-02",
+   "ls": "none_found",
+   "o": "カナダ外務省",
+   "oe": "Global Affairs Canada",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-02",
+     "t": "カナダ外務省の輸出管理システム「NEXCOL」へのサイバー攻撃についてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/02/190721"
+    }
+   ],
+   "t": "other",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-02",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-01",
+     "t": "当社サービスへの不正アクセスによる個人情報の漏洩に関するお詫びとお知らせ",
+     "u": "https://medicalnote.co.jp/posts/klyniEA8"
+    }
+   ],
+   "o": "メディカルノート",
+   "oe": "Medical Note",
+   "on": "https://medicalnote.co.jp/posts/klyniEA8",
+   "os": "found",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-02",
+     "t": "メディカルノートへの不正アクセスについてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "yes"
+  },
   {
    "d": "2026-12-02",
    "ls": "none_found",
@@ -51,7 +196,7 @@
    ],
    "t": "leak",
    "v": "unknown",
-   "x": "unknown"
+   "x": "no"
   },
   {
    "d": "2026-12-02",
@@ -145,11 +290,17 @@
      "p": "2026-12-01",
      "t": "日本漢字能力検定協会が不正アクセスを確認し漢検のウェブサービス一部を停止",
      "u": "https://cybersecurity-jp.com/news/119253"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-02",
+     "t": "漢検ウェブサービスにサイバー攻撃 - 複数サービスを停止",
+     "u": "https://www.security-next.com/193641"
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-01",
@@ -179,8 +330,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-01",
@@ -197,8 +348,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "vendor_cloud",
+   "x": "yes"
   },
   {
    "d": "2026-12-01",
@@ -5599,6 +5750,12 @@
      "p": "2026-11-12",
      "t": "ステップゴルフで不正アクセス、会員ら約11万4,000件の個人情報が漏えいした可能性が高い",
      "u": "https://cybersecurity-jp.com/news/118313"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-02",
+     "t": "業務システムや予約システムに不正アクセス - インドアゴルフスクール",
+     "u": "https://www.security-next.com/192749"
     }
    ],
    "t": "unauthorized_access",

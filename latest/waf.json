@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-02",
+ "asof": "2026-12-03",
  "coverage": {
-  "any": 22,
-  "kev90": 116,
+  "any": 23,
+  "kev90": 115,
   "per_vendor": {
    "akamai": 0,
    "aws": 2,
    "azure": 0,
-   "cloudflare": 15,
+   "cloudflare": 16,
    "crowdsec": 14,
    "crs": 1,
    "gcp": 1,
@@ -334,7 +334,11 @@
      "akamai": null,
      "aws": null,
      "azure": null,
-     "cloudflare": null,
+     "cloudflare": {
+      "d": "2026-12-01",
+      "t": "WAF - WAF Release - Scheduled changes for 2026-12-08",
+      "u": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/"
+     },
      "crowdsec": null,
      "crs": null,
      "gcp": null,
@@ -2236,24 +2240,6 @@
     "src": "kev"
    },
    {
-    "added": "2026-09-04",
-    "c": "CVE-2026-85046",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Google Chromium V8",
-    "src": "kev"
-   },
-   {
     "added": "",
     "c": "CVE-2026-72898",
     "cov": {
@@ -2490,12 +2476,12 @@
     "src": "radar"
    }
   ],
-  "targets": 126
+  "targets": 125
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-02T01:30:19Z",
+ "generated": "2026-12-03T01:30:19Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -2639,13 +2625,26 @@
   }
  ],
  "totals": {
-  "items_all": 429,
+  "items_all": 430,
   "n30": 46,
-  "n90": 120,
+  "n90": 121,
   "since": "2022-02-01",
   "vendors30": 8
  },
  "updates": [
+  {
+   "cve": [
+    "CVE-2018-14774",
+    "CVE-2026-119347",
+    "CVE-2026-103849"
+   ],
+   "d": "2026-12-01",
+   "k": "rules_update",
+   "t": "WAF - WAF Release - 2026-12-01",
+   "u": "https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/",
+   "v": "cloudflare",
+   "ver": "2026-12-01"
+  },
   {
    "cve": [],
    "d": "2026-12-01",
@@ -2663,6 +2662,18 @@
    "u": "https://github.com/crowdsecurity/hub/commit/52af0963511519f005ee4b801a872c8fd4b44da5",
    "v": "crowdsec",
    "ver": ""
+  },
+  {
+   "cve": [
+    "CVE-2026-131914",
+    "CVE-2026-21589"
+   ],
+   "d": "2026-12-01",
+   "k": "rules_update",
+   "t": "WAF - WAF Release - Scheduled changes for 2026-12-08",
+   "u": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/",
+   "v": "cloudflare",
+   "ver": "scheduled 2026-12-08"
   },
   {
    "cve": [],
@@ -2713,17 +2724,6 @@
    "u": "https://developers.cloudflare.com/changelog/post/2026-11-24-ai-security-prompt-logging/",
    "v": "cloudflare",
    "ver": ""
-  },
-  {
-   "cve": [
-    "CVE-2026-103849"
-   ],
-   "d": "2026-11-24",
-   "k": "rules_update",
-   "t": "WAF - WAF Release - Scheduled changes for 2026-12-01",
-   "u": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/",
-   "v": "cloudflare",
-   "ver": "scheduled 2026-12-01"
   },
   {
    "cve": [],
@@ -4040,14 +4040,14 @@
     "release",
     "rules_update"
    ],
-   "last": "2026-11-24",
-   "lt": "WAF - WAF Emergency Release - 2026-11-24",
-   "lu": "https://developers.cloudflare.com/changelog/post/2026-11-24-emergency-waf-release/",
+   "last": "2026-12-01",
+   "lt": "WAF - WAF Release - 2026-12-01",
+   "lu": "https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/",
    "n30": 14,
-   "n90": 43,
+   "n90": 44,
    "name": "Cloudflare",
    "v": "cloudflare",
-   "ver": ""
+   "ver": "2026-12-01"
   },
   {
    "gap": 10,
