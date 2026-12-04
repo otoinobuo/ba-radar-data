@@ -1,6 +1,326 @@
 {
- "generated": "2026-12-02T23:53:14Z",
+ "generated": "2026-12-03T23:58:07Z",
  "incidents": [
+  {
+   "d": "2026-12-04",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "当社提供サービス「marble ASP」への不正アクセスによる個人情報流出の可能性に関するお知らせとお詫び",
+     "u": "https://contents.xj-storage.jp/xcontents/AS80446/857917bf/ec2b/4666/9449/d2d47d080f50/140120261202590768.pdf"
+    }
+   ],
+   "o": "株式会社イード",
+   "oe": "IID, Inc.",
+   "on": "https://contents.xj-storage.jp/xcontents/AS80446/857917bf/ec2b/4666/9449/d2d47d080f50/140120261202590768.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-04",
+     "t": "イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "vl": [
+    {
+     "b": "report",
+     "c": "",
+     "p": "marble ASP",
+     "s": "https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html",
+     "v": ""
+    }
+   ],
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-04",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-27",
+     "t": "amwayliveにおける一部会員アカウントへの不正アクセスについて",
+     "u": "https://www.amway.co.jp/news/detail/news20261127_1.html"
+    }
+   ],
+   "o": "日本アムウェイ合同会社",
+   "oe": "Amway Japan G.K.",
+   "on": "https://www.amway.co.jp/news/detail/news20261127_1.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-04",
+     "t": "日本アムウェイ会員向けサイト「amwaylive」に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/04/56974.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-04",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-24",
+     "t": "当院ホームページへの不正アクセスによる個人情報の漏えいについて（お詫びとお知らせ）",
+     "u": "https://www.kyoritsu-biyo.com/news/20261124"
+    }
+   ],
+   "o": "共立美容外科",
+   "oe": "Kyoritsu Cosmetic Surgery",
+   "on": "https://www.kyoritsu-biyo.com/news/20261124",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-04",
+     "t": "共立美容外科ホームページに不正アクセス、問い合わせ・予約フォームから連絡した2,736名の個人情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/04/56973.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-04",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "国富町防災・防犯情報メールサービスにおけるメールアドレス等の漏えいの可能性に係るお知らせ",
+     "u": "https://www.town.kunitomi.miyazaki.jp/main/disaster/page002556.html"
+    },
+    {
+     "d": "",
+     "t": "国富町防災・防犯メールサービスの再開について",
+     "u": "https://www.town.kunitomi.miyazaki.jp/main/disaster/page002577.html"
+    }
+   ],
+   "o": "宮崎県国富町",
+   "oe": "Kunitomi Town, Miyazaki Prefecture",
+   "on": "https://www.town.kunitomi.miyazaki.jp/main/disaster/page002556.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-04",
+     "t": "NECネッツエスアイ委託先が運用する「SpeeCAN RAIDEN」への不正アクセス、漏えい調査・安全確認経て宮崎県国富町で再開へ",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/04/56972.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "o": "安楽亭",
+   "oe": "Anrakutei Co., Ltd.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-03",
+     "t": "飲食チェーンの顧客や従業員の個人情報流出 - 安楽亭",
+     "u": "https://www.security-next.com/193696"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "o": "福井県",
+   "oe": "Fukui Prefecture",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-03",
+     "t": "就職支援サイトで個人情報が閲覧可能に - 福井県",
+     "u": "https://www.security-next.com/193495"
+    }
+   ],
+   "t": "leak",
+   "v": "cloud_misconfig",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "o": "テレビ東京",
+   "oe": "TV Tokyo Corporation",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-03",
+     "t": "テレビ東京の委託先KARTEで不正アクセス、会員情報最大62万件余が漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/119276"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-02",
+     "t": "NHK「京都銀行で顧客情報漏えい 本人確認書類の画像データも」",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261202de85294"
+    }
+   ],
+   "o": "京都銀行",
+   "oe": "The Kyoto Bank, Ltd.",
+   "on": "https://news.web.nhk/newsweb/na/nd-20261202de85294",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-03",
+     "t": "京都銀行のローン申込システムに不正アクセス NTTデータ提供分で1万638人の情報漏えい",
+     "u": "https://cybersecurity-jp.com/news/119275"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "o": "ラクスル",
+   "oe": "Raksul Inc.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-03",
+     "t": "ラクスルがKARTE不正アクセスで延べ約511万件の情報漏えいの可能性と発表",
+     "u": "https://cybersecurity-jp.com/news/119274"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "o": "富国生命保険",
+   "oe": "Fukoku Life Insurance",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-03",
+     "t": "富国生命のマイページに不正アクセス、最大約52万人分の契約者情報が漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/119273"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-01",
+     "t": "ツムラ（公式サイト・ニュース一覧）",
+     "u": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html"
+    }
+   ],
+   "o": "ツムラ",
+   "oe": "Tsumura & Co.",
+   "on": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-03",
+     "t": "ツムラの医療関係者向けサイトで利用者ID5万件余が漏えいのおそれ　外部サービス不正アクセス",
+     "u": "https://cybersecurity-jp.com/news/119277"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "o": "日本台湾交流協会",
+   "oe": "Interchange Association, Japan",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-03",
+     "t": "日本台湾交流協会のサイトに不正アクセス パスポート番号を含む約5万件が漏えい",
+     "u": "https://cybersecurity-jp.com/news/119278"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "o": "東急レクリエーション",
+   "oe": "Tokyu Recreation Co., Ltd.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-03",
+     "t": "109シネマズ運営の東急レクリエーションが不正アクセスの可能性を公表しオンライン販売停止",
+     "u": "https://cybersecurity-jp.com/news/119279"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-03",
+     "t": "「109シネマズ」で個人情報流出か - チケット販売にも影響",
+     "u": "https://www.security-next.com/193709"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-03",
+   "ls": "none_found",
+   "o": "ビューカード",
+   "oe": "View Card",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-03",
+     "t": "ビューカードの会員サイトに不正アクセス、氏名や住所など4,838件の個人情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/119272"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "yes"
+  },
   {
    "d": "2026-12-03",
    "ls": "none_found",
@@ -2678,15 +2998,29 @@
   {
    "d": "2026-11-20",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-12",
+     "t": "不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ",
+     "u": "https://www.usmh.co.jp/wp-content/uploads/2026/11/us_20261112.pdf"
+    }
+   ],
    "o": "ユナイテッド・スーパーマーケット・ホールディングス",
    "oe": "United Super Markets Holdings Inc.",
-   "os": "candidate",
+   "on": "https://www.usmh.co.jp/wp-content/uploads/2026/11/us_20261112.pdf",
+   "os": "found",
    "s": [
     {
      "h": "security-next.com",
      "p": "2026-11-20",
      "t": "買い物アプリのシステムに侵害、内部に個人情報 - USMH",
      "u": "https://www.security-next.com/192800"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-04",
+     "t": "U.S.M.Hの買い物アプリ「Scan＆Go ignica」に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/04/56971.html"
     }
    ],
    "t": "unauthorized_access",
@@ -8989,6 +9323,12 @@
      "p": "2026-11-16",
      "t": "プレステージ・インターナショナルグループの業務システムに不正アクセス、最大約550万件の顧客の個人情報が持ち出されたことを確認",
      "u": "https://scan.netsecurity.ne.jp/article/2026/11/16/56786.html"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-03",
+     "t": "不正アクセスで受託業務の個人情報が流出 - プレステージ関連会社",
+     "u": "https://www.security-next.com/192755"
     }
    ],
    "t": "unauthorized_access",
