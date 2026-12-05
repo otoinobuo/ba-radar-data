@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-04",
+ "asof": "2026-12-05",
  "coverage": {
   "any": 23,
-  "kev90": 116,
+  "kev90": 119,
   "per_vendor": {
    "akamai": 0,
    "aws": 2,
@@ -17,6 +17,60 @@
   "radar_obs": 14,
   "radar_only": 10,
   "rows": [
+   {
+    "added": "2026-12-04",
+    "c": "CVE-2026-80326",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Ping Identity PingIDM",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-04",
+    "c": "CVE-2026-80325",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Ping Identity PingIDM",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-04",
+    "c": "CVE-2026-139934",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Microsoft Azure API Management (APIM)",
+    "src": "kev"
+   },
    {
     "added": "2026-12-03",
     "c": "CVE-2026-87887",
@@ -2494,12 +2548,12 @@
     "src": "radar"
    }
   ],
-  "targets": 126
+  "targets": 129
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-04T01:30:20Z",
+ "generated": "2026-12-05T01:30:15Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
