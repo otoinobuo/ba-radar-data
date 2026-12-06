@@ -1,6 +1,146 @@
 {
- "generated": "2026-12-04T23:57:01Z",
+ "generated": "2026-12-05T23:54:59Z",
  "incidents": [
+  {
+   "d": "2026-12-05",
+   "ls": "none_found",
+   "o": "熊本県主催イベント申込者48人分",
+   "oe": "Kumamoto Prefecture",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-05",
+     "t": "熊本県主催イベント申込者48人分の個人情報漏えいの恐れ teketへの不正アクセスが原因",
+     "u": "https://cybersecurity-jp.com/news/119851"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-05",
+   "ls": "none_found",
+   "o": "パーク24",
+   "oe": "Park24 Co., Ltd.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-05",
+     "t": "MM総研が漏えい動向調査を発表し10月末までの事案は661件で過去5年最多",
+     "u": "https://cybersecurity-jp.com/news/119857"
+    }
+   ],
+   "t": "leak",
+   "v": "credential",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-05",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "オートバックスセブン 公式サイト（新着情報）",
+     "u": "https://www.autobacs.co.jp/ja/index.html"
+    }
+   ],
+   "o": "オートバックスセブン",
+   "oe": "Autobacs Seven Co., Ltd.",
+   "on": "https://www.autobacs.co.jp/ja/index.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-05",
+     "t": "オートバックスセブンのECサイトに不正アクセス、会員最大3万8,510件が漏えいの恐れ",
+     "u": "https://cybersecurity-jp.com/news/119847"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-05",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-17",
+     "t": "ベアーズ（11月17日のお知らせ）",
+     "u": "https://www.happy-bears.com/news/detail35884"
+    }
+   ],
+   "o": "ベアーズ",
+   "oe": "Bears",
+   "on": "https://www.happy-bears.com/news/detail35884",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-05",
+     "t": "ベアーズが不正アクセスで顧客と従業員18万3,886人分の個人情報漏えいを発表",
+     "u": "https://cybersecurity-jp.com/news/119412"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-05",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "大阪ガス 当社システムへの不正アクセスについて",
+     "u": "https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html"
+    }
+   ],
+   "o": "大阪ガス",
+   "oe": "Osaka Gas Co., Ltd.",
+   "on": "https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-05",
+     "t": "大阪ガスが不正アクセスを受けマイ大阪ガスなど家庭用と業務用9サービスを停止",
+     "u": "https://cybersecurity-jp.com/news/119410"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-05",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-02",
+     "t": "北陸電力 11月2日付お詫びとお願い（PDF）",
+     "u": "https://www.rikuden.co.jp/hokulink/attach/oshirase20261102.pdf"
+    }
+   ],
+   "o": "北陸電力",
+   "oe": "Hokuriku Electric Power Company",
+   "on": "https://www.rikuden.co.jp/hokulink/attach/oshirase20261102.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-05",
+     "t": "北陸電力がほくリンクへの不正アクセス疑いを発表、身に覚えのないポイント減少が9件",
+     "u": "https://cybersecurity-jp.com/news/119409"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-04",
    "ls": "none_found",
@@ -76,7 +216,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "vendor_cloud",
    "x": "unknown"
   },
   {
@@ -154,14 +294,14 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "2026-12-04",
-     "t": "当社メディアサービスへの不正アクセスによる個人情報等の漏洩に関するお知らせ（第２報）",
-     "u": "https://www.release.tdnet.info/inbs/140120261204592127.pdf"
+     "d": "2026-11-27",
+     "t": "ミンカブ・ジ・インフォノイド 適時開示（11月27日 第一報PDF）",
+     "u": "https://www.release.tdnet.info/inbs/140120261127587952.pdf"
     }
    ],
    "o": "ミンカブ",
    "oe": "Minkabu THE Infonoid, Inc.",
-   "on": "https://www.release.tdnet.info/inbs/140120261204592127.pdf",
+   "on": "https://www.release.tdnet.info/inbs/140120261127587952.pdf",
    "os": "tdnet",
    "s": [
     {
@@ -169,6 +309,12 @@
      "p": "2026-12-04",
      "t": "当社メディアサービスへの不正アクセスによる個人情報等の漏洩に関するお知らせ（第２報）",
      "u": "https://www.release.tdnet.info/inbs/140120261204592127.pdf"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-05",
+     "t": "ミンカブのアセプラで不正アクセス、15万2,924会員の情報漏えいを確認",
+     "u": "https://cybersecurity-jp.com/news/119849"
     }
    ],
    "t": "unauthorized_access",
@@ -180,14 +326,14 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "2026-12-04",
-     "t": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
-     "u": "https://www.release.tdnet.info/inbs/140120261204592042.pdf"
+     "d": "2026-11-25",
+     "t": "株式会社バリューＨＲ 当社サービスに対する不正アクセスに関するお知らせ",
+     "u": "https://www.valuehr.com/news/news_20261125.html"
     }
    ],
    "o": "バリューHR",
    "oe": "Value HR Co., Ltd.",
-   "on": "https://www.release.tdnet.info/inbs/140120261204592042.pdf",
+   "on": "https://www.valuehr.com/news/news_20261125.html",
    "os": "tdnet",
    "s": [
     {
@@ -195,10 +341,16 @@
      "p": "2026-12-04",
      "t": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
      "u": "https://www.release.tdnet.info/inbs/140120261204592042.pdf"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-05",
+     "t": "バリューHRの健診予約システムで不正アクセス、保険証番号など12万8,926人分が漏えい",
+     "u": "https://cybersecurity-jp.com/news/119848"
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -310,8 +462,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "vendor_cloud",
+   "x": "yes"
   },
   {
    "d": "2026-12-04",
@@ -6596,6 +6748,12 @@
      "p": "2026-11-12",
      "t": "メール配信サービス「アララメッセージ」への不正アクセス、再開時期は未定",
      "u": "https://scan.netsecurity.ne.jp/article/2026/11/12/56760.html"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-05",
+     "t": "アララメッセージへの不正アクセスはSQLインジェクションが起点でメール8203万件漏えい確定",
+     "u": "https://cybersecurity-jp.com/news/119850"
     }
    ],
    "t": "unauthorized_access",
@@ -9131,6 +9289,11 @@
      "d": "2026-10-27",
      "t": "【重要】当社サービス「ferret One」への不正アクセスに関するお詫びとお知らせ（第一報）",
      "u": "https://ferret-one.com/notice/20261027"
+    },
+    {
+     "d": "2026-11-04",
+     "t": "当社サービスへの不正アクセスに関するお知らせ（第二報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261102562932.pdf"
     }
    ],
    "o": "株式会社ベーシック",

@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04",
+ "asof": "2026-12-05",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -9,7 +9,7 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-05T00:56:02Z",
+ "generated": "2026-12-06T00:53:41Z",
  "incidents": [
   {
    "a": null,
@@ -33,9 +33,9 @@
      "u": "https://therecord.media/texas-cyberattack-environmental-outage"
     }
    ],
-   "sec": "other",
+   "sec": "government",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -82,10 +82,10 @@
    ],
    "sec": "technology",
    "st": "",
-   "t": "ransomware",
-   "v": "webapp_vuln",
+   "t": "data_breach",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": null,
@@ -125,9 +125,9 @@
    "sec": "other",
    "st": "",
    "t": "data_breach",
-   "v": "unknown",
+   "v": "webapp_vuln",
    "vl": [],
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "a": null,
@@ -167,7 +167,7 @@
    "sec": "retail",
    "st": "",
    "t": "data_breach",
-   "v": "unknown",
+   "v": "email_phishing",
    "vl": [],
    "x": "unknown"
   },
@@ -220,6 +220,12 @@
      "p": "2026-12-03",
      "t": "Daixin starts to leak data from Florida hospice and home health care network breach (1)",
      "u": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-05",
+     "t": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
+     "u": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/"
     }
    ],
    "sec": "healthcare",
@@ -48096,7 +48102,7 @@
    "x": "unknown"
   },
   {
-   "a": 4859,
+   "a": 4897,
    "bd": "",
    "ch": [
     "hhs"
@@ -48117,6 +48123,12 @@
      "d": "2025-12-05",
      "k": "hhs",
      "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#dbb7f145e1998240"
+    },
+    {
+     "d": "2025-12-05",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
      "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
     }
    ],
@@ -48128,6 +48140,12 @@
      "p": "2025-12-05",
      "t": "HHS OCR breach portal entry",
      "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#74fc36a36c838ec4"
+    },
+    {
+     "h": "ocrportal.hhs.gov",
+     "p": "2025-12-05",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#dbb7f145e1998240"
     }
    ],
    "sec": "healthcare",
@@ -114749,7 +114767,7 @@
     "stateag": 11
    },
    "press": 5,
-   "ransomware": 4,
+   "ransomware": 2,
    "sec8k": 0,
    "stateag": 11
   }
@@ -114854,67 +114872,67 @@
    },
    "both": 7,
    "ch": {
-    "ca": 64,
+    "ca": 61,
     "hhs": 0,
     "me": 0,
-    "press": 33,
+    "press": 32,
     "sec8k": 0,
-    "stateag": 64
+    "stateag": 61
    },
-   "claim": 6,
-   "claim_checked": 90,
+   "claim": 5,
+   "claim_checked": 86,
    "ext_no": 1,
-   "ext_unknown": 79,
+   "ext_unknown": 75,
    "ext_yes": 10,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 36,
+      "known": 34,
       "median": 74,
-      "p90": 302
+      "p90": 303
      }
     },
     "hist": {
      "31_60": 6,
      "61_90": 4,
-     "8_30": 10,
+     "8_30": 9,
      "91_180": 4,
-     "gt180": 12,
+     "gt180": 11,
      "lt8": 0
     },
-    "known": 36,
+    "known": 34,
     "median": 74,
-    "p90": 302
+    "p90": 303
    },
-   "n": 90,
-   "official_only": 57,
-   "press_only": 26,
-   "prev": 128,
-   "route_unknown": 62,
+   "n": 86,
+   "official_only": 54,
+   "press_only": 25,
+   "prev": 129,
+   "route_unknown": 57,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 3,
-    "email_phishing": 11,
+    "email_phishing": 12,
     "insider": 1,
     "third_party": 6,
-    "unknown": 62,
+    "unknown": 57,
     "webapp_vuln": 6
    },
    "sectors": {
-    "education": 8,
+    "education": 7,
     "finance": 9,
-    "government": 9,
-    "healthcare": 26,
-    "manufacturing": 3,
-    "other": 6,
+    "government": 10,
+    "healthcare": 24,
+    "manufacturing": 2,
+    "other": 5,
     "professional_services": 7,
     "retail": 7,
     "technology": 15
    },
    "types": {
     "bec": 4,
-    "data_breach": 73,
-    "ransomware": 13
+    "data_breach": 72,
+    "ransomware": 10
    },
    "vuln": 5,
    "vulns_top": [
@@ -114979,36 +114997,36 @@
      "p": "Oracle PeopleSoft"
     }
    ],
-   "yoy": 80
+   "yoy": 79
   },
   "365": {
    "affected": {
     "buckets": {
      "100k": 38,
-     "10k": 135,
-     "1k": 194,
+     "10k": 134,
+     "1k": 193,
      "1m": 16,
      "lt1k": 124
     },
-    "known": 507,
+    "known": 505,
     "max": 15000000,
     "median": 4943,
-    "p90": 121616,
-    "sum": 82180050
+    "p90": 123143,
+    "sum": 82081060
    },
    "both": 12,
    "ch": {
-    "ca": 586,
-    "hhs": 507,
+    "ca": 585,
+    "hhs": 505,
     "me": 0,
     "press": 58,
     "sec8k": 20,
-    "stateag": 586
+    "stateag": 585
    },
    "claim": 10,
    "claim_checked": 394,
    "ext_no": 36,
-   "ext_unknown": 1010,
+   "ext_unknown": 1007,
    "ext_yes": 57,
    "lag": {
     "by_ch": {
@@ -115040,39 +115058,39 @@
     "median": 101,
     "p90": 357
    },
-   "n": 1103,
-   "official_only": 1045,
+   "n": 1100,
+   "official_only": 1042,
    "press_only": 46,
-   "prev": 795,
-   "route_unknown": 820,
+   "prev": 798,
+   "route_unknown": 817,
    "routes": {
     "cloud_misconfig": 4,
     "credential": 23,
     "device": 1,
-    "email_phishing": 142,
+    "email_phishing": 143,
     "insider": 10,
     "misdirected": 22,
     "physical": 3,
-    "third_party": 48,
-    "unknown": 820,
+    "third_party": 47,
+    "unknown": 817,
     "webapp_vuln": 30
    },
    "sectors": {
     "education": 48,
     "finance": 92,
     "government": 33,
-    "healthcare": 650,
+    "healthcare": 648,
     "manufacturing": 21,
-    "other": 50,
+    "other": 49,
     "professional_services": 79,
     "retail": 39,
     "technology": 91
    },
    "types": {
     "bec": 5,
-    "data_breach": 578,
-    "intrusion": 491,
-    "ransomware": 29
+    "data_breach": 579,
+    "intrusion": 489,
+    "ransomware": 27
    },
    "vuln": 18,
    "vulns_top": [
@@ -115137,7 +115155,7 @@
      "p": "E-Business Suite"
     }
    ],
-   "yoy": 795
+   "yoy": 798
   },
   "7": {
    "affected": {
@@ -115159,15 +115177,15 @@
     "ca": 14,
     "hhs": 0,
     "me": 0,
-    "press": 9,
+    "press": 8,
     "sec8k": 0,
     "stateag": 14
    },
    "claim": 0,
-   "claim_checked": 21,
+   "claim_checked": 20,
    "ext_no": 1,
    "ext_unknown": 15,
-   "ext_yes": 5,
+   "ext_yes": 4,
    "lag": {
     "by_ch": {
      "ca": {
@@ -115188,95 +115206,63 @@
     "median": 49,
     "p90": 139
    },
-   "n": 21,
+   "n": 20,
    "official_only": 12,
-   "press_only": 7,
-   "prev": 17,
-   "route_unknown": 12,
+   "press_only": 6,
+   "prev": 16,
+   "route_unknown": 11,
    "routes": {
     "credential": 1,
-    "email_phishing": 2,
+    "email_phishing": 3,
     "insider": 1,
     "third_party": 1,
-    "unknown": 12,
-    "webapp_vuln": 4
+    "unknown": 11,
+    "webapp_vuln": 3
    },
    "sectors": {
-    "education": 1,
     "finance": 2,
-    "government": 3,
+    "government": 4,
     "healthcare": 4,
-    "other": 3,
+    "other": 2,
     "retail": 3,
     "technology": 5
    },
    "types": {
-    "data_breach": 16,
-    "ransomware": 5
+    "data_breach": 17,
+    "ransomware": 3
    },
-   "vuln": 1,
-   "vulns_top": [
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Cacti"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Drupal Installer"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "MiCollab"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "React2Shell"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "WordPress WP Rocket"
-    }
-   ],
-   "yoy": 14
+   "vuln": 0,
+   "vulns_top": [],
+   "yoy": 15
   },
   "90": {
    "affected": {
     "buckets": {
      "100k": 11,
      "10k": 21,
-     "1k": 36,
+     "1k": 35,
      "1m": 2,
      "lt1k": 38
     },
-    "known": 108,
+    "known": 107,
     "max": 8179772,
-    "median": 2906,
-    "p90": 149230,
-    "sum": 13922182
+    "median": 2753,
+    "p90": 152747,
+    "sum": 13914001
    },
    "both": 12,
    "ch": {
     "ca": 178,
-    "hhs": 108,
+    "hhs": 107,
     "me": 0,
     "press": 58,
     "sec8k": 2,
     "stateag": 178
    },
    "claim": 10,
-   "claim_checked": 323,
+   "claim_checked": 322,
    "ext_no": 12,
-   "ext_unknown": 285,
+   "ext_unknown": 284,
    "ext_yes": 26,
    "lag": {
     "by_ch": {
@@ -115303,38 +115289,38 @@
     "median": 77,
     "p90": 334
    },
-   "n": 323,
-   "official_only": 265,
+   "n": 322,
+   "official_only": 264,
    "press_only": 46,
    "prev": 276,
-   "route_unknown": 234,
+   "route_unknown": 232,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 9,
-    "email_phishing": 35,
+    "email_phishing": 36,
     "insider": 1,
     "misdirected": 10,
     "physical": 1,
     "third_party": 16,
-    "unknown": 234,
+    "unknown": 232,
     "webapp_vuln": 16
    },
    "sectors": {
     "education": 24,
     "finance": 27,
-    "government": 20,
-    "healthcare": 156,
+    "government": 21,
+    "healthcare": 155,
     "manufacturing": 5,
-    "other": 14,
+    "other": 13,
     "professional_services": 27,
     "retail": 15,
     "technology": 35
    },
    "types": {
     "bec": 5,
-    "data_breach": 197,
-    "intrusion": 101,
-    "ransomware": 20
+    "data_breach": 199,
+    "intrusion": 100,
+    "ransomware": 18
    },
    "vuln": 10,
    "vulns_top": [
@@ -115399,7 +115385,7 @@
      "p": "GL.iNet"
     }
    ],
-   "yoy": 205
+   "yoy": 208
   },
   "all": {
    "affected": {
@@ -115414,7 +115400,7 @@
     "max": 62224658,
     "median": 6195,
     "p90": 143040,
-    "sum": 198703291
+    "sum": 198703329
    },
    "both": 12,
    "ch": {
@@ -115464,35 +115450,35 @@
    "official_only": 2556,
    "press_only": 46,
    "prev": null,
-   "route_unknown": 1951,
+   "route_unknown": 1950,
    "routes": {
     "cloud_misconfig": 9,
     "credential": 72,
     "device": 8,
-    "email_phishing": 292,
+    "email_phishing": 293,
     "insider": 20,
     "misdirected": 51,
     "physical": 7,
     "third_party": 122,
-    "unknown": 1951,
+    "unknown": 1950,
     "webapp_vuln": 82
    },
    "sectors": {
     "education": 139,
     "finance": 296,
-    "government": 78,
+    "government": 79,
     "healthcare": 1263,
     "manufacturing": 63,
-    "other": 208,
+    "other": 207,
     "professional_services": 210,
     "retail": 109,
     "technology": 248
    },
    "types": {
     "bec": 5,
-    "data_breach": 1672,
+    "data_breach": 1674,
     "intrusion": 828,
-    "ransomware": 109
+    "ransomware": 107
    },
    "vuln": 66,
    "vulns_top": [
