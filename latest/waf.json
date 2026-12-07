@@ -1,17 +1,17 @@
 {
- "asof": "2026-12-06",
+ "asof": "2026-12-07",
  "coverage": {
-  "any": 23,
-  "kev90": 119,
+  "any": 22,
+  "kev90": 115,
   "per_vendor": {
    "akamai": 0,
    "aws": 2,
    "azure": 0,
-   "cloudflare": 16,
-   "crowdsec": 14,
+   "cloudflare": 15,
+   "crowdsec": 13,
    "crs": 1,
    "gcp": 1,
-   "imperva": 5,
+   "imperva": 4,
    "wafcharm": 6
   },
   "radar_obs": 14,
@@ -2228,90 +2228,6 @@
     "src": "kev"
    },
    {
-    "added": "2026-09-08",
-    "c": "CVE-2026-86218",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "N-able N-central",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-08",
-    "c": "CVE-2026-85880",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Microsoft Windows",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-08",
-    "c": "CVE-2026-81963",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Microsoft Windows",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-08",
-    "c": "CVE-2026-75650",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": {
-      "d": "2026-09-10",
-      "t": "WAF - WAF Release - 2026-09-10 - Emergency",
-      "u": "https://developers.cloudflare.com/changelog/post/2026-09-10-emergency-waf-release/"
-     },
-     "crowdsec": {
-      "d": "2026-09-09",
-      "t": "add vpatch rule for CVE-2026-75650 (#1884)",
-      "u": "https://github.com/crowdsecurity/hub/commit/e4d56fffeb12565f1a7dc0aaac74301bf74111cb"
-     },
-     "crs": null,
-     "gcp": null,
-     "imperva": {
-      "d": "2026-09-10",
-      "t": "Imperva Customers Protected Against StyleSmuggler (CVE-2026-75650) in Adobe Commerce and Magento Ope",
-      "u": "https://www.imperva.com/blog/imperva-customers-protected-against-stylesmuggler-cve-2026-75650-in-adobe-commerce-and-magento-open-source/"
-     },
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Adobe Commerce and Magento",
-    "src": "kev"
-   },
-   {
     "added": "",
     "c": "CVE-2026-72898",
     "cov": {
@@ -2548,12 +2464,12 @@
     "src": "radar"
    }
   ],
-  "targets": 129
+  "targets": 125
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-06T01:30:17Z",
+ "generated": "2026-12-07T01:30:15Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -2699,7 +2615,7 @@
  "totals": {
   "items_all": 430,
   "n30": 44,
-  "n90": 119,
+  "n90": 118,
   "since": "2022-02-01",
   "vendors30": 8
  },
@@ -4073,17 +3989,6 @@
    "u": "https://github.com/crowdsecurity/hub/commit/e4d56fffeb12565f1a7dc0aaac74301bf74111cb",
    "v": "crowdsec",
    "ver": ""
-  },
-  {
-   "cve": [
-    "CVE-2026-75604"
-   ],
-   "d": "2026-09-08",
-   "k": "rules_update",
-   "t": "WAF - WAF Release - 2026-09-08",
-   "u": "https://developers.cloudflare.com/changelog/post/2026-09-08-waf-release/",
-   "v": "cloudflare",
-   "ver": "2026-09-08"
   }
  ],
  "vendor_table": [
@@ -4098,7 +4003,7 @@
    "lt": "WAF - WAF Release - 2026-12-01",
    "lu": "https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/",
    "n30": 14,
-   "n90": 42,
+   "n90": 41,
    "name": "Cloudflare",
    "v": "cloudflare",
    "ver": "2026-12-01"

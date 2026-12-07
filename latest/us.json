@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -9,8 +9,37 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-06T00:53:41Z",
+ "generated": "2026-12-07T00:46:45Z",
  "incidents": [
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-06",
+   "dd": "",
+   "id": 3934,
+   "nd": "",
+   "nn": [],
+   "o": "Liberty Mutual",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-06",
+     "t": "Liberty Mutual investigates data breach after hackers email customers",
+     "u": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+    }
+   ],
+   "sec": "finance",
+   "st": "",
+   "t": "data_breach",
+   "v": "third_party",
+   "vl": [],
+   "x": "unknown"
+  },
   {
    "a": null,
    "bd": "",
@@ -114759,14 +114788,14 @@
   {
    "hhs": 0,
    "m": "2026-12",
-   "n": 16,
+   "n": 17,
    "pc": {
     "hhs": 0,
-    "press": 5,
+    "press": 6,
     "sec8k": 0,
     "stateag": 11
    },
-   "press": 5,
+   "press": 6,
    "ransomware": 2,
    "sec8k": 0,
    "stateag": 11
@@ -114872,66 +114901,66 @@
    },
    "both": 7,
    "ch": {
-    "ca": 61,
+    "ca": 55,
     "hhs": 0,
     "me": 0,
-    "press": 32,
+    "press": 33,
     "sec8k": 0,
-    "stateag": 61
+    "stateag": 55
    },
-   "claim": 5,
-   "claim_checked": 86,
+   "claim": 4,
+   "claim_checked": 81,
    "ext_no": 1,
-   "ext_unknown": 75,
+   "ext_unknown": 70,
    "ext_yes": 10,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 34,
-      "median": 74,
+      "known": 31,
+      "median": 90,
       "p90": 303
      }
     },
     "hist": {
-     "31_60": 6,
-     "61_90": 4,
+     "31_60": 4,
+     "61_90": 3,
      "8_30": 9,
      "91_180": 4,
      "gt180": 11,
      "lt8": 0
     },
-    "known": 34,
-    "median": 74,
+    "known": 31,
+    "median": 90,
     "p90": 303
    },
-   "n": 86,
-   "official_only": 54,
-   "press_only": 25,
-   "prev": 129,
-   "route_unknown": 57,
+   "n": 81,
+   "official_only": 48,
+   "press_only": 26,
+   "prev": 133,
+   "route_unknown": 52,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 3,
     "email_phishing": 12,
     "insider": 1,
     "third_party": 6,
-    "unknown": 57,
+    "unknown": 52,
     "webapp_vuln": 6
    },
    "sectors": {
-    "education": 7,
-    "finance": 9,
+    "education": 6,
+    "finance": 10,
     "government": 10,
-    "healthcare": 24,
+    "healthcare": 20,
     "manufacturing": 2,
-    "other": 5,
+    "other": 4,
     "professional_services": 7,
     "retail": 7,
     "technology": 15
    },
    "types": {
     "bec": 4,
-    "data_breach": 72,
+    "data_breach": 67,
     "ransomware": 10
    },
    "vuln": 5,
@@ -114997,7 +115026,7 @@
      "p": "Oracle PeopleSoft"
     }
    ],
-   "yoy": 79
+   "yoy": 76
   },
   "365": {
    "affected": {
@@ -115019,14 +115048,14 @@
     "ca": 585,
     "hhs": 505,
     "me": 0,
-    "press": 58,
+    "press": 59,
     "sec8k": 20,
     "stateag": 585
    },
    "claim": 10,
-   "claim_checked": 394,
+   "claim_checked": 395,
    "ext_no": 36,
-   "ext_unknown": 1007,
+   "ext_unknown": 1008,
    "ext_yes": 57,
    "lag": {
     "by_ch": {
@@ -115058,10 +115087,10 @@
     "median": 101,
     "p90": 357
    },
-   "n": 1100,
+   "n": 1101,
    "official_only": 1042,
-   "press_only": 46,
-   "prev": 798,
+   "press_only": 47,
+   "prev": 795,
    "route_unknown": 817,
    "routes": {
     "cloud_misconfig": 4,
@@ -115071,13 +115100,13 @@
     "insider": 10,
     "misdirected": 22,
     "physical": 3,
-    "third_party": 47,
+    "third_party": 48,
     "unknown": 817,
     "webapp_vuln": 30
    },
    "sectors": {
     "education": 48,
-    "finance": 92,
+    "finance": 93,
     "government": 33,
     "healthcare": 648,
     "manufacturing": 21,
@@ -115088,7 +115117,7 @@
    },
    "types": {
     "bec": 5,
-    "data_breach": 579,
+    "data_breach": 580,
     "intrusion": 489,
     "ransomware": 27
    },
@@ -115155,7 +115184,7 @@
      "p": "E-Business Suite"
     }
    ],
-   "yoy": 798
+   "yoy": 795
   },
   "7": {
    "affected": {
@@ -115209,19 +115238,19 @@
    "n": 20,
    "official_only": 12,
    "press_only": 6,
-   "prev": 16,
-   "route_unknown": 11,
+   "prev": 17,
+   "route_unknown": 10,
    "routes": {
     "credential": 1,
     "email_phishing": 3,
     "insider": 1,
-    "third_party": 1,
-    "unknown": 11,
+    "third_party": 2,
+    "unknown": 10,
     "webapp_vuln": 3
    },
    "sectors": {
-    "finance": 2,
-    "government": 4,
+    "finance": 3,
+    "government": 3,
     "healthcare": 4,
     "other": 2,
     "retail": 3,
@@ -115255,14 +115284,14 @@
     "ca": 178,
     "hhs": 107,
     "me": 0,
-    "press": 58,
+    "press": 59,
     "sec8k": 2,
     "stateag": 178
    },
    "claim": 10,
-   "claim_checked": 322,
+   "claim_checked": 323,
    "ext_no": 12,
-   "ext_unknown": 284,
+   "ext_unknown": 285,
    "ext_yes": 26,
    "lag": {
     "by_ch": {
@@ -115289,10 +115318,10 @@
     "median": 77,
     "p90": 334
    },
-   "n": 322,
+   "n": 323,
    "official_only": 264,
-   "press_only": 46,
-   "prev": 276,
+   "press_only": 47,
+   "prev": 273,
    "route_unknown": 232,
    "routes": {
     "cloud_misconfig": 1,
@@ -115301,13 +115330,13 @@
     "insider": 1,
     "misdirected": 10,
     "physical": 1,
-    "third_party": 16,
+    "third_party": 17,
     "unknown": 232,
     "webapp_vuln": 16
    },
    "sectors": {
     "education": 24,
-    "finance": 27,
+    "finance": 28,
     "government": 21,
     "healthcare": 155,
     "manufacturing": 5,
@@ -115318,7 +115347,7 @@
    },
    "types": {
     "bec": 5,
-    "data_breach": 199,
+    "data_breach": 200,
     "intrusion": 100,
     "ransomware": 18
    },
@@ -115407,14 +115436,14 @@
     "ca": 1744,
     "hhs": 843,
     "me": 0,
-    "press": 58,
+    "press": 59,
     "sec8k": 63,
     "stateag": 1744
    },
    "claim": 10,
-   "claim_checked": 394,
+   "claim_checked": 395,
    "ext_no": 86,
-   "ext_unknown": 2365,
+   "ext_unknown": 2366,
    "ext_yes": 163,
    "lag": {
     "by_ch": {
@@ -115446,9 +115475,9 @@
     "median": 123,
     "p90": 349
    },
-   "n": 2614,
+   "n": 2615,
    "official_only": 2556,
-   "press_only": 46,
+   "press_only": 47,
    "prev": null,
    "route_unknown": 1950,
    "routes": {
@@ -115459,13 +115488,13 @@
     "insider": 20,
     "misdirected": 51,
     "physical": 7,
-    "third_party": 122,
+    "third_party": 123,
     "unknown": 1950,
     "webapp_vuln": 82
    },
    "sectors": {
     "education": 139,
-    "finance": 296,
+    "finance": 297,
     "government": 79,
     "healthcare": 1263,
     "manufacturing": 63,
@@ -115476,7 +115505,7 @@
    },
    "types": {
     "bec": 5,
-    "data_breach": 1674,
+    "data_breach": 1675,
     "intrusion": 828,
     "ransomware": 107
    },

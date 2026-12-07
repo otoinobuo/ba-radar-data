@@ -1,6 +1,63 @@
 {
- "generated": "2026-12-05T23:54:59Z",
+ "generated": "2026-12-06T23:54:34Z",
  "incidents": [
+  {
+   "d": "2026-12-06",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-27",
+     "t": "株式会社ZOZO 当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第一報）",
+     "u": "https://corp.zozo.com/information/20261127-029115"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "株式会社ZOZO 当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第二報）",
+     "u": "https://corp.zozo.com/information/20261204-742162"
+    }
+   ],
+   "o": "ZOZO",
+   "oe": "ZOZO",
+   "on": "https://corp.zozo.com/information/20261127-029115",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-06",
+     "t": "ZOZOは不正アクセスによる情報漏えいの第二報を公表、取引先3,324社と従業員の情報も対象に",
+     "u": "https://cybersecurity-jp.com/news/119867"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-06",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "じゃんぱら 買取案内（サイトメンテナンスのお知らせ）",
+     "u": "https://buy.janpara.co.jp/buy"
+    }
+   ],
+   "o": "じゃんぱら",
+   "oe": "Janpara",
+   "on": "https://buy.janpara.co.jp/buy",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-06",
+     "t": "じゃんぱらが通販サイトへの不正アクセスを公表し最大16名の氏名が漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/119868"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-05",
    "ls": "none_found",
@@ -297,6 +354,11 @@
      "d": "2026-11-27",
      "t": "ミンカブ・ジ・インフォノイド 適時開示（11月27日 第一報PDF）",
      "u": "https://www.release.tdnet.info/inbs/140120261127587952.pdf"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "当社メディアサービスへの不正アクセスによる個人情報等の漏洩に関するお知らせ（第２報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261204592127.pdf"
     }
    ],
    "o": "ミンカブ",
@@ -329,6 +391,11 @@
      "d": "2026-11-25",
      "t": "株式会社バリューＨＲ 当社サービスに対する不正アクセスに関するお知らせ",
      "u": "https://www.valuehr.com/news/news_20261125.html"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261204592042.pdf"
     }
    ],
    "o": "バリューHR",
@@ -783,6 +850,11 @@
      "u": "https://www.traicy.com/posts/20261202394467"
     },
     {
+     "d": "2026-12-02",
+     "t": "不正アクセスに伴う個人情報漏えいについて",
+     "u": "https://www.jreast.co.jp/card/news/pdf/20261202.pdf"
+    },
+    {
      "d": "",
      "t": "ビューカード",
      "u": "https://www.jreast.co.jp/card"
@@ -804,6 +876,12 @@
      "p": "2026-12-04",
      "t": "JR東日本グループのビューカード会員サイトで個人情報流出",
      "u": "https://www.security-next.com/193707"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-07",
+     "t": "ビューカード会員サイト「VIEW’s NET」に不正アクセス、4,838件の個人情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/07/56981.html"
     }
    ],
    "t": "unauthorized_access",
@@ -1180,6 +1258,12 @@
      "p": "2026-12-01",
      "t": "IIJのISP向けメール基盤に不正アクセス、最大30万9,342件の情報漏えいの可能性",
      "u": "https://cybersecurity-jp.com/news/119191"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-07",
+     "t": "IIJ「ISP向けMailSaaSソリューション」に不正アクセス、最大13事業者のメールアドレス・パスワードが漏えいした可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/07/56982.html"
     }
    ],
    "t": "unauthorized_access",
@@ -2278,15 +2362,34 @@
   {
    "d": "2026-11-26",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-24",
+     "t": "弊社子会社への不正アクセスによる情報漏えいの可能性に関するお詫びとお知らせ（ミロク情報サービス）",
+     "u": "https://www.mjs.co.jp/news/news_2026/2026112400"
+    },
+    {
+     "d": "2026-11-24",
+     "t": "不正アクセスによる情報漏えいの可能性に関するお詫びとお知らせ",
+     "u": "https://mmap.co.jp/news/news_20261124"
+    }
+   ],
    "o": "MJS M&Aパートナーズ",
    "oe": "MJS M&A Partners",
-   "os": "candidate",
+   "on": "https://mmap.co.jp/news/news_20261124",
+   "os": "found",
    "s": [
     {
      "h": "cybersecurity-jp.com",
      "p": "2026-11-26",
      "t": "MJS M&Aパートナーズが不正アクセスを受け最大数千社分の情報漏えいのおそれ",
      "u": "https://cybersecurity-jp.com/news/118920"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-07",
+     "t": "ファイアウォールに第三者が作成したとみられる不審な設定 ～ MJS M&Aパートナーズに不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/07/56983.html"
     }
    ],
    "t": "unauthorized_access",
@@ -2298,7 +2401,7 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "",
+     "d": "2026-11-25",
      "t": "ヤマトホールディングス（公式発表）",
      "u": "https://www.yamato-hd.co.jp/important/info_261125_1.html"
     }
@@ -2313,6 +2416,12 @@
      "p": "2026-11-26",
      "t": "ヤマトホールディングスは不正アクセスを受け個人情報が漏洩した可能性があると発表",
      "u": "https://cybersecurity-jp.com/news/118921"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-07",
+     "t": "チャットでの問い合わせ受付を停止 ～ ヤマトホールディングスで利用するチャットサービスに不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/07/56980.html"
     }
    ],
    "t": "unauthorized_access",
@@ -4488,6 +4597,11 @@
      "d": "2026-12-04",
      "t": "お客様情報漏えいに関する経緯と今後の対応について(第3報)",
      "u": "https://www.rakuten-sec.co.jp/web/info/info20261204-02.html"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "楽天証券 お客様情報漏えいに関する経緯と今後の対応について（第3報）PDF",
+     "u": "https://www.rakuten-sec.co.jp/web/company/newsrelease/pdf/press2026120401.pdf"
     }
    ],
    "o": "楽天証券",
@@ -4524,6 +4638,12 @@
      "p": "2026-11-25",
      "t": "楽天証券が不正アクセスの第2報を公表、個人情報約441万件の漏えいを確認",
      "u": "https://cybersecurity-jp.com/news/118896"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-06",
+     "t": "楽天証券の441万件漏えい 原因はSQLインジェクションとWAF設定漏れと判明",
+     "u": "https://cybersecurity-jp.com/news/119865"
     }
    ],
    "t": "unauthorized_access",
@@ -6366,6 +6486,11 @@
      "d": "2026-11-12",
      "t": "サイバーセキュリティクラウド 当社開発環境における情報漏えいのおそれに関するお知らせとお詫び（第一報）",
      "u": "https://www.cscloud.co.jp/news/info/20261112-2"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "サイバーセキュリティクラウド 当社開発環境における情報漏えいのおそれに関するお知らせとお詫び（第二報）",
+     "u": "https://www.cscloud.co.jp/news/info/20261204"
     }
    ],
    "o": "サイバーセキュリティクラウド",
@@ -6390,6 +6515,12 @@
      "p": "2026-11-19",
      "t": "サイバーセキュリティクラウドの開発環境に不正アクセス、GitHubに保存されていた個人情報が漏えいした可能性",
      "u": "https://scan.netsecurity.ne.jp/article/2026/11/19/56842.html"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-06",
+     "t": "サイバーセキュリティクラウドの不正アクセス第二報 契約企業担当者の情報漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/119866"
     }
    ],
    "t": "unauthorized_access",
