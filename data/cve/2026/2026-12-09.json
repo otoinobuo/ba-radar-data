@@ -1,0 +1,684 @@
+{
+ "asof": "2026-12-07",
+ "categories": [
+  {
+   "cloud": 0,
+   "library": 0,
+   "middleware": 4,
+   "month": "2024-12",
+   "network": 7,
+   "os": 2,
+   "webapp": 3
+  },
+  {
+   "cloud": 0,
+   "library": 1,
+   "middleware": 4,
+   "month": "2025-01",
+   "network": 5,
+   "os": 4,
+   "webapp": 0
+  },
+  {
+   "cloud": 2,
+   "library": 3,
+   "middleware": 4,
+   "month": "2025-02",
+   "network": 10,
+   "os": 4,
+   "webapp": 4
+  },
+  {
+   "cloud": 2,
+   "library": 0,
+   "middleware": 11,
+   "month": "2025-03",
+   "network": 5,
+   "os": 9,
+   "webapp": 5
+  },
+  {
+   "cloud": 0,
+   "library": 0,
+   "middleware": 5,
+   "month": "2025-04",
+   "network": 3,
+   "os": 6,
+   "webapp": 1
+  },
+  {
+   "cloud": 1,
+   "library": 2,
+   "middleware": 9,
+   "month": "2025-05",
+   "network": 5,
+   "os": 5,
+   "webapp": 2
+  },
+  {
+   "cloud": 0,
+   "library": 1,
+   "middleware": 1,
+   "month": "2025-06",
+   "network": 7,
+   "os": 7,
+   "webapp": 4
+  },
+  {
+   "cloud": 2,
+   "library": 2,
+   "middleware": 9,
+   "month": "2025-07",
+   "network": 4,
+   "os": 0,
+   "webapp": 3
+  },
+  {
+   "cloud": 0,
+   "library": 1,
+   "middleware": 6,
+   "month": "2025-08",
+   "network": 5,
+   "os": 1,
+   "webapp": 2
+  },
+  {
+   "cloud": 0,
+   "library": 0,
+   "middleware": 1,
+   "month": "2025-09",
+   "network": 7,
+   "os": 3,
+   "webapp": 5
+  },
+  {
+   "cloud": 0,
+   "library": 0,
+   "middleware": 7,
+   "month": "2025-10",
+   "network": 2,
+   "os": 12,
+   "webapp": 10
+  },
+  {
+   "cloud": 0,
+   "library": 0,
+   "middleware": 3,
+   "month": "2025-11",
+   "network": 3,
+   "os": 2,
+   "webapp": 3
+  },
+  {
+   "cloud": 0,
+   "library": 3,
+   "middleware": 3,
+   "month": "2025-12",
+   "network": 8,
+   "os": 4,
+   "webapp": 2
+  },
+  {
+   "cloud": 0,
+   "library": 2,
+   "middleware": 8,
+   "month": "2026-01",
+   "network": 2,
+   "os": 3,
+   "webapp": 2
+  },
+  {
+   "cloud": 0,
+   "library": 1,
+   "middleware": 10,
+   "month": "2026-02",
+   "network": 5,
+   "os": 7,
+   "webapp": 5
+  },
+  {
+   "cloud": 1,
+   "library": 2,
+   "middleware": 7,
+   "month": "2026-03",
+   "network": 5,
+   "os": 7,
+   "webapp": 4
+  },
+  {
+   "cloud": 0,
+   "library": 3,
+   "middleware": 12,
+   "month": "2026-04",
+   "network": 7,
+   "os": 4,
+   "webapp": 5
+  },
+  {
+   "cloud": 0,
+   "library": 3,
+   "middleware": 1,
+   "month": "2026-05",
+   "network": 4,
+   "os": 7,
+   "webapp": 6
+  },
+  {
+   "cloud": 0,
+   "library": 1,
+   "middleware": 7,
+   "month": "2026-06",
+   "network": 9,
+   "os": 2,
+   "webapp": 4
+  },
+  {
+   "cloud": 0,
+   "library": 0,
+   "middleware": 7,
+   "month": "2026-07",
+   "network": 11,
+   "os": 0,
+   "webapp": 8
+  },
+  {
+   "cloud": 0,
+   "library": 3,
+   "middleware": 17,
+   "month": "2026-08",
+   "network": 3,
+   "os": 6,
+   "webapp": 2
+  },
+  {
+   "cloud": 0,
+   "library": 2,
+   "middleware": 11,
+   "month": "2026-09",
+   "network": 18,
+   "os": 7,
+   "webapp": 5
+  },
+  {
+   "cloud": 0,
+   "library": 1,
+   "middleware": 16,
+   "month": "2026-10",
+   "network": 12,
+   "os": 2,
+   "webapp": 5
+  },
+  {
+   "cloud": 1,
+   "library": 3,
+   "middleware": 19,
+   "month": "2026-11",
+   "network": 9,
+   "os": 2,
+   "webapp": 10
+  }
+ ],
+ "cve_notable": [
+  {
+   "category": "middleware",
+   "cvss": 9.3,
+   "cvss_disp": "9.3",
+   "epss": 0.0,
+   "epss_disp": "0%",
+   "id": "CVE-2026-145693",
+   "kev": 1,
+   "kev_date": "2026-12-07",
+   "kev_disp": "あり",
+   "pdisp": "Exchange Server",
+   "product": "Exchange Server",
+   "published": "2026-12-07",
+   "title": "Improper neutralization of input during web page generation ('cross-site scripting') in…",
+   "vendor": "Microsoft"
+  },
+  {
+   "category": "cloud",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.02827,
+   "epss_disp": "3%",
+   "id": "CVE-2026-139934",
+   "kev": 1,
+   "kev_date": "2026-12-04",
+   "kev_disp": "あり",
+   "pdisp": "Azure API Management (APIM)",
+   "product": "Azure API Management (APIM)",
+   "published": "2026-12-04",
+   "title": "Incorrect authorization in Azure API Management allows an unauthorized attacker to…",
+   "vendor": "Microsoft"
+  },
+  {
+   "category": "webapp",
+   "cvss": 9.9,
+   "cvss_disp": "9.9",
+   "epss": 0.03063,
+   "epss_disp": "3%",
+   "id": "CVE-2026-80325",
+   "kev": 1,
+   "kev_date": "2026-12-04",
+   "kev_disp": "あり",
+   "pdisp": "PingIDM",
+   "product": "PingIDM",
+   "published": "2026-12-02",
+   "title": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an…",
+   "vendor": "Ping Identity"
+  },
+  {
+   "category": "webapp",
+   "cvss": 8.8,
+   "cvss_disp": "8.8",
+   "epss": 0.02527,
+   "epss_disp": "3%",
+   "id": "CVE-2026-80326",
+   "kev": 1,
+   "kev_date": "2026-12-04",
+   "kev_disp": "あり",
+   "pdisp": "PingIDM",
+   "product": "PingIDM",
+   "published": "2026-12-02",
+   "title": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged…",
+   "vendor": "Ping Identity"
+  },
+  {
+   "category": "os",
+   "cvss": 7.5,
+   "cvss_disp": "7.5",
+   "epss": 0.01841,
+   "epss_disp": "2%",
+   "id": "CVE-2026-87887",
+   "kev": 1,
+   "kev_date": "2026-12-03",
+   "kev_disp": "あり",
+   "pdisp": "Acronis Backup",
+   "product": "Acronis Backup",
+   "published": "2026-12-03",
+   "title": "Sensitive information disclosure due to improper authorization. The following products…",
+   "vendor": "Acronis"
+  },
+  {
+   "category": "webapp",
+   "cvss": 6.3,
+   "cvss_disp": "6.3",
+   "epss": 0.0092,
+   "epss_disp": "1%",
+   "id": "CVE-2026-125160",
+   "kev": 1,
+   "kev_date": "2026-11-30",
+   "kev_disp": "あり",
+   "pdisp": "TYPO3 CMS",
+   "product": "TYPO3 CMS",
+   "published": "2026-11-17",
+   "title": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable…",
+   "vendor": "TYPO3"
+  },
+  {
+   "category": "webapp",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.5532,
+   "epss_disp": "55%",
+   "id": "CVE-2026-61500",
+   "kev": 1,
+   "kev_date": "2026-11-30",
+   "kev_disp": "あり",
+   "pdisp": "HTTP File Server (HFS)",
+   "product": "HTTP File Server (HFS)",
+   "published": "2026-07-13",
+   "title": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the…",
+   "vendor": "Rejetto"
+  },
+  {
+   "category": "webapp",
+   "cvss": 8.6,
+   "cvss_disp": "8.6",
+   "epss": 0.40193,
+   "epss_disp": "40%",
+   "id": "CVE-2026-120705",
+   "kev": 1,
+   "kev_date": "2026-11-27",
+   "kev_disp": "あり",
+   "pdisp": "GeoServer",
+   "product": "GeoServer",
+   "published": "2026-11-30",
+   "title": "GeoServer is an open source server that allows users to share and edit geospatial data.…",
+   "vendor": "OSGeo"
+  },
+  {
+   "category": "webapp",
+   "cvss": 8.6,
+   "cvss_disp": "8.6",
+   "epss": 0.38507,
+   "epss_disp": "39%",
+   "id": "CVE-2026-129243",
+   "kev": 1,
+   "kev_date": "2026-11-27",
+   "kev_disp": "あり",
+   "pdisp": "GeoServer",
+   "product": "GeoServer",
+   "published": "2026-11-30",
+   "title": "GeoServer is an open source server that allows users to share and edit geospatial data.…",
+   "vendor": "OSGeo"
+  },
+  {
+   "category": "webapp",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.05559,
+   "epss_disp": "6%",
+   "id": "CVE-2026-136716",
+   "kev": 1,
+   "kev_date": "2026-11-27",
+   "kev_disp": "あり",
+   "pdisp": "Core",
+   "product": "Core",
+   "published": "2026-11-26",
+   "title": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core…",
+   "vendor": "Drupal"
+  },
+  {
+   "category": "middleware",
+   "cvss": 6.5,
+   "cvss_disp": "6.5",
+   "epss": 0.99884,
+   "epss_disp": "100%",
+   "id": "CVE-2025-53771",
+   "kev": 0,
+   "kev_date": "",
+   "kev_disp": "—",
+   "pdisp": "Sharepoint Server",
+   "product": "Sharepoint Server",
+   "published": "2025-07-20",
+   "title": "Improper authentication in Microsoft Office SharePoint allows an unauthorized attacker to…",
+   "vendor": "Microsoft"
+  },
+  {
+   "category": "os",
+   "cvss": 8.8,
+   "cvss_disp": "8.8",
+   "epss": 0.99265,
+   "epss_disp": "99%",
+   "id": "CVE-2026-43284",
+   "kev": 0,
+   "kev_date": "",
+   "kev_disp": "—",
+   "pdisp": "Linux Kernel",
+   "product": "Linux Kernel",
+   "published": "2026-05-08",
+   "title": "In the Linux kernel, the following vulnerability has been resolved:  xfrm: esp: avoid…",
+   "vendor": "Linux"
+  },
+  {
+   "category": "webapp",
+   "cvss": 9.1,
+   "cvss_disp": "9.1",
+   "epss": 0.99225,
+   "epss_disp": "99%",
+   "id": "CVE-2025-29927",
+   "kev": 0,
+   "kev_date": "",
+   "kev_disp": "—",
+   "pdisp": "Next.Js",
+   "product": "Next.Js",
+   "published": "2025-03-21",
+   "title": "Next.js is a React framework for building full-stack web applications. Starting in…",
+   "vendor": "Vercel"
+  },
+  {
+   "category": "os",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.99221,
+   "epss_disp": "99%",
+   "id": "CVE-2025-1974",
+   "kev": 0,
+   "kev_date": "",
+   "kev_disp": "—",
+   "pdisp": "A security issue was…",
+   "product": "",
+   "published": "2025-03-25",
+   "title": "A security issue was discovered in Kubernetes where under certain conditions, an…",
+   "vendor": ""
+  },
+  {
+   "category": "network",
+   "cvss": 10.0,
+   "cvss_disp": "10.0",
+   "epss": 0.97696,
+   "epss_disp": "98%",
+   "id": "CVE-2025-34037",
+   "kev": 0,
+   "kev_date": "",
+   "kev_disp": "—",
+   "pdisp": "An OS command injection…",
+   "product": "",
+   "published": "2025-06-24",
+   "title": "An OS command injection vulnerability exists in various models of E-Series…",
+   "vendor": ""
+  },
+  {
+   "category": "webapp",
+   "cvss": 7.6,
+   "cvss_disp": "7.6",
+   "epss": 0.97396,
+   "epss_disp": "97%",
+   "id": "CVE-2025-4123",
+   "kev": 0,
+   "kev_date": "",
+   "kev_disp": "—",
+   "pdisp": "Grafana",
+   "product": "Grafana",
+   "published": "2025-05-22",
+   "title": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client…",
+   "vendor": "Grafana"
+  },
+  {
+   "category": "library",
+   "cvss": 5.6,
+   "cvss_disp": "5.6",
+   "epss": 0.97057,
+   "epss_disp": "97%",
+   "id": "CVE-2025-27636",
+   "kev": 0,
+   "kev_date": "",
+   "kev_disp": "—",
+   "pdisp": "Camel",
+   "product": "Camel",
+   "published": "2025-03-09",
+   "title": "Bypass/Injection vulnerability in Apache Camel components under particular conditions. …",
+   "vendor": "Apache"
+  },
+  {
+   "category": "os",
+   "cvss": 7.8,
+   "cvss_disp": "7.8",
+   "epss": 0.94118,
+   "epss_disp": "94%",
+   "id": "CVE-2026-43500",
+   "kev": 0,
+   "kev_date": "",
+   "kev_disp": "—",
+   "pdisp": "Linux Kernel",
+   "product": "Linux Kernel",
+   "published": "2026-05-11",
+   "title": "In the Linux kernel, the following vulnerability has been resolved:  rxrpc: Also unshare…",
+   "vendor": "Linux"
+  }
+ ],
+ "generated": "2026-12-08T04:30:40Z",
+ "monthly": [
+  {
+   "kev": 16,
+   "month": "2024-12",
+   "total": 3431
+  },
+  {
+   "kev": 14,
+   "month": "2025-01",
+   "total": 4275
+  },
+  {
+   "kev": 27,
+   "month": "2025-02",
+   "total": 3673
+  },
+  {
+   "kev": 32,
+   "month": "2025-03",
+   "total": 3998
+  },
+  {
+   "kev": 15,
+   "month": "2025-04",
+   "total": 4034
+  },
+  {
+   "kev": 24,
+   "month": "2025-05",
+   "total": 3980
+  },
+  {
+   "kev": 20,
+   "month": "2025-06",
+   "total": 3681
+  },
+  {
+   "kev": 20,
+   "month": "2025-07",
+   "total": 3776
+  },
+  {
+   "kev": 15,
+   "month": "2025-08",
+   "total": 3628
+  },
+  {
+   "kev": 16,
+   "month": "2025-09",
+   "total": 4321
+  },
+  {
+   "kev": 31,
+   "month": "2025-10",
+   "total": 4273
+  },
+  {
+   "kev": 11,
+   "month": "2025-11",
+   "total": 3021
+  },
+  {
+   "kev": 20,
+   "month": "2025-12",
+   "total": 5491
+  },
+  {
+   "kev": 17,
+   "month": "2026-01",
+   "total": 4302
+  },
+  {
+   "kev": 28,
+   "month": "2026-02",
+   "total": 4616
+  },
+  {
+   "kev": 26,
+   "month": "2026-03",
+   "total": 6234
+  },
+  {
+   "kev": 31,
+   "month": "2026-04",
+   "total": 5810
+  },
+  {
+   "kev": 21,
+   "month": "2026-05",
+   "total": 6936
+  },
+  {
+   "kev": 23,
+   "month": "2026-06",
+   "total": 7942
+  },
+  {
+   "kev": 26,
+   "month": "2026-07",
+   "total": 9770
+  },
+  {
+   "kev": 31,
+   "month": "2026-08",
+   "total": 12255
+  },
+  {
+   "kev": 43,
+   "month": "2026-09",
+   "total": 14925
+  },
+  {
+   "kev": 36,
+   "month": "2026-10",
+   "total": 17048
+  },
+  {
+   "kev": 44,
+   "month": "2026-11",
+   "total": 17224
+  }
+ ],
+ "stats": [
+  {
+   "epss50_disp": "3,533",
+   "epss90_disp": "349",
+   "kev30_disp": "46",
+   "kev7_disp": "7"
+  }
+ ],
+ "vendors": [
+  {
+   "cve_30d": 44,
+   "kev_90d": 7,
+   "vendor": "Microsoft"
+  },
+  {
+   "cve_30d": 23,
+   "kev_90d": 8,
+   "vendor": "Cisco"
+  },
+  {
+   "cve_30d": 11,
+   "kev_90d": 4,
+   "vendor": "Google"
+  },
+  {
+   "cve_30d": 11,
+   "kev_90d": 2,
+   "vendor": "Apple"
+  },
+  {
+   "cve_30d": 10,
+   "kev_90d": 3,
+   "vendor": "Fortinet"
+  },
+  {
+   "cve_30d": 9,
+   "kev_90d": 4,
+   "vendor": "Linux"
+  },
+  {
+   "cve_30d": 8,
+   "kev_90d": 3,
+   "vendor": "Ivanti"
+  },
+  {
+   "cve_30d": 7,
+   "kev_90d": 3,
+   "vendor": "Adobe"
+  }
+ ]
+}
