@@ -1,6 +1,234 @@
 {
- "generated": "2026-12-06T23:54:34Z",
+ "generated": "2026-12-08T00:00:36Z",
  "incidents": [
+  {
+   "d": "2026-12-08",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-02",
+     "t": "当社システムに対する不正アクセスの発生および情報漏えいに関するお詫び",
+     "u": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+    }
+   ],
+   "o": "富国生命保険相互会社",
+   "oe": "Fukoku Mutual Life Insurance Company",
+   "on": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-08",
+     "t": "「フコク生命お客さまマイページ」に不正アクセス、約52万人の顧客情報が漏えいした可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/08/56991.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-08",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-26",
+     "t": "不正アクセスによるお客様情報漏えいに関するお詫びとお知らせ",
+     "u": "https://464981.com/shop/pages/important-notice-20261126"
+    }
+   ],
+   "o": "エーエフシー運営",
+   "oe": "AFC Operation",
+   "on": "https://464981.com/shop/pages/important-notice-20261126",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-08",
+     "t": "エーエフシー運営のECサイトに不正アクセス、30万2,580名の顧客情報が漏えいした可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/08/56988.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-07",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-07",
+     "t": "当社が提供するシステムへの不正アクセス及びお客様情報の漏えいの可能性に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261207592730.pdf"
+    }
+   ],
+   "o": "ODK",
+   "oe": "ODK",
+   "on": "https://www.release.tdnet.info/inbs/140120261207592730.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-07",
+     "t": "当社が提供するシステムへの不正アクセス及びお客様情報の漏えいの可能性に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261207592730.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-07",
+   "ls": "none_found",
+   "o": "甲賀市",
+   "oe": "Koka City",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-07",
+     "t": "ランサム被害で音声放送システムが一時停止 - 甲賀市",
+     "u": "https://www.security-next.com/193816"
+    }
+   ],
+   "t": "ransomware",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-07",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "日本ガス株式会社 お知らせ（エネちょポイントの運用委託先への不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ）",
+     "u": "https://www.nihongas.co.jp/news/2026/12/post-480.html"
+    }
+   ],
+   "o": "日本ガスグループ",
+   "oe": "Nihon Gas Group",
+   "on": "https://www.nihongas.co.jp/news/2026/12/post-480.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-07",
+     "t": "日本ガスグループ委託先経由でエネちょポイント3,887アカウントの情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/120018"
+    }
+   ],
+   "t": "leak",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-07",
+   "ls": "none_found",
+   "o": "産業技術総合研究所",
+   "oe": "National Institute of Advanced Industrial Science and Technology",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-07",
+     "t": "産総研の情報システムに不正アクセスがあり役職員や所外関係者の個人情報が漏えいした可能性",
+     "u": "https://cybersecurity-jp.com/news/120019"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-07",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-04",
+     "t": "エムスリー 公式発表PDF",
+     "u": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    }
+   ],
+   "o": "エムスリー",
+   "oe": "M3, Inc.",
+   "on": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-07",
+     "t": "エムスリーが運営するPoint Clubで委託先経由の6万1,650名分の情報漏えい",
+     "u": "https://cybersecurity-jp.com/news/120017"
+    }
+   ],
+   "t": "leak",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-07",
+   "ls": "none_found",
+   "o": "クラシックマネジメントグループ株式会社",
+   "oe": "Classic Management Group Co., Ltd.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-07",
+     "t": "アクティバリューズのtalkappiへの不正アクセスでゴルフ場3施設に個人情報漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/120105"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-07",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-07",
+     "t": "当社サービス「applog」への不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261207592698.pdf"
+    }
+   ],
+   "o": "オロ",
+   "oe": "ORO Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261207592698.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-07",
+     "t": "当社サービス「applog」への不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261207592698.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-07",
+   "ls": "none_found",
+   "o": "Perplexity",
+   "oe": "Perplexity",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-07",
+     "t": "AIエージェントによるサイバー攻撃とは？Perplexityの事例と対策",
+     "u": "https://cybersecurity-jp.com/column/119919"
+    }
+   ],
+   "t": "other",
+   "v": "webapp",
+   "x": "yes"
+  },
   {
    "d": "2026-12-06",
    "ls": "none_found",
@@ -102,6 +330,11 @@
      "d": "",
      "t": "オートバックスセブン 公式サイト（新着情報）",
      "u": "https://www.autobacs.co.jp/ja/index.html"
+    },
+    {
+     "d": "",
+     "t": "オートバックスセブン",
+     "u": "https://www.autobacs.co.jp/ja"
     }
    ],
    "o": "オートバックスセブン",
@@ -114,6 +347,12 @@
      "p": "2026-12-05",
      "t": "オートバックスセブンのECサイトに不正アクセス、会員最大3万8,510件が漏えいの恐れ",
      "u": "https://cybersecurity-jp.com/news/119847"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-07",
+     "t": "通販サイトで個人情報流出か、メールの不正配信も - オートバックス",
+     "u": "https://www.security-next.com/193813"
     }
    ],
    "t": "unauthorized_access",
@@ -526,6 +765,12 @@
      "p": "2026-12-04",
      "t": "厚生労働省の委託事業サイトが不正アクセスを受け、6,508名分の個人情報が漏えいしたおそれ",
      "u": "https://cybersecurity-jp.com/news/119320"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-07",
+     "t": "共育推進事業サイトで個人情報流出の可能性 - 厚労省",
+     "u": "https://www.security-next.com/193759"
     }
    ],
    "t": "unauthorized_access",
@@ -819,9 +1064,27 @@
   {
    "d": "2026-12-03",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "東急レクリエーション",
+     "u": "https://www.tokyu-rec.co.jp/"
+    },
+    {
+     "d": "",
+     "t": "東急レクリエーション 第1報（公式発表）",
+     "u": "https://www.tokyu-rec.co.jp/news/6065"
+    },
+    {
+     "d": "",
+     "t": "東急レクリエーション 第2報（公式発表）",
+     "u": "https://www.tokyu-rec.co.jp/news/6102"
+    }
+   ],
    "o": "東急レクリエーション",
    "oe": "Tokyu Recreation Co., Ltd.",
-   "os": "candidate",
+   "on": "https://www.tokyu-rec.co.jp/",
+   "os": "found",
    "s": [
     {
      "h": "cybersecurity-jp.com",
@@ -834,6 +1097,12 @@
      "p": "2026-12-03",
      "t": "「109シネマズ」で個人情報流出か - チケット販売にも影響",
      "u": "https://www.security-next.com/193709"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-07",
+     "t": "109シネマズへの不正アクセスで会員情報約170万件漏えいの可能性 東急レクリエーション",
+     "u": "https://cybersecurity-jp.com/news/119937"
     }
    ],
    "t": "unauthorized_access",
@@ -862,7 +1131,7 @@
    ],
    "o": "ビューカード",
    "oe": "View Card",
-   "on": "https://www.jreast.co.jp/card",
+   "on": "https://www.traicy.com/posts/20261202394467",
    "os": "found",
    "s": [
     {
@@ -1755,11 +2024,6 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "2026-11-25",
-     "t": "ムームードメイン緊急メンテナンス完了のお知らせ",
-     "u": "https://muumuu-domain.com/?mode=info&id=5974"
-    },
-    {
      "d": "2026-11-27",
      "t": "当社サービスに対する不正アクセスによるお客様情報の漏えいについて",
      "u": "https://pepabo.com/news/information/202611271430"
@@ -1768,11 +2032,16 @@
      "d": "2026-11-27",
      "t": "「ロリポップ！レンタルサーバー」および関連サービスに対する不正アクセスによるお客様情報の漏えいについて",
      "u": "https://lolipop.jp/info/news/8279"
+    },
+    {
+     "d": "",
+     "t": "「ロリポップ！レンタルサーバー」および関連サービスに対する不正アクセスによるお客様情報の漏えいについて",
+     "u": "https://wordpress.lolipop.jp/info/news/8279"
     }
    ],
    "o": "GMOペパボ",
    "oe": "GMO Pepabo, Inc.",
-   "on": "https://muumuu-domain.com/?mode=info&id=5974",
+   "on": "https://wordpress.lolipop.jp/info/news/8279",
    "os": "found",
    "s": [
     {
@@ -1780,6 +2049,12 @@
      "p": "2026-11-28",
      "t": "GMOペパボへの不正アクセスについてまとめてみた",
      "u": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-08",
+     "t": "「ロリポップ！レンタルサーバー」への不正アクセス、51万6,564件の顧客情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/08/56989.html"
     }
    ],
    "t": "unauthorized_access",
@@ -2174,15 +2449,34 @@
   {
    "d": "2026-11-26",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-26",
+     "t": "外部サービスにおける不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://shop.newbalance.jp/information-20261126.html"
+    },
+    {
+     "d": "",
+     "t": "ニューバランス公式ニュースリリース",
+     "u": "https://company.newbalance.jp/press/2026/p-74134"
+    }
+   ],
    "o": "ニューバランスジャパン",
    "oe": "New Balance Japan",
-   "os": "candidate",
+   "on": "https://shop.newbalance.jp/information-20261126.html",
+   "os": "found",
    "s": [
     {
      "h": "cybersecurity-jp.com",
      "p": "2026-11-26",
      "t": "ニューバランスジャパンがKARTE不正アクセスで最大約374万件の顧客情報漏えいを発表",
      "u": "https://cybersecurity-jp.com/news/118983"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-08",
+     "t": "「KARTE」への不正アクセス、最大約374万件の「ニューバランス公式オンラインストア」会員情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/08/56987.html"
     }
    ],
    "t": "unauthorized_access",
@@ -2218,9 +2512,22 @@
   {
    "d": "2026-11-26",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "不正アクセスによる情報漏えいの可能性に関するお詫びとお知らせ（令和8年11月）",
+     "u": "https://www.mext.go.jp/a_menu/mext_00012.html"
+    },
+    {
+     "d": "",
+     "t": "文部科学省",
+     "u": "https://www.mext.go.jp/"
+    }
+   ],
    "o": "文部科学省",
    "oe": "Ministry of Education, Culture, Sports, Science and Technology",
-   "os": "candidate",
+   "on": "https://www.mext.go.jp/a_menu/mext_00012.html",
+   "os": "found",
    "s": [
     {
      "h": "cybersecurity-jp.com",
@@ -2233,6 +2540,12 @@
      "p": "2026-11-27",
      "t": "政府調達情報システムのサーバから個人情報流出か - 文科省",
      "u": "https://www.security-next.com/193439"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-08",
+     "t": "文部科学省の政府調達情報システムを構成するサーバに不正アクセス、データベース内の情報が漏えいした可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/08/56990.html"
     }
    ],
    "t": "unauthorized_access",

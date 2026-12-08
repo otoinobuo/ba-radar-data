@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-06",
+ "asof": "2026-12-07",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -9,8 +9,43 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-07T00:46:45Z",
+ "generated": "2026-12-08T00:47:15Z",
  "incidents": [
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-07",
+   "dd": "",
+   "id": 3935,
+   "nd": "",
+   "nn": [],
+   "o": "NRG Energy",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-07",
+     "t": "NRG Energy discloses data breach exposing customer information",
+     "u": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-07",
+     "t": "US Power Giant NRG Reveals Customer Data Theft",
+     "u": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
+    }
+   ],
+   "sec": "other",
+   "st": "",
+   "t": "ransomware",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "yes"
+  },
   {
    "a": null,
    "bd": "",
@@ -107,14 +142,26 @@
      "p": "2026-12-04",
      "t": "DoorDash says AI tools used to steal user data",
      "u": "https://therecord.media/doordash-data-breach-used-ai-tools"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-07",
+     "t": "DoorDash data breach leaks over 273M customers’ addresses",
+     "u": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-07",
+     "t": "DoorDash hack allegedly exposed 274 million email addresses",
+     "u": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
     }
    ],
    "sec": "technology",
    "st": "",
-   "t": "data_breach",
-   "v": "unknown",
+   "t": "ransomware",
+   "v": "webapp_vuln",
    "vl": [],
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "a": null,
@@ -1835,6 +1882,30 @@
      "p": "2026-12-04",
      "t": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
      "u": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-07",
+     "t": "Microsoft Warns of Exploited Exchange Zero-Day",
+     "u": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-07",
+     "t": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+     "u": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-07",
+     "t": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+     "u": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-07",
+     "t": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+     "u": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
     }
    ],
    "sec": "technology",
@@ -114788,15 +114859,15 @@
   {
    "hhs": 0,
    "m": "2026-12",
-   "n": 17,
+   "n": 18,
    "pc": {
     "hhs": 0,
-    "press": 6,
+    "press": 7,
     "sec8k": 0,
     "stateag": 11
    },
-   "press": 6,
-   "ransomware": 2,
+   "press": 7,
+   "ransomware": 4,
    "sec8k": 0,
    "stateag": 11
   }
@@ -114904,15 +114975,15 @@
     "ca": 55,
     "hhs": 0,
     "me": 0,
-    "press": 33,
+    "press": 34,
     "sec8k": 0,
     "stateag": 55
    },
    "claim": 4,
-   "claim_checked": 81,
+   "claim_checked": 82,
    "ext_no": 1,
-   "ext_unknown": 70,
-   "ext_yes": 10,
+   "ext_unknown": 69,
+   "ext_yes": 12,
    "lag": {
     "by_ch": {
      "ca": {
@@ -114933,19 +115004,19 @@
     "median": 90,
     "p90": 303
    },
-   "n": 81,
+   "n": 82,
    "official_only": 48,
-   "press_only": 26,
-   "prev": 133,
-   "route_unknown": 52,
+   "press_only": 27,
+   "prev": 128,
+   "route_unknown": 51,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 3,
     "email_phishing": 12,
     "insider": 1,
     "third_party": 6,
-    "unknown": 52,
-    "webapp_vuln": 6
+    "unknown": 51,
+    "webapp_vuln": 8
    },
    "sectors": {
     "education": 6,
@@ -114953,15 +115024,15 @@
     "government": 10,
     "healthcare": 20,
     "manufacturing": 2,
-    "other": 4,
+    "other": 5,
     "professional_services": 7,
     "retail": 7,
     "technology": 15
    },
    "types": {
     "bec": 4,
-    "data_breach": 67,
-    "ransomware": 10
+    "data_breach": 66,
+    "ransomware": 12
    },
    "vuln": 5,
    "vulns_top": [
@@ -115026,7 +115097,7 @@
      "p": "Oracle PeopleSoft"
     }
    ],
-   "yoy": 76
+   "yoy": 68
   },
   "365": {
    "affected": {
@@ -115048,15 +115119,15 @@
     "ca": 585,
     "hhs": 505,
     "me": 0,
-    "press": 59,
+    "press": 60,
     "sec8k": 20,
     "stateag": 585
    },
    "claim": 10,
-   "claim_checked": 395,
+   "claim_checked": 396,
    "ext_no": 36,
-   "ext_unknown": 1008,
-   "ext_yes": 57,
+   "ext_unknown": 1007,
+   "ext_yes": 59,
    "lag": {
     "by_ch": {
      "ca": {
@@ -115087,11 +115158,11 @@
     "median": 101,
     "p90": 357
    },
-   "n": 1101,
+   "n": 1102,
    "official_only": 1042,
-   "press_only": 47,
+   "press_only": 48,
    "prev": 795,
-   "route_unknown": 817,
+   "route_unknown": 816,
    "routes": {
     "cloud_misconfig": 4,
     "credential": 23,
@@ -115101,8 +115172,8 @@
     "misdirected": 22,
     "physical": 3,
     "third_party": 48,
-    "unknown": 817,
-    "webapp_vuln": 30
+    "unknown": 816,
+    "webapp_vuln": 32
    },
    "sectors": {
     "education": 48,
@@ -115110,16 +115181,16 @@
     "government": 33,
     "healthcare": 648,
     "manufacturing": 21,
-    "other": 49,
+    "other": 50,
     "professional_services": 79,
     "retail": 39,
     "technology": 91
    },
    "types": {
     "bec": 5,
-    "data_breach": 580,
+    "data_breach": 579,
     "intrusion": 489,
-    "ransomware": 27
+    "ransomware": 29
    },
    "vuln": 18,
    "vulns_top": [
@@ -115201,20 +115272,20 @@
     "p90": 0,
     "sum": 0
    },
-   "both": 2,
+   "both": 0,
    "ch": {
-    "ca": 14,
+    "ca": 11,
     "hhs": 0,
     "me": 0,
-    "press": 8,
+    "press": 7,
     "sec8k": 0,
-    "stateag": 14
+    "stateag": 11
    },
    "claim": 0,
-   "claim_checked": 20,
+   "claim_checked": 18,
    "ext_no": 1,
-   "ext_unknown": 15,
-   "ext_yes": 4,
+   "ext_unknown": 12,
+   "ext_yes": 5,
    "lag": {
     "by_ch": {
      "ca": {
@@ -115235,30 +115306,30 @@
     "median": 49,
     "p90": 139
    },
-   "n": 20,
-   "official_only": 12,
-   "press_only": 6,
-   "prev": 17,
-   "route_unknown": 10,
+   "n": 18,
+   "official_only": 11,
+   "press_only": 7,
+   "prev": 19,
+   "route_unknown": 8,
    "routes": {
     "credential": 1,
-    "email_phishing": 3,
+    "email_phishing": 2,
     "insider": 1,
     "third_party": 2,
-    "unknown": 10,
-    "webapp_vuln": 3
+    "unknown": 8,
+    "webapp_vuln": 4
    },
    "sectors": {
-    "finance": 3,
+    "finance": 2,
     "government": 3,
-    "healthcare": 4,
-    "other": 2,
+    "healthcare": 2,
+    "other": 3,
     "retail": 3,
     "technology": 5
    },
    "types": {
-    "data_breach": 17,
-    "ransomware": 3
+    "data_breach": 14,
+    "ransomware": 4
    },
    "vuln": 0,
    "vulns_top": [],
@@ -115281,18 +115352,18 @@
    },
    "both": 12,
    "ch": {
-    "ca": 178,
+    "ca": 177,
     "hhs": 107,
     "me": 0,
-    "press": 59,
-    "sec8k": 2,
-    "stateag": 178
+    "press": 60,
+    "sec8k": 1,
+    "stateag": 177
    },
    "claim": 10,
-   "claim_checked": 323,
+   "claim_checked": 322,
    "ext_no": 12,
-   "ext_unknown": 285,
-   "ext_yes": 26,
+   "ext_unknown": 282,
+   "ext_yes": 28,
    "lag": {
     "by_ch": {
      "ca": {
@@ -115318,11 +115389,11 @@
     "median": 77,
     "p90": 334
    },
-   "n": 323,
-   "official_only": 264,
-   "press_only": 47,
+   "n": 322,
+   "official_only": 262,
+   "press_only": 48,
    "prev": 273,
-   "route_unknown": 232,
+   "route_unknown": 229,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 9,
@@ -115331,25 +115402,25 @@
     "misdirected": 10,
     "physical": 1,
     "third_party": 17,
-    "unknown": 232,
-    "webapp_vuln": 16
+    "unknown": 229,
+    "webapp_vuln": 18
    },
    "sectors": {
     "education": 24,
     "finance": 28,
     "government": 21,
     "healthcare": 155,
-    "manufacturing": 5,
-    "other": 13,
+    "manufacturing": 4,
+    "other": 14,
     "professional_services": 27,
-    "retail": 15,
+    "retail": 14,
     "technology": 35
    },
    "types": {
     "bec": 5,
-    "data_breach": 200,
-    "intrusion": 100,
-    "ransomware": 18
+    "data_breach": 198,
+    "intrusion": 99,
+    "ransomware": 20
    },
    "vuln": 10,
    "vulns_top": [
@@ -115414,7 +115485,7 @@
      "p": "GL.iNet"
     }
    ],
-   "yoy": 208
+   "yoy": 207
   },
   "all": {
    "affected": {
@@ -115436,15 +115507,15 @@
     "ca": 1744,
     "hhs": 843,
     "me": 0,
-    "press": 59,
+    "press": 60,
     "sec8k": 63,
     "stateag": 1744
    },
    "claim": 10,
-   "claim_checked": 395,
+   "claim_checked": 396,
    "ext_no": 86,
-   "ext_unknown": 2366,
-   "ext_yes": 163,
+   "ext_unknown": 2365,
+   "ext_yes": 165,
    "lag": {
     "by_ch": {
      "ca": {
@@ -115475,11 +115546,11 @@
     "median": 123,
     "p90": 349
    },
-   "n": 2615,
+   "n": 2616,
    "official_only": 2556,
-   "press_only": 47,
+   "press_only": 48,
    "prev": null,
-   "route_unknown": 1950,
+   "route_unknown": 1949,
    "routes": {
     "cloud_misconfig": 9,
     "credential": 72,
@@ -115489,8 +115560,8 @@
     "misdirected": 51,
     "physical": 7,
     "third_party": 123,
-    "unknown": 1950,
-    "webapp_vuln": 82
+    "unknown": 1949,
+    "webapp_vuln": 84
    },
    "sectors": {
     "education": 139,
@@ -115498,16 +115569,16 @@
     "government": 79,
     "healthcare": 1263,
     "manufacturing": 63,
-    "other": 207,
+    "other": 208,
     "professional_services": 210,
     "retail": 109,
     "technology": 248
    },
    "types": {
     "bec": 5,
-    "data_breach": 1675,
+    "data_breach": 1674,
     "intrusion": 828,
-    "ransomware": 107
+    "ransomware": 109
    },
    "vuln": 66,
    "vulns_top": [

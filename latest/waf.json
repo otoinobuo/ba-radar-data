@@ -1,22 +1,42 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "coverage": {
-  "any": 22,
-  "kev90": 115,
+  "any": 21,
+  "kev90": 112,
   "per_vendor": {
    "akamai": 0,
    "aws": 2,
    "azure": 0,
-   "cloudflare": 15,
+   "cloudflare": 14,
    "crowdsec": 13,
    "crs": 1,
    "gcp": 1,
    "imperva": 4,
    "wafcharm": 6
   },
-  "radar_obs": 14,
-  "radar_only": 10,
+  "radar_obs": 17,
+  "radar_only": 11,
   "rows": [
+   {
+    "added": "2026-12-07",
+    "c": "CVE-2026-145693",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [
+     "us"
+    ],
+    "p": "Microsoft Exchange Server",
+    "src": "kev"
+   },
    {
     "added": "2026-12-04",
     "c": "CVE-2026-80326",
@@ -67,7 +87,9 @@
      "imperva": null,
      "wafcharm": null
     },
-    "obs": [],
+    "obs": [
+     "us"
+    ],
     "p": "Microsoft Azure API Management (APIM)",
     "src": "kev"
    },
@@ -2152,82 +2174,6 @@
     "src": "kev"
    },
    {
-    "added": "2026-09-09",
-    "c": "CVE-2026-87491",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Google Chromium V8",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-09",
-    "c": "CVE-2026-20079",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": {
-      "d": "2026-04-15",
-      "t": "WAF - WAF Release - 2026-04-15",
-      "u": "https://developers.cloudflare.com/changelog/post/2026-04-15-waf-release/"
-     },
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Cisco Secure Firewall Management Center (FMC) and Security Cloud Control (SCC)…",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-09",
-    "c": "CVE-2026-19490",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Citrix NetScaler",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-09",
-    "c": "CVE-2025-25249",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Fortinet Multiple Products",
-    "src": "kev"
-   },
-   {
     "added": "",
     "c": "CVE-2026-72898",
     "cov": {
@@ -2327,6 +2273,26 @@
     },
     "obs": [
      "jp"
+    ],
+    "p": "",
+    "src": "radar"
+   },
+   {
+    "added": "",
+    "c": "CVE-2026-42897",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [
+     "us"
     ],
     "p": "",
     "src": "radar"
@@ -2464,12 +2430,12 @@
     "src": "radar"
    }
   ],
-  "targets": 125
+  "targets": 123
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-07T01:30:15Z",
+ "generated": "2026-12-08T01:30:20Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -2615,7 +2581,7 @@
  "totals": {
   "items_all": 430,
   "n30": 44,
-  "n90": 118,
+  "n90": 115,
   "since": "2022-02-01",
   "vendors30": 8
  },
@@ -3875,120 +3841,6 @@
    "u": "https://developers.cloudflare.com/changelog/post/2026-09-10-emergency-waf-release/",
    "v": "cloudflare",
    "ver": "2026-09-10 Emergency"
-  },
-  {
-   "cve": [
-    "CVE-2019-5418",
-    "CVE-2024-8181",
-    "CVE-2026-41940",
-    "CVE-2026-46725",
-    "CVE-2026-63030"
-   ],
-   "d": "2026-09-09",
-   "k": "rules_update",
-   "t": "fix(appsec): urldecode before lowercase on raw zones (#1872)",
-   "u": "https://github.com/crowdsecurity/hub/commit/a3cc20eb85d6b11372475324330f9b214570d282",
-   "v": "crowdsec",
-   "ver": ""
-  },
-  {
-   "cve": [
-    "CVE-2025-57819",
-    "CVE-2002-1131",
-    "CVE-2007-0885",
-    "CVE-2014-5181",
-    "CVE-2018-11511",
-    "CVE-2018-13317",
-    "CVE-2019-9762",
-    "CVE-2020-10987",
-    "CVE-2020-13640",
-    "CVE-2020-25078",
-    "CVE-2020-37123",
-    "CVE-2020-5902",
-    "CVE-2020-8656",
-    "CVE-2021-26072",
-    "CVE-2021-26294",
-    "CVE-2021-32478",
-    "CVE-2021-34427",
-    "CVE-2022-25322",
-    "CVE-2022-26134",
-    "CVE-2022-31499",
-    "CVE-2022-3236",
-    "CVE-2022-3254",
-    "CVE-2022-38627",
-    "CVE-2023-0297",
-    "CVE-2023-23063",
-    "CVE-2023-24000",
-    "CVE-2023-3169",
-    "CVE-2023-3197",
-    "CVE-2023-6000",
-    "CVE-2024-0204",
-    "CVE-2024-28255",
-    "CVE-2024-29028",
-    "CVE-2024-32870",
-    "CVE-2024-3408",
-    "CVE-2024-38816",
-    "CVE-2024-41713",
-    "CVE-2024-5057",
-    "CVE-2024-51482",
-    "CVE-2024-51567",
-    "CVE-2024-51977",
-    "CVE-2024-6671",
-    "CVE-2024-7593",
-    "CVE-2024-8911",
-    "CVE-2024-8963",
-    "CVE-2024-9465",
-    "CVE-2025-10353",
-    "CVE-2025-13956",
-    "CVE-2025-15503",
-    "CVE-2025-24582",
-    "CVE-2025-24786",
-    "CVE-2025-27222",
-    "CVE-2025-27223",
-    "CVE-2025-28367",
-    "CVE-2025-29306",
-    "CVE-2025-36604",
-    "CVE-2025-40552",
-    "CVE-2025-4689",
-    "CVE-2025-47812",
-    "CVE-2025-49132",
-    "CVE-2025-53693",
-    "CVE-2025-54249",
-    "CVE-2025-55748",
-    "CVE-2025-55749",
-    "CVE-2025-56520",
-    "CVE-2025-59528",
-    "CVE-2025-61678",
-    "CVE-2025-61882",
-    "CVE-2025-66039",
-    "CVE-2025-8110",
-    "CVE-2026-0926",
-    "CVE-2026-1207",
-    "CVE-2026-1281",
-    "CVE-2026-1557",
-    "CVE-2026-20127",
-    "CVE-2026-26980",
-    "CVE-2026-61511",
-    "CVE-2026-72898",
-    "CVE-2026-9082"
-   ],
-   "d": "2026-09-09",
-   "k": "rules_update",
-   "t": "fix(appsec): urldecode before lowercase on pre-decoded zones (#1873)",
-   "u": "https://github.com/crowdsecurity/hub/commit/ebcaa6ca41ee85ef8838c4106caf1340e2043a2e",
-   "v": "crowdsec",
-   "ver": ""
-  },
-  {
-   "cve": [
-    "CVE-2026-75650"
-   ],
-   "d": "2026-09-09",
-   "k": "rules_update",
-   "t": "add vpatch rule for CVE-2026-75650 (#1884)",
-   "u": "https://github.com/crowdsecurity/hub/commit/e4d56fffeb12565f1a7dc0aaac74301bf74111cb",
-   "v": "crowdsec",
-   "ver": ""
   }
  ],
  "vendor_table": [
@@ -4115,7 +3967,7 @@
    "lt": "fix(crs-exclusion-plugin-google-oauth2): point data URLs at the existing sec-lists folder (#2035)",
    "lu": "https://github.com/crowdsecurity/hub/commit/410c62bc992bac603af605d968bf076961ba58ea",
    "n30": 7,
-   "n90": 23,
+   "n90": 20,
    "name": "CrowdSec",
    "v": "crowdsec",
    "ver": ""
