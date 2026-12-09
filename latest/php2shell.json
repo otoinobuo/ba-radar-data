@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "cves": [
   "CVE-2026-109618",
   "CVE-2026-109619"
@@ -8,17 +8,17 @@
   {
    "d": "2026-10-21",
    "n": {
-    "attempts_observed": 9,
+    "attempts_observed": 10,
     "compromise_confirmed": 0,
     "compromise_reported": 0,
     "excluded": 0,
-    "not_observed": 5
+    "not_observed": 4
    }
   },
   {
    "d": "2026-10-22",
    "n": {
-    "attempts_observed": 9,
+    "attempts_observed": 10,
     "compromise_confirmed": 0,
     "compromise_reported": 0,
     "excluded": 2,
@@ -28,7 +28,7 @@
   {
    "d": "2026-10-23",
    "n": {
-    "attempts_observed": 0,
+    "attempts_observed": 1,
     "compromise_confirmed": 0,
     "compromise_reported": 0,
     "excluded": 0,
@@ -38,7 +38,7 @@
   {
    "d": "2026-10-24",
    "n": {
-    "attempts_observed": 0,
+    "attempts_observed": 2,
     "compromise_confirmed": 0,
     "compromise_reported": 0,
     "excluded": 0,
@@ -51,16 +51,16 @@
     "attempts_observed": 0,
     "compromise_confirmed": 0,
     "compromise_reported": 0,
-    "excluded": 0,
+    "excluded": 1,
     "not_observed": 0
    }
   },
   {
    "d": "2026-10-26",
    "n": {
-    "attempts_observed": 0,
+    "attempts_observed": 2,
     "compromise_confirmed": 0,
-    "compromise_reported": 0,
+    "compromise_reported": 1,
     "excluded": 0,
     "not_observed": 0
    }
@@ -68,7 +68,7 @@
   {
    "d": "2026-10-27",
    "n": {
-    "attempts_observed": 0,
+    "attempts_observed": 2,
     "compromise_confirmed": 0,
     "compromise_reported": 0,
     "excluded": 0,
@@ -78,7 +78,7 @@
   {
    "d": "2026-10-28",
    "n": {
-    "attempts_observed": 0,
+    "attempts_observed": 2,
     "compromise_confirmed": 0,
     "compromise_reported": 0,
     "excluded": 0,
@@ -90,7 +90,7 @@
    "n": {
     "attempts_observed": 0,
     "compromise_confirmed": 0,
-    "compromise_reported": 0,
+    "compromise_reported": 1,
     "excluded": 0,
     "not_observed": 0
    }
@@ -230,7 +230,7 @@
    "n": {
     "attempts_observed": 0,
     "compromise_confirmed": 0,
-    "compromise_reported": 0,
+    "compromise_reported": 1,
     "excluded": 0,
     "not_observed": 0
    }
@@ -290,7 +290,7 @@
    "n": {
     "attempts_observed": 0,
     "compromise_confirmed": 0,
-    "compromise_reported": 0,
+    "compromise_reported": 1,
     "excluded": 0,
     "not_observed": 0
    }
@@ -494,32 +494,42 @@
     "excluded": 0,
     "not_observed": 0
    }
+  },
+  {
+   "d": "2026-12-09",
+   "n": {
+    "attempts_observed": 0,
+    "compromise_confirmed": 0,
+    "compromise_reported": 0,
+    "excluded": 0,
+    "not_observed": 0
+   }
   }
  ],
  "disclosed": "2026-10-21",
  "edition": "php2shell",
  "feeds_n": 40,
  "feeds_ok": 40,
- "generated": "2026-12-08T14:31:01Z",
+ "generated": "2026-12-09T02:30:45Z",
  "headline": {
-  "attempts": 18,
+  "attempts": 29,
   "confirmed": 0,
-  "days": 48,
-  "excluded": 2,
+  "days": 49,
+  "excluded": 3,
   "investigating": 1,
-  "latest_success": "",
-  "not_observed": 8,
-  "publishers": 27,
-  "reported": 0,
-  "success": 0,
-  "total": 28,
-  "victims": 0
+  "latest_success": "2026-11-18",
+  "not_observed": 7,
+  "publishers": 38,
+  "reported": 4,
+  "success": 4,
+  "total": 43,
+  "victims": 25
  },
  "kev": [
   {
    "added": "2026-10-26",
    "c": "CVE-2026-109618",
-   "checked": "2026-12-08T14:30:59Z",
+   "checked": "2026-12-09T02:30:44Z",
    "due": "2026-10-29",
    "listed": true,
    "rw": "Unknown"
@@ -527,7 +537,7 @@
   {
    "added": "2026-10-26",
    "c": "CVE-2026-109619",
-   "checked": "2026-12-08T14:30:59Z",
+   "checked": "2026-12-09T02:30:44Z",
    "due": "2026-10-29",
    "listed": true,
    "rw": "Unknown"
@@ -536,8 +546,8 @@
  "method": {
   "limits": "Successful compromises are under-reported and often disclosed weeks later, so a low count is a floor, not an all-clear. Attack-attempt volumes come from very different vantage points (one honeypot fleet versus a global CDN) and are not comparable with each other. Exposure and patching figures are third-party measurements from banners, which miss back-ported fixes and lag real updates.",
   "limits_ja": "侵害の成立は報告されにくく、公表も数週間遅れることが多い。少ない数は下限であって安全宣言ではない。攻撃試行の件数は観測点(ハニーポット群と世界規模の CDN など)がまったく違い、互いに比べられない。露出数と修正率は第三者がバナーから測った値で、バックポートされた修正を見落とし、実際の更新より遅れて出る。",
-  "sources": "Government advisories, vendor research and the security press are read twice a day; matching items become candidates for review. Candidates are never published as they are: a report is listed only after its primary page has been read and the status below assigned.",
-  "sources_ja": "政府の注意喚起、企業の研究発表、セキュリティ報道を 1 日 2 回読み、該当する項目を確認待ちの候補にする。候補はそのまま公開しない。一次の頁を読んで下の区分を付けた報告だけを載せる。",
+  "sources": "Government advisories, vendor research and the security press are read once a day; matching items become candidates for review. Candidates are never published as they are: a report is listed only after its primary page has been read and the status below assigned.",
+  "sources_ja": "政府の注意喚起、企業の研究発表、セキュリティ報道を 1 日 1 回読み、該当する項目を確認待ちの候補にする。候補はそのまま公開しない。一次の頁を読んで下の区分を付けた報告だけを載せる。",
   "statuses": "Every other report is kept for context: exploitation attempts with no compromise stated (honeypots, WAF telemetry, sensor networks), statements that no exploitation has been observed, and early attributions that were later withdrawn or corrected. One report has one status; if a publisher changes its account, the entry is updated and the change dated.",
   "statuses_ja": "ほかの報告も文脈として残す。侵害の記載がない悪用試行の観測(ハニーポット・WAF・センサー網)、悪用を観測していないという表明、後に撤回・訂正された初期の帰属。1 つの報告に区分は 1 つ。発表元が説明を変えたときは項目を更新し、変更日を記す。",
   "success": "An attack counts as successful only when a real system (not a honeypot or a lab) is said to have been compromised through CVE-2026-109618 or CVE-2026-109619. 'Confirmed' means the victim itself or a government authority says so; 'reported' means a security firm or researcher says so about victims it has seen. The headline figure is the number of such reports, not the number of victims; victims are added up only where a report states a number.",
@@ -794,7 +804,7 @@
    "ja": "PHP2Shell とは別の欠陥。設定で session.serialize_handler を php_binary か php_serialize にし、アプリが session_start() の前に ini_set() で php に切り替え、セッションのアップロード進捗が有効(既定)のまま、というまれな組み合わせでだけ起きる。PHP は次の定例の修正版で直すとし、それまでは session.upload_progress.enabled=0 にするよう勧めている。これは 10/21 に CVE-2026-109619 の回避策として挙がっていた設定で、適用済みならそのまま維持すればよいとしている。影響する版と深刻度は未公表。",
    "kev": {
     "added": "",
-    "checked": "2026-12-08T14:30:59Z",
+    "checked": "2026-12-09T02:30:44Z",
     "listed": false
    },
    "pub": "PHP",
@@ -803,6 +813,285 @@
   }
  ],
  "reports": [
+  {
+   "cc": "",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-11-18",
+   "en": "From an operator's exposed command server, SOCRadar reports a campaign that used PHP2Shell from 21 October, attacked 595 addresses in 57 countries and stole credentials and data from 404 hosts. Not every compromised host is attributed to PHP2Shell (the operator also used other tools), so no victim count is taken from this report.",
+   "id": "socradar-ai-agent-c2",
+   "inv": false,
+   "ja": "SOCRadar は、公開状態だった攻撃者の指令サーバの解析から、10/21 から PHP2Shell を使い 57 か国の 595 のアドレスを攻撃し、404 ホストから認証情報やデータを抜いた攻撃を報告した。侵害の一部は別の道具によるもので、全部が PHP2Shell によるとはされていないため、被害数にはこの報告の数を入れていない。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "SOCRadar",
+   "s": "compromise_reported",
+   "src": "ledger",
+   "t": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+   "u": "https://socradar.io/blog/php2shell-ai-agents-credential-harvesting/",
+   "upd": ""
+  },
+  {
+   "cc": "IL",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-11-12",
+   "en": "Check Point says attackers used PHP2Shell in the Mobile Access portal of unpatched Security Gateways (30 Oct to 4 Nov), then a Gaia privilege escalation (CVE-2026-123039) to gain root. It says a couple of dozen unpatched customer systems in one region were compromised, some with destructive wiping; fixes had been available since 23 October.",
+   "id": "checkpoint-gateway-1112",
+   "inv": false,
+   "ja": "Check Point は、未修正のゲートウェイの Mobile Access ポータルが PHP2Shell で侵入され (10/30〜11/4)、Gaia の権限昇格 (CVE-2026-123039) で root を取られたと公表した。1 地域の未修正機 20 数台が侵害され、一部ではデータの破壊も起きた。修正は 10/23 から出ていた。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "Check Point",
+   "s": "compromise_reported",
+   "src": "ledger",
+   "t": "Security Advisory: Active Exploitation of PHP2Shell and Local Privilege Escalation",
+   "u": "https://blog.checkpoint.com/security/security-advisory-active-exploitation-of-php2shell-and-local-privilege-escalation/",
+   "upd": ""
+  },
+  {
+   "cc": "US",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-29",
+   "en": "Palo Alto Networks says PHP2Shell is being actively exploited against internet-exposed PAN-OS management interfaces, that it independently verified the results Dream reported, and that about 0.02% of its installed base was impacted and contacted. This is the same campaign as Dream's report, from the device vendor.",
+   "id": "paloalto-unit42-panos",
+   "inv": false,
+   "ja": "Palo Alto Networks は、ネットに公開された PAN-OS の管理画面に PHP2Shell の悪用が及んでいるとし、Dream が報告した結果を独自に確かめた。設置台数の約 0.02% が影響を受け、個別に連絡したという。Dream の報告と同じ攻撃を、機器のベンダーの側から述べたもの。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "Palo Alto Networks (Unit 42)",
+   "s": "compromise_reported",
+   "src": "ledger",
+   "t": "Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619",
+   "u": "https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/",
+   "upd": ""
+  },
+  {
+   "cc": "US",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-28",
+   "en": "Wordfence recorded about 77,600 related requests from over 2,000 addresses between 23 and 27 October, and says it knows of no WordPress site compromised through PHP2Shell; its cleaning and incident-response teams had handled none.",
+   "id": "wordfence-1028",
+   "inv": false,
+   "ja": "Wordfence は 10/23〜27 に 2,000 超のアドレスから約 7.8 万件の関連リクエストを記録したが、PHP2Shell で侵害された WordPress サイトは把握しておらず、自社の駆除・対応チームも 1 件も扱っていないとした。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "Wordfence",
+   "s": "attempts_observed",
+   "src": "ledger",
+   "t": "PHP2Shell Update: Still No Confirmed WordPress Compromises, and Answers to the Questions We're Hearing Most",
+   "u": "https://www.wordfence.com/blog/2026/10/php2shell-update-still-no-confirmed-wordpress-compromises-and-answers-to-the-questions-were-hearing-most/",
+   "upd": ""
+  },
+  {
+   "cc": "US",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-28",
+   "en": "Morphisec reports a customer's Windows IIS server on which the PHP handler started a command shell and a packed binary before its agent blocked the in-memory payload. It attributes the chain to PHP2Shell from its shape, but says it did not detect PHP2Shell itself, and does not call the server compromised.",
+   "id": "morphisec-iis",
+   "inv": false,
+   "ja": "Morphisec は、顧客の Windows IIS サーバ 1 台で PHP の処理からコマンドシェルとバイナリが起動され、その後のメモリ上の攻撃を自社製品が止めた事例を報告した。流れの形から PHP2Shell と判断したが、PHP2Shell そのものは検知しておらず、侵害とは書いていない。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "Morphisec",
+   "s": "attempts_observed",
+   "src": "ledger",
+   "t": "PHP2Shell Is Hitting Windows Servers in the Wild. We Stopped It.",
+   "u": "https://www.morphisec.com/blog/php2shell-is-hitting-windows-servers-in-the-wild-we-stopped-it/",
+   "upd": ""
+  },
+  {
+   "cc": "US",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-27",
+   "en": "Wiz saw a limited number of exploitation attempts in its telemetry, none of which succeeded end to end.",
+   "id": "wiz-attempts",
+   "inv": false,
+   "ja": "Wiz は自社の観測データで少数の悪用の試行を確認したが、最後まで成功したものはないとした。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "Wiz",
+   "s": "attempts_observed",
+   "src": "ledger",
+   "t": "PHP2Shell: Exploitation Attempts and Remediation Trends",
+   "u": "https://www.wiz.io/blog/php2shell-exploitation-so-far",
+   "upd": ""
+  },
+  {
+   "cc": "",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-27",
+   "en": "SOCRadar found PHP2Shell attack tooling, added on 21 October, on the server of a group behind an earlier extortion campaign against Japanese real-estate sites. It states that the extortion did not use PHP2Shell and that the files show no successful exploitation of a live target.",
+   "id": "socradar-jp-extortion-staging",
+   "inv": false,
+   "ja": "日本の不動産サイトを狙った恐喝 (10/9〜11) の攻撃者のサーバに、10/21 に追加された PHP2Shell の攻撃道具があった。SOCRadar は、恐喝の侵入に PHP2Shell は使われておらず、実在の標的への悪用成功の記録もないとしている。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "SOCRadar",
+   "s": "attempts_observed",
+   "src": "ledger",
+   "t": "PHP2Shell Weaponized After Japanese Real Estate Extortion",
+   "u": "https://socradar.io/blog/php2shell-weaponized-japanese-real-estate-extortion/",
+   "upd": ""
+  },
+  {
+   "cc": "US",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-26",
+   "en": "Shadowserver said its honeypot sensors had seen many PHP exploitation attempts over the past week, with no confirmed exploitation so far.",
+   "id": "shadowserver-honeypot",
+   "inv": false,
+   "ja": "Shadowserver は、この 1 週間ハニーポットで PHP を狙う試行を多数観測しているが、悪用の成功は確認していないとした。",
+   "nv": null,
+   "pt": "researcher",
+   "pub": "The Shadowserver Foundation",
+   "s": "attempts_observed",
+   "src": "ledger",
+   "t": "Post on Bluesky (26 October 2026)",
+   "u": "https://bsky.app/profile/shadowserver.bsky.social/post/3mys2n4q6xc23",
+   "upd": ""
+  },
+  {
+   "cc": "IL",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-26",
+   "en": "From artefacts of an AI-assisted campaign, Dream reports that attackers used PHP2Shell on internet-exposed PAN-OS management interfaces and a Linux kernel flaw (Fragnesia) to gain root on 25 firewalls and management servers in the US, Japan, Taiwan and South Korea. The count comes from the attackers' own success logs, not from the victims.",
+   "id": "dream-panos-rooted",
+   "inv": false,
+   "ja": "Dream は、AI を使った攻撃の痕跡から、ネットに公開された PAN-OS の管理画面に PHP2Shell で侵入し、Linux カーネルの欠陥 (Fragnesia) で root を取った攻撃を報告した。米国・日本・台湾・韓国のファイアウォールと管理サーバ 25 台が root を取られたとする。台数は攻撃者側の成功記録から数えたもので、被害側の調査ではない。",
+   "nv": 25,
+   "pt": "researcher",
+   "pub": "Dream",
+   "s": "compromise_reported",
+   "src": "ledger",
+   "t": "Chained PHP2Shell Exploit Roots 25 Servers, including US Government Servers",
+   "u": "https://dreamgroup.com/blog/chained-php2shell-exploit-roots-25-servers",
+   "upd": "2026-10-29"
+  },
+  {
+   "cc": "FR",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-26",
+   "en": "In an update to its alert, CERT-FR says it has seen exploitation attempts against specific PHP deployments. It does not mention any compromise.",
+   "id": "certfr-ale-014",
+   "inv": false,
+   "ja": "CERT-FR は注意喚起の更新で、特定の PHP 構成を狙った悪用の試行を確認したとした。侵害には触れていない。",
+   "nv": null,
+   "pt": "government",
+   "pub": "CERT-FR",
+   "s": "attempts_observed",
+   "src": "ledger",
+   "t": "[Màj] Multiples vulnérabilités dans PHP (21 octobre 2026)",
+   "u": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/",
+   "upd": ""
+  },
+  {
+   "cc": "US",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-25",
+   "en": "On 23 October Unit 42 linked post-exploitation activity at a European government agency to PHP2Shell; on 25 October it retracted this, saying it could not confirm that initial access was tied to these CVEs.",
+   "id": "unit42-eu-gov-retracted",
+   "inv": false,
+   "ja": "Unit 42 は 10/23 に欧州の政府機関への侵入後の活動を PHP2Shell と結び付けたが、10/25 に初期侵入をこの CVE と確認できないとして撤回した。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "Palo Alto Networks (Unit 42)",
+   "s": "excluded",
+   "src": "ledger",
+   "t": "Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619",
+   "u": "https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/",
+   "upd": ""
+  },
+  {
+   "cc": "",
+   "cve": [
+    "CVE-2026-109618"
+   ],
+   "d": "2026-10-24",
+   "en": "A researcher's own disposable honeypots recorded shells spawned on 24 October by an attack consistent with CVE-2026-109618. Only the honeypots were hit; no real victim was involved. Press reports of 'successful exploitation in the wild' on 26 October refer to this.",
+   "id": "karimi-honeypot-rce",
+   "inv": false,
+   "ja": "研究者が自分で置いた使い捨てのハニーポットで、10/24 に CVE-2026-109618 と整合する攻撃によりシェルが起動された。対象はハニーポットだけで、実在の被害者はいない。10/26 の「実環境で悪用成功」という報道はこの件を指す。",
+   "nv": null,
+   "pt": "researcher",
+   "pub": "Adel Karimi (researcher)",
+   "s": "attempts_observed",
+   "src": "ledger",
+   "t": "PHP2Shell exploitation observed: packet-to-process RCE evidence",
+   "u": "https://github.com/0x4D31/honeypot-data/blob/main/reports/php2shell/2026-10-24-confirmed-rce.md",
+   "upd": ""
+  },
+  {
+   "cc": "SG",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-24",
+   "en": "CYFIRMA reports a suspected North Korea-linked operator listing 216 possibly unpatched PHP hosts and probing them, with web-shell attempts seen. It states that being on the list means targeting, not compromise.",
+   "id": "cyfirma-dprk-staging",
+   "inv": false,
+   "ja": "CYFIRMA は、北朝鮮系とみられる運用者が未修正の可能性がある PHP ホスト 216 台を選んで検査し、ウェブシェル設置の試行も見られたと報告した。リストに載ったことは侵害を意味しないと明記している。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "CYFIRMA",
+   "s": "attempts_observed",
+   "src": "ledger",
+   "t": "CYFIRMA Threat Advisory: Suspected DPRK Campaign Staging PHP2Shell Targeting Against Global PHP Infrastructure",
+   "u": "https://www.cyfirma.com/research/cyfirma-threat-advisory-suspected-dprk-campaign-staging-php2shell-targeting-against-global-php-infrastructure/",
+   "upd": ""
+  },
+  {
+   "cc": "US",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-23",
+   "en": "CrowdStrike assessed that turning the public proof-of-concept code into reliable remote code execution is hard, and said it had seen only probing and failed attempts, with no successful exploitation in the wild or in its honeypots.",
+   "id": "crowdstrike-weaponization",
+   "inv": false,
+   "ja": "CrowdStrike は、公開された実証コードを確実な遠隔コード実行に転用するのは難しいと分析し、探索と失敗した試行だけで、実環境でもハニーポットでも悪用の成功は確認していないとした。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "CrowdStrike",
+   "s": "attempts_observed",
+   "src": "ledger",
+   "t": "Obstacles to Weaponizing PHP2Shell Likely Constrain Immediate Widespread Exploitation",
+   "u": "https://www.crowdstrike.com/en-us/blog/obstacles-to-weaponizing-php2shell-likely-constrain-exploitation/",
+   "upd": ""
+  },
   {
    "cc": "JP",
    "cve": [
@@ -1021,6 +1310,26 @@
    "src": "ledger",
    "t": "PHP Multiple Vulnerabilities",
    "u": "https://www.hkcert.org/security-bulletin/php-multiple-vulnerabilities_20261022",
+   "upd": ""
+  },
+  {
+   "cc": "US",
+   "cve": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ],
+   "d": "2026-10-22",
+   "en": "As of 22 October, Dataminr saw only scanning, fingerprinting and non-working exploits, and knew of no compromise.",
+   "id": "dataminr-trace",
+   "inv": false,
+   "ja": "Dataminr は 10/22 時点で、見えているのは探索と動かない攻撃コードだけで、侵害は把握していないとした。",
+   "nv": null,
+   "pt": "vendor",
+   "pub": "Dataminr",
+   "s": "attempts_observed",
+   "src": "ledger",
+   "t": "Cutting Through the Noise: Continued Analysis of Core PHP Vulnerabilities",
+   "u": "https://www.dataminr.com/resources/intel-brief/continued-analysis-of-core-php-vulnerabilities/",
    "upd": ""
   },
   {
@@ -1310,18 +1619,18 @@
     "CVE-2026-109619"
    ],
    "d": "2026-10-21",
-   "en": "CISA had not observed exploitation when the alert was published; the page shows no later revision.",
+   "en": "When first published on 21 October, the alert said exploitation had not been observed; CISA revised it on 26 October to reflect adding both CVEs to its Known Exploited Vulnerabilities catalog. It does not describe compromised systems.",
    "id": "cisa-alert",
    "inv": false,
-   "ja": "CISA は注意喚起の公開時点で悪用を観測していないとした。ページにその後の改訂はない。",
+   "ja": "10/21 の公開時は悪用を観測していないとしていたが、10/26 に 2 件を既知の悪用された脆弱性 (KEV) カタログに追加したと改訂した。侵害されたシステムには触れていない。",
    "nv": null,
    "pt": "government",
    "pub": "CISA",
-   "s": "not_observed",
+   "s": "attempts_observed",
    "src": "ledger",
    "t": "Critical Vulnerabilities in PHP Require Immediate Patching",
    "u": "https://www.cisa.gov/news-events/alerts/2026/10/21/critical-vulnerabilities-php-require-immediate-patching",
-   "upd": ""
+   "upd": "2026-10-26"
   },
   {
    "cc": "CA",
@@ -1647,6 +1956,32 @@
    "v": 4184559
   },
   {
+   "at": "2026-12-08T22:15Z",
+   "en": "Services in Japan whose reported PHP version is affected; 757,551 report a fixed version, out of 4.94 million PHP services in Japan (most without a version).",
+   "id": "censys-tracker-jp-20261208",
+   "ja": "日本で、報告された PHP の版が影響を受けるサービス数。修正版は 757,551。日本の PHP サービスは全体で 494 万 (多くは版が分からない)。",
+   "lb": false,
+   "m": "exposure_hosts",
+   "pub": "Censys (PHP2Shell Exposure Tracker)",
+   "sc": "JP",
+   "u": "https://php2shell.censys.com/",
+   "unit": "services",
+   "v": 979923
+  },
+  {
+   "at": "2026-12-08T22:15Z",
+   "en": "PHP services whose reported version is affected: 3,438,693 on branches that have a fix and 23,936,675 on 8.1 or older, which get no official fix; 24,081,411 report a fixed version and 73.4 million show no version. Versions are read from banners, so fixes backported by distributions count as affected.",
+   "id": "censys-tracker-vulnerable-20261208",
+   "ja": "報告された版が影響を受ける PHP のサービス数。修正版のある系列で未更新が 3,438,693、公式の修正が出ない 8.1 以前が 23,936,675。修正版は 24,081,411、版が分からないものが 7,341 万。版はバナーから読むため、ディストリが取り込んだ修正も影響ありに数えられる。",
+   "lb": false,
+   "m": "exposure_hosts",
+   "pub": "Censys (PHP2Shell Exposure Tracker)",
+   "sc": "global",
+   "u": "https://php2shell.censys.com/",
+   "unit": "services",
+   "v": 27375368
+  },
+  {
    "at": "2026-10-20",
    "en": "Share of version-readable PHP services on unsupported branches (4.x to 8.1); 75% by host count.",
    "id": "modat-eol-share",
@@ -1929,31 +2264,31 @@
    "s": "compromise_confirmed"
   },
   {
-   "latest": "",
-   "n": 0,
-   "nv": 0,
-   "pubs": 0,
+   "latest": "2026-11-18",
+   "n": 4,
+   "nv": 25,
+   "pubs": 4,
    "s": "compromise_reported"
   },
   {
-   "latest": "2026-10-22",
-   "n": 18,
+   "latest": "2026-10-28",
+   "n": 29,
    "nv": null,
-   "pubs": 18,
+   "pubs": 28,
    "s": "attempts_observed"
   },
   {
    "latest": "2026-10-22",
-   "n": 8,
+   "n": 7,
    "nv": null,
-   "pubs": 8,
+   "pubs": 7,
    "s": "not_observed"
   },
   {
-   "latest": "2026-10-22",
-   "n": 2,
+   "latest": "2026-10-25",
+   "n": 3,
    "nv": null,
-   "pubs": 2,
+   "pubs": 3,
    "s": "excluded"
   }
  ]
