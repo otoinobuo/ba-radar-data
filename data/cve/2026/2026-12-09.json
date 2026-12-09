@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "categories": [
   {
    "cloud": 0,
@@ -223,8 +223,8 @@
    "category": "middleware",
    "cvss": 9.3,
    "cvss_disp": "9.3",
-   "epss": 0.0,
-   "epss_disp": "0%",
+   "epss": 0.03058,
+   "epss_disp": "3%",
    "id": "CVE-2026-145693",
    "kev": 1,
    "kev_date": "2026-12-07",
@@ -239,8 +239,8 @@
    "category": "cloud",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.02827,
-   "epss_disp": "3%",
+   "epss": 0.04036,
+   "epss_disp": "4%",
    "id": "CVE-2026-139934",
    "kev": 1,
    "kev_date": "2026-12-04",
@@ -255,8 +255,8 @@
    "category": "webapp",
    "cvss": 9.9,
    "cvss_disp": "9.9",
-   "epss": 0.03063,
-   "epss_disp": "3%",
+   "epss": 0.32436,
+   "epss_disp": "32%",
    "id": "CVE-2026-80325",
    "kev": 1,
    "kev_date": "2026-12-04",
@@ -367,8 +367,8 @@
    "category": "webapp",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.05559,
-   "epss_disp": "6%",
+   "epss": 0.54725,
+   "epss_disp": "55%",
    "id": "CVE-2026-136716",
    "kev": 1,
    "kev_date": "2026-11-27",
@@ -495,7 +495,7 @@
    "category": "os",
    "cvss": 7.8,
    "cvss_disp": "7.8",
-   "epss": 0.94118,
+   "epss": 0.94296,
    "epss_disp": "94%",
    "id": "CVE-2026-43500",
    "kev": 0,
@@ -508,7 +508,7 @@
    "vendor": "Linux"
   }
  ],
- "generated": "2026-12-08T04:30:40Z",
+ "generated": "2026-12-09T04:30:37Z",
  "monthly": [
   {
    "kev": 16,
@@ -623,26 +623,26 @@
   {
    "kev": 36,
    "month": "2026-10",
-   "total": 17048
+   "total": 17047
   },
   {
    "kev": 44,
    "month": "2026-11",
-   "total": 17224
+   "total": 17223
   }
  ],
  "stats": [
   {
-   "epss50_disp": "3,533",
+   "epss50_disp": "3,534",
    "epss90_disp": "349",
    "kev30_disp": "46",
-   "kev7_disp": "7"
+   "kev7_disp": "5"
   }
  ],
  "vendors": [
   {
    "cve_30d": 44,
-   "kev_90d": 7,
+   "kev_90d": 5,
    "vendor": "Microsoft"
   },
   {
@@ -677,7 +677,7 @@
   },
   {
    "cve_30d": 7,
-   "kev_90d": 3,
+   "kev_90d": 2,
    "vendor": "Adobe"
   }
  ]

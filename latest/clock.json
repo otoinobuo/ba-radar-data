@@ -1,14 +1,14 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "definitions": "悪用確認クロックの集計 (定義 v1、2026-11-28)。collect.py の出力から計算し、結果に定義と元データの版を書く。\n\n定義 (v1)\n- 悪用確認日 = CISA KEV の dateAdded (米国東部の日付)。攻撃開始日ではない。実際の攻撃はこれより前のことがある。\n- 公開日     = CVE.org の datePublished (UTC 時刻) を米国東部の日付にしたもの。\n- 攻撃側 (公開 -> 悪用確認) = 悪用確認日 - 公開日 [日]。0 以下は「公開日かそれ以前に悪用が確認された」。\n- 日本の注意喚起日 = その CVE に言及した JPCERT/CC 注意喚起の初出 (公開) 日 (日本の日付)。\n    文書の更新で後から CVE が足された場合も初出日を使う (速く見える側に偏る。限界として明記)。\n    CVE 番号を書いていない注意喚起は、本文と CVE 記録で同じ脆弱性と確かめたものだけ jp_manual.json で対応させる。\n- 防御側 (悪用確認 -> 日本の注意喚起) = 注意喚起日(JST) - 悪用確認日(ET) [日]。日付どうしの差なので ±1 日の誤差がある。\n    負 = 先回り (日本が KEV より先に警告)。0〜30 = 30 日以内。31 以上 = 遅れて。なし = 未。\n- 主指標 = 月ごと (悪用確認月) の「30 日以内到達率」= (先回り + 0〜30 日) / その月の KEV 追加件数。未も分母に入る。\n    悪用確認から 30 日たっていない件が残る月は暫定。",
- "generated": "2026-12-08T04:30:43Z",
+ "generated": "2026-12-09T04:30:41Z",
  "headline": {
   "alerted": 80,
   "by_next_day": 64,
   "reach30": 76,
   "reach30_pct": 13,
   "recent30": 46,
-  "recent30_alerted": 1,
+  "recent30_alerted": 3,
   "settled": 568,
   "spark_months": [
    "2025-11",
@@ -41,12 +41,12 @@
  },
  "license": "CC BY 4.0",
  "meta": {
-  "computed": "2026-12-07",
+  "computed": "2026-12-08",
   "definition": "v1 (2026-11-28)",
-  "jpcert_alerts": 118,
-  "kev_catalog_version": "2026.12.07",
-  "kev_sha256": "053f1356eedb81f9",
-  "kev_snapshot": "kev-20261208.json",
+  "jpcert_alerts": 120,
+  "kev_catalog_version": "2026.12.08",
+  "kev_sha256": "824c2a29909bcc6f",
+  "kev_snapshot": "kev-20261209.json",
   "manual_map": 3
  },
  "monthly": [
@@ -409,10 +409,10 @@
    "month": "2026-12",
    "n": 5,
    "n_new": 5,
-   "none": 5,
+   "none": 3,
    "provisional": true,
-   "reach30": 0.0,
-   "within30": 0
+   "reach30": 0.4,
+   "within30": 2
   }
  ],
  "rows": [
@@ -420,10 +420,10 @@
    "attack_days": 0,
    "category": "middleware",
    "cve": "CVE-2026-145693",
-   "defense_days": null,
-   "jp": null,
-   "jp_class": "none",
-   "jp_id": null,
+   "defense_days": 2,
+   "jp": "2026-12-09",
+   "jp_class": "within30",
+   "jp_id": "at260037",
    "kev": "2026-12-07",
    "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
    "product": "Exchange Server",
@@ -436,10 +436,10 @@
    "attack_days": 1,
    "category": "cloud",
    "cve": "CVE-2026-139934",
-   "defense_days": null,
-   "jp": null,
-   "jp_class": "none",
-   "jp_id": null,
+   "defense_days": 5,
+   "jp": "2026-12-09",
+   "jp_class": "within30",
+   "jp_id": "at260037",
    "kev": "2026-12-04",
    "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
    "product": "Azure API Management (APIM)",
@@ -2860,7 +2860,7 @@
    "name": "Metabase SQL Injection Vulnerability",
    "product": "Metabase",
    "published": "2026-08-10",
-   "ransomware": "Unknown",
+   "ransomware": "Known",
    "settled": true,
    "vendor": "Metabase"
   },
