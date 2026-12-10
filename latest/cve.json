@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "categories": [
   {
    "cloud": 0,
@@ -220,6 +220,102 @@
  ],
  "cve_notable": [
   {
+   "category": "os",
+   "cvss": 3.5,
+   "cvss_disp": "3.5",
+   "epss": 0.0048,
+   "epss_disp": "0%",
+   "id": "CVE-2026-23871",
+   "kev": 1,
+   "kev_date": "2026-12-09",
+   "kev_disp": "あり",
+   "pdisp": "WhatsApp",
+   "product": "WhatsApp",
+   "published": "2026-11-20",
+   "title": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp…",
+   "vendor": "Meta Platforms"
+  },
+  {
+   "category": "network",
+   "cvss": 7.8,
+   "cvss_disp": "7.8",
+   "epss": 0.00157,
+   "epss_disp": "0%",
+   "id": "CVE-2026-52910",
+   "kev": 1,
+   "kev_date": "2026-12-09",
+   "kev_disp": "あり",
+   "pdisp": "Kernel",
+   "product": "Kernel",
+   "published": "2026-06-19",
+   "title": "In the Linux kernel, the following vulnerability has been resolved:  bpf: Free reuseport…",
+   "vendor": "Linux"
+  },
+  {
+   "category": "library",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.09176,
+   "epss_disp": "9%",
+   "id": "CVE-2026-142748",
+   "kev": 1,
+   "kev_date": "2026-12-09",
+   "kev_disp": "あり",
+   "pdisp": ".NET Framework",
+   "product": ".NET Framework",
+   "published": "2026-12-08",
+   "title": "Improper control of generation of code ('code injection') in .NET Framework allows an…",
+   "vendor": "Microsoft"
+  },
+  {
+   "category": "network",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.0,
+   "epss_disp": "0%",
+   "id": "CVE-2026-145717",
+   "kev": 1,
+   "kev_date": "2026-12-09",
+   "kev_disp": "あり",
+   "pdisp": "BIG-IP APM",
+   "product": "BIG-IP APM",
+   "published": "2026-12-09",
+   "title": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is…",
+   "vendor": "F5"
+  },
+  {
+   "category": "network",
+   "cvss": 6.5,
+   "cvss_disp": "6.5",
+   "epss": 0.0,
+   "epss_disp": "0%",
+   "id": "CVE-2026-144435",
+   "kev": 1,
+   "kev_date": "2026-12-09",
+   "kev_disp": "あり",
+   "pdisp": "AI Guardrails and Red Team",
+   "product": "AI Guardrails and Red Team",
+   "published": "2026-12-09",
+   "title": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to…",
+   "vendor": "F5"
+  },
+  {
+   "category": "network",
+   "cvss": 6.5,
+   "cvss_disp": "6.5",
+   "epss": 0.0,
+   "epss_disp": "0%",
+   "id": "CVE-2026-131530",
+   "kev": 1,
+   "kev_date": "2026-12-09",
+   "kev_disp": "あり",
+   "pdisp": "Secure Email Gateway",
+   "product": "Secure Email Gateway",
+   "published": "2026-12-09",
+   "title": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email…",
+   "vendor": "Cisco"
+  },
+  {
    "category": "middleware",
    "cvss": 9.3,
    "cvss_disp": "9.3",
@@ -239,8 +335,8 @@
    "category": "cloud",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.04036,
-   "epss_disp": "4%",
+   "epss": 0.09728,
+   "epss_disp": "10%",
    "id": "CVE-2026-139934",
    "kev": 1,
    "kev_date": "2026-12-04",
@@ -282,102 +378,6 @@
    "published": "2026-12-02",
    "title": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged…",
    "vendor": "Ping Identity"
-  },
-  {
-   "category": "os",
-   "cvss": 7.5,
-   "cvss_disp": "7.5",
-   "epss": 0.01841,
-   "epss_disp": "2%",
-   "id": "CVE-2026-87887",
-   "kev": 1,
-   "kev_date": "2026-12-03",
-   "kev_disp": "あり",
-   "pdisp": "Acronis Backup",
-   "product": "Acronis Backup",
-   "published": "2026-12-03",
-   "title": "Sensitive information disclosure due to improper authorization. The following products…",
-   "vendor": "Acronis"
-  },
-  {
-   "category": "webapp",
-   "cvss": 6.3,
-   "cvss_disp": "6.3",
-   "epss": 0.0092,
-   "epss_disp": "1%",
-   "id": "CVE-2026-125160",
-   "kev": 1,
-   "kev_date": "2026-11-30",
-   "kev_disp": "あり",
-   "pdisp": "TYPO3 CMS",
-   "product": "TYPO3 CMS",
-   "published": "2026-11-17",
-   "title": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable…",
-   "vendor": "TYPO3"
-  },
-  {
-   "category": "webapp",
-   "cvss": 9.8,
-   "cvss_disp": "9.8",
-   "epss": 0.5532,
-   "epss_disp": "55%",
-   "id": "CVE-2026-61500",
-   "kev": 1,
-   "kev_date": "2026-11-30",
-   "kev_disp": "あり",
-   "pdisp": "HTTP File Server (HFS)",
-   "product": "HTTP File Server (HFS)",
-   "published": "2026-07-13",
-   "title": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the…",
-   "vendor": "Rejetto"
-  },
-  {
-   "category": "webapp",
-   "cvss": 8.6,
-   "cvss_disp": "8.6",
-   "epss": 0.40193,
-   "epss_disp": "40%",
-   "id": "CVE-2026-120705",
-   "kev": 1,
-   "kev_date": "2026-11-27",
-   "kev_disp": "あり",
-   "pdisp": "GeoServer",
-   "product": "GeoServer",
-   "published": "2026-11-30",
-   "title": "GeoServer is an open source server that allows users to share and edit geospatial data.…",
-   "vendor": "OSGeo"
-  },
-  {
-   "category": "webapp",
-   "cvss": 8.6,
-   "cvss_disp": "8.6",
-   "epss": 0.38507,
-   "epss_disp": "39%",
-   "id": "CVE-2026-129243",
-   "kev": 1,
-   "kev_date": "2026-11-27",
-   "kev_disp": "あり",
-   "pdisp": "GeoServer",
-   "product": "GeoServer",
-   "published": "2026-11-30",
-   "title": "GeoServer is an open source server that allows users to share and edit geospatial data.…",
-   "vendor": "OSGeo"
-  },
-  {
-   "category": "webapp",
-   "cvss": 9.8,
-   "cvss_disp": "9.8",
-   "epss": 0.54725,
-   "epss_disp": "55%",
-   "id": "CVE-2026-136716",
-   "kev": 1,
-   "kev_date": "2026-11-27",
-   "kev_disp": "あり",
-   "pdisp": "Core",
-   "product": "Core",
-   "published": "2026-11-26",
-   "title": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core…",
-   "vendor": "Drupal"
   },
   {
    "category": "middleware",
@@ -508,7 +508,7 @@
    "vendor": "Linux"
   }
  ],
- "generated": "2026-12-09T04:30:37Z",
+ "generated": "2026-12-10T04:31:19Z",
  "monthly": [
   {
    "kev": 16,
@@ -633,26 +633,26 @@
  ],
  "stats": [
   {
-   "epss50_disp": "3,534",
+   "epss50_disp": "3,533",
    "epss90_disp": "349",
-   "kev30_disp": "46",
-   "kev7_disp": "5"
+   "kev30_disp": "52",
+   "kev7_disp": "11"
   }
  ],
  "vendors": [
   {
-   "cve_30d": 44,
-   "kev_90d": 5,
+   "cve_30d": 45,
+   "kev_90d": 6,
    "vendor": "Microsoft"
   },
   {
-   "cve_30d": 23,
+   "cve_30d": 24,
    "kev_90d": 8,
    "vendor": "Cisco"
   },
   {
    "cve_30d": 11,
-   "kev_90d": 4,
+   "kev_90d": 3,
    "vendor": "Google"
   },
   {
@@ -662,13 +662,13 @@
   },
   {
    "cve_30d": 10,
-   "kev_90d": 3,
-   "vendor": "Fortinet"
+   "kev_90d": 5,
+   "vendor": "Linux"
   },
   {
-   "cve_30d": 9,
-   "kev_90d": 4,
-   "vendor": "Linux"
+   "cve_30d": 10,
+   "kev_90d": 2,
+   "vendor": "Fortinet"
   },
   {
    "cve_30d": 8,
