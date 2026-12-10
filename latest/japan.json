@@ -1,6 +1,345 @@
 {
- "generated": "2026-12-09T00:01:28Z",
+ "generated": "2026-12-10T00:03:44Z",
  "incidents": [
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "o": "日刊スポーツ新聞東京本社",
+   "oe": "Nikkan Sports Newspaper Tokyo Head Office",
+   "os": "not_found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-10",
+     "t": "日刊スポーツ新聞制作システムに障害 ランサムウェア被害の疑い",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/10/57010.html"
+    }
+   ],
+   "t": "ransomware",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-29",
+     "t": "当社システムへの不正アクセスによる情報の流出（第一報）",
+     "u": "https://www.jera.co.jp/news/notice/20261129_2615"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "当社システムへの不正アクセスによる情報の流出（第二報）",
+     "u": "https://www.jera.co.jp/news/notice/20261130_2616"
+    }
+   ],
+   "o": "株式会社JERA",
+   "oe": "JERA Co., Inc.",
+   "on": "https://www.jera.co.jp/news/notice/20261129_2615",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-10",
+     "t": "発電設備の運転および電力供給に影響なし ～ JERA利用システムへ不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/10/57009.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-26",
+     "t": "委託先が運用管理する当社システムへの第三者からの不正アクセスによる個人情報漏えいに関するお詫び",
+     "u": "https://www.monogatari.co.jp/news/261126_news"
+    }
+   ],
+   "o": "物語コーポレーション",
+   "oe": "The Monogatari Corporation",
+   "on": "https://www.monogatari.co.jp/news/261126_news",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-10",
+     "t": "物語コーポレーションのシステムに不正アクセス、複数のフォームで集計された顧客と従業員の個人情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/10/57005.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "o": "千葉県",
+   "oe": "Chiba Prefecture",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-09",
+     "t": "複数高校で教職員や生徒のメルアカに不正アクセス - 千葉県",
+     "u": "https://www.security-next.com/193234"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-09",
+     "t": "国民民主党 個人情報漏えいに関するお詫びとお知らせ（公式発表・記者会見議事録）",
+     "u": "https://new-kokumin.jp/news/business/20261209_1"
+    }
+   ],
+   "o": "国民民主党",
+   "oe": "Democratic Party for the People",
+   "on": "https://new-kokumin.jp/news/business/20261209_1",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-09",
+     "t": "国民民主党が党サポマイページの不正アクセスを発表、879人の個人情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/120509"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "o": "HOYAアイケアリテイリング合同会社",
+   "oe": "HOYA Eye Care Retailing",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-09",
+     "t": "アイシティ運営会社が不正アクセスを検知しマイページやほしいとき便などを一時停止",
+     "u": "https://cybersecurity-jp.com/news/120511"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "日本サッカー協会（JFA）【第2報】",
+     "u": "https://www.jfa.jp/news/00036942"
+    },
+    {
+     "d": "",
+     "t": "日本サッカー協会（JFA）【第3報】",
+     "u": "http://www.jfa.jp/about_jfa/news/00036946"
+    },
+    {
+     "d": "",
+     "t": "日本サッカー協会（JFA）【第4報】",
+     "u": "https://www.jfa.jp/news/00037132"
+    }
+   ],
+   "o": "日本サッカー協会",
+   "oe": "Japan Football Association",
+   "on": "https://www.jfa.jp/news/00036942",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-09",
+     "t": "日本サッカー協会のJFA Passport攻撃で約250万件の個人情報漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/120510"
+    }
+   ],
+   "t": "leak",
+   "v": "credential",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "o": "ネスレ",
+   "oe": "Nestlé",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-09",
+     "t": "ネスレがサイバー攻撃の可能性を調査中と発表、ハッカー集団が8,000万ドルを要求",
+     "u": "https://cybersecurity-jp.com/news/120514"
+    }
+   ],
+   "t": "other",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-07",
+     "t": "생산중단",
+     "u": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261207800244&dcmNo=11691833&eleId=0&offset=0&length=0&dtd=HTML"
+    }
+   ],
+   "o": "LGエネルギーソリューション",
+   "oe": "LG Energy Solution",
+   "on": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261207800244&dcmNo=11691833&eleId=0&offset=0&length=0&dtd=HTML",
+   "os": "found",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-09",
+     "t": "LGエネルギーソリューションへのサイバー攻撃についてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/09/215225"
+    }
+   ],
+   "t": "other",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-09",
+     "t": "当社サービスへの不正アクセスの発生及び対応に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261209593926.pdf"
+    }
+   ],
+   "o": "まぐまぐ",
+   "oe": "Magmag, Inc.",
+   "on": "https://www.release.tdnet.info/inbs/140120261209593926.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-09",
+     "t": "当社サービスへの不正アクセスの発生及び対応に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261209593926.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-09",
+     "t": "業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+    }
+   ],
+   "o": "カーブスHD",
+   "oe": "Curves Holdings Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261209593765.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-09",
+     "t": "業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-09",
+     "t": "（経過開示）外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ（第二報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261209593628.pdf"
+    }
+   ],
+   "o": "日産証券グループ",
+   "oe": "Nissan Securities Group Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261209593628.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-09",
+     "t": "（経過開示）外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ（第二報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261209593628.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "o": "南進貿易",
+   "oe": "Nanshin Trade",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-09",
+     "t": "南進貿易の旧通販サイトに不正アクセスの疑い 氏名やパスワードが漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/120414"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-09",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-10-09",
+     "t": "キッセイ商事 当社への不正アクセスについて（10月9日）",
+     "u": "https://www.kissei-shoji.co.jp/wp-content/uploads/2026/10/20261009_news.pdf"
+    }
+   ],
+   "o": "キッセイ商事",
+   "oe": "Kissei Trading",
+   "on": "https://www.kissei-shoji.co.jp/wp-content/uploads/2026/10/20261009_news.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-09",
+     "t": "キッセイ商事の不正アクセスで1万6,706件の個人情報が漏えいしマイナンバーも含まれる",
+     "u": "https://cybersecurity-jp.com/news/120412"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-09",
    "ls": "none_found",
@@ -69,13 +408,18 @@
    "nn": [
     {
      "d": "2026-12-07",
+     "t": "弊社運用管理用サーバーへの不正アクセスに関するお知らせ",
+     "u": "https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105"
+    },
+    {
+     "d": "2026-12-07",
      "t": "弊社サーバーへの不正アクセスに関するお知らせ【第2報】",
      "u": "https://nhn-techorus.com/support/detail/QsLiJWT9"
     }
    ],
    "o": "NHN テコラス",
    "oe": "NHN Techorus",
-   "on": "https://nhn-techorus.com/support/detail/QsLiJWT9",
+   "on": "https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105",
    "os": "found",
    "s": [
     {
@@ -105,7 +449,7 @@
    ],
    "t": "leak",
    "v": "unknown",
-   "x": "unknown"
+   "x": "no"
   },
   {
    "d": "2026-12-08",
@@ -148,8 +492,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "vendor_cloud",
+   "x": "yes"
   },
   {
    "d": "2026-12-08",
@@ -218,7 +562,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -276,8 +620,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-08",
@@ -294,8 +638,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-08",
@@ -505,13 +849,18 @@
    "nn": [
     {
      "d": "2026-12-07",
+     "t": "当社サービス「applog」への不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261207592698.pdf"
+    },
+    {
+     "d": "2026-12-07",
      "t": "オロ（公式発表）",
      "u": "https://www.oro.com/ja/pressrelease/2026/20261207.html"
     }
    ],
    "o": "オロ",
    "oe": "ORO Co., Ltd.",
-   "on": "https://www.oro.com/ja/pressrelease/2026/20261207.html",
+   "on": "https://www.release.tdnet.info/inbs/140120261207592698.pdf",
    "os": "tdnet",
    "s": [
     {
@@ -525,6 +874,12 @@
      "p": "2026-12-08",
      "t": "オロのSaaS管理サービスapplogで不正アクセス 顧客の認証情報などが漏えい",
      "u": "https://cybersecurity-jp.com/news/120189"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-09",
+     "t": "当社サービス「applog」への不正アクセスによる情報漏えいに関するお詫びとお知らせ（第2報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261209594077.pdf"
     }
    ],
    "t": "unauthorized_access",
@@ -873,6 +1228,12 @@
      "p": "2026-12-04",
      "t": "大創産業のダイソー店舗別注システムに不正アクセス 26万6,080件の個人情報が漏えい",
      "u": "https://cybersecurity-jp.com/news/119363"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-09",
+     "t": "商品取寄システムに不正アクセス、個人情報が流出 - ダイソー",
+     "u": "https://www.security-next.com/193808"
     }
    ],
    "t": "unauthorized_access",
@@ -918,6 +1279,11 @@
      "d": "2026-12-04",
      "t": "当社メディアサービスへの不正アクセスによる個人情報等の漏洩に関するお知らせ（第２報）",
      "u": "https://www.release.tdnet.info/inbs/140120261204592127.pdf"
+    },
+    {
+     "d": "",
+     "t": "当社メディアサービスへの不正アクセスによる個人情報等の漏洩可能性に関するお知らせ",
+     "u": "https://ssl4.eir-parts.net/doc/4436/tdnet/2923352/00.pdf"
     }
    ],
    "o": "ミンカブ",
@@ -936,6 +1302,12 @@
      "p": "2026-12-05",
      "t": "ミンカブのアセプラで不正アクセス、15万2,924会員の情報漏えいを確認",
      "u": "https://cybersecurity-jp.com/news/119849"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-10",
+     "t": "資産形成情報メディア「MINKABU」への不正アクセス、資産状況に応じた悪用の恐れも",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html"
     }
    ],
    "t": "unauthorized_access",
@@ -1795,8 +2167,18 @@
     },
     {
      "d": "",
+     "t": "RUNNET サービス一部再開のお知らせ",
+     "u": "https://runnet.jp/project/notice/pdf/1202_17_rev3.pdf"
+    },
+    {
+     "d": "",
      "t": "株式会社アールビーズ RUNNETへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第一報）",
      "u": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf"
+    },
+    {
+     "d": "",
+     "t": "RUNNET への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第一報）",
+     "u": "https://static.runnet.jp/info/1129_21_rev1.pdf"
     }
    ],
    "o": "アールビーズ",
@@ -1809,6 +2191,12 @@
      "p": "2026-12-01",
      "t": "アールビーズのRUNNETで不正アクセス、最大1万4,097人分の個人情報が漏えいの可能性",
      "u": "https://cybersecurity-jp.com/news/119255"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-10",
+     "t": "アールビーズ「RUNNET」に不正アクセス、最大1万4,097名の会員情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/10/57006.html"
     }
    ],
    "t": "unauthorized_access",
@@ -2384,7 +2772,7 @@
    ],
    "o": "GMOペパボ",
    "oe": "GMO Pepabo, Inc.",
-   "on": "https://muumuu-domain.com/?mode=info&id=5974",
+   "on": "https://pepabo.com/news/information/202611271430",
    "os": "found",
    "s": [
     {
@@ -2398,6 +2786,12 @@
      "p": "2026-12-08",
      "t": "「ロリポップ！レンタルサーバー」への不正アクセス、51万6,564件の顧客情報が漏えい",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/08/56989.html"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-09",
+     "t": "GMOペパボのロリポップで不正アクセス 顧客情報51万6,564件が漏えい",
+     "u": "https://cybersecurity-jp.com/news/120413"
     }
    ],
    "t": "unauthorized_access",
@@ -6247,6 +6641,12 @@
      "p": "2026-11-21",
      "t": "理研が富岳と理究への不正アクセス第2報を公表し秘密鍵430件に持ち出しの痕跡を確認",
      "u": "https://cybersecurity-jp.com/news/118714"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-10",
+     "t": "「富岳」不正アクセス 原因は脆弱性ではなく設定の組み合わせ",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/10/57012.html"
     }
    ],
    "t": "unauthorized_access",

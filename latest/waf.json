@@ -1,22 +1,144 @@
 {
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "coverage": {
-  "any": 21,
-  "kev90": 110,
+  "any": 22,
+  "kev90": 112,
   "per_vendor": {
    "akamai": 0,
-   "aws": 2,
+   "aws": 3,
    "azure": 0,
    "cloudflare": 14,
    "crowdsec": 13,
    "crs": 1,
    "gcp": 1,
-   "imperva": 4,
+   "imperva": 5,
    "wafcharm": 6
   },
-  "radar_obs": 20,
+  "radar_obs": 21,
   "radar_only": 14,
   "rows": [
+   {
+    "added": "2026-12-09",
+    "c": "CVE-2026-52910",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Linux Kernel",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-09",
+    "c": "CVE-2026-23871",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Meta Platforms WhatsApp",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-09",
+    "c": "CVE-2026-145717",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "F5 BIG-IP APM",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-09",
+    "c": "CVE-2026-144435",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "F5 AI Guardrails and Red Team",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-09",
+    "c": "CVE-2026-142748",
+    "cov": {
+     "akamai": null,
+     "aws": {
+      "d": "2026-12-08",
+      "t": "Windows operating system managed rule group : Released static version 2.7 of this rule group.",
+      "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-08-ba09d4bf9c"
+     },
+     "azure": null,
+     "cloudflare": {
+      "d": "2026-12-09",
+      "t": "WAF - WAF Emergency Release - 2026-12-09",
+      "u": "https://developers.cloudflare.com/changelog/post/2026-12-09-emergency-waf-release/"
+     },
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": {
+      "d": "2026-12-09",
+      "t": "NemesIIS (CVE-2026-142748): Critical Remote Code Execution Vulnerability in Microsoft IIS and ASP.NE",
+      "u": "https://www.imperva.com/blog/nemesiis-cve-2026-142748-critical-remote-code-execution-vulnerability-in-microsoft-iis-and-asp-net/"
+     },
+     "wafcharm": null
+    },
+    "obs": [
+     "us"
+    ],
+    "p": "Microsoft .NET Framework",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-09",
+    "c": "CVE-2026-131530",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Cisco Secure Email Gateway",
+    "src": "kev"
+   },
    {
     "added": "2026-12-07",
     "c": "CVE-2026-145693",
@@ -429,9 +551,9 @@
      "aws": null,
      "azure": null,
      "cloudflare": {
-      "d": "2026-12-01",
-      "t": "WAF - WAF Release - Scheduled changes for 2026-12-08",
-      "u": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/"
+      "d": "2026-12-09",
+      "t": "WAF - WAF Release - 2026-12-09",
+      "u": "https://developers.cloudflare.com/changelog/post/2026-12-09-waf-release/"
      },
      "crowdsec": null,
      "crs": null,
@@ -1039,7 +1161,11 @@
      "aws": null,
      "azure": null,
      "cloudflare": null,
-     "crowdsec": null,
+     "crowdsec": {
+      "d": "2026-12-09",
+      "t": "Add 6 new virtual patching rules (#2044)",
+      "u": "https://github.com/crowdsecurity/hub/commit/2ca6d3fdb95e3277292808d5f890bbc696a21624"
+     },
      "crs": null,
      "gcp": null,
      "imperva": null,
@@ -2054,90 +2180,6 @@
     "src": "kev"
    },
    {
-    "added": "2026-09-11",
-    "c": "CVE-2026-85706",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": {
-      "d": "2026-09-30",
-      "t": "WAF - WAF Release - 2026-09-30",
-      "u": "https://developers.cloudflare.com/changelog/post/2026-09-30-waf-release/"
-     },
-     "crowdsec": {
-      "d": "2026-09-28",
-      "t": "CVE-2026-85706 (#1907)",
-      "u": "https://github.com/crowdsecurity/hub/commit/09e9315bdeff79663208929ccf124e457a5edea4"
-     },
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "GitLab Community Edition and Enterprise Edition",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-11",
-    "c": "CVE-2026-84869",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "ConnectWise ScreenConnect",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-11",
-    "c": "CVE-2026-42018",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": {
-      "d": "2026-09-25",
-      "t": "WAF - WAF Release - 2026-09-25 - Emergency",
-      "u": "https://developers.cloudflare.com/changelog/post/2026-09-25-emergency-waf-release/"
-     },
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "JFrog Artifactory",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-11",
-    "c": "CVE-2026-42016",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "JFrog Artifactory",
-    "src": "kev"
-   },
-   {
     "added": "",
     "c": "CVE-2026-72898",
     "cov": {
@@ -2283,12 +2325,16 @@
    },
    {
     "added": "",
-    "c": "CVE-2026-142748",
+    "c": "CVE-2026-145705",
     "cov": {
      "akamai": null,
      "aws": null,
      "azure": null,
-     "cloudflare": null,
+     "cloudflare": {
+      "d": "2026-12-09",
+      "t": "WAF - WAF Emergency Release - 2026-12-09",
+      "u": "https://developers.cloudflare.com/changelog/post/2026-12-09-emergency-waf-release/"
+     },
      "crowdsec": null,
      "crs": null,
      "gcp": null,
@@ -2298,7 +2344,7 @@
     "obs": [
      "us"
     ],
-    "p": "OpenAI",
+    "p": "Windows IIS2Bleed",
     "src": "radar"
    },
    {
@@ -2454,12 +2500,12 @@
     "src": "radar"
    }
   ],
-  "targets": 124
+  "targets": 126
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-09T01:30:16Z",
+ "generated": "2026-12-10T01:30:19Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -2603,13 +2649,100 @@
   }
  ],
  "totals": {
-  "items_all": 431,
-  "n30": 45,
-  "n90": 114,
+  "items_all": 437,
+  "n30": 51,
+  "n90": 120,
   "since": "2022-02-01",
   "vendors30": 8
  },
  "updates": [
+  {
+   "cve": [
+    "CVE-2026-115886",
+    "CVE-2026-104736",
+    "CVE-2026-34151",
+    "CVE-2026-7873",
+    "CVE-2026-116690",
+    "CVE-2026-97229",
+    "CVE-2026-114509",
+    "CVE-2025-11201",
+    "CVE-2026-39813",
+    "CVE-2026-48356",
+    "CVE-2026-116692",
+    "CVE-2026-23734",
+    "CVE-2026-112947"
+   ],
+   "d": "2026-12-09",
+   "k": "rules_update",
+   "t": "Add 6 new virtual patching rules (#2044)",
+   "u": "https://github.com/crowdsecurity/hub/commit/2ca6d3fdb95e3277292808d5f890bbc696a21624",
+   "v": "crowdsec",
+   "ver": ""
+  },
+  {
+   "cve": [
+    "CVE-2026-142748"
+   ],
+   "d": "2026-12-09",
+   "k": "cve_coverage",
+   "t": "NemesIIS (CVE-2026-142748): Critical Remote Code Execution Vulnerability in Microsoft IIS and ASP.NET",
+   "u": "https://www.imperva.com/blog/nemesiis-cve-2026-142748-critical-remote-code-execution-vulnerability-in-microsoft-iis-and-asp-net/",
+   "v": "imperva",
+   "ver": ""
+  },
+  {
+   "cve": [
+    "CVE-2026-131914",
+    "CVE-2026-21589"
+   ],
+   "d": "2026-12-09",
+   "k": "rules_update",
+   "t": "WAF - WAF Release - 2026-12-09",
+   "u": "https://developers.cloudflare.com/changelog/post/2026-12-09-waf-release/",
+   "v": "cloudflare",
+   "ver": "2026-12-09"
+  },
+  {
+   "cve": [
+    "CVE-2026-142748",
+    "CVE-2026-145705"
+   ],
+   "d": "2026-12-09",
+   "k": "release",
+   "t": "WAF - WAF Emergency Release - 2026-12-09",
+   "u": "https://developers.cloudflare.com/changelog/post/2026-12-09-emergency-waf-release/",
+   "v": "cloudflare",
+   "ver": ""
+  },
+  {
+   "cve": [],
+   "d": "2026-12-09",
+   "k": "rules_update",
+   "t": "WAF - WAF Release - Scheduled changes for 2026-12-15",
+   "u": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/",
+   "v": "cloudflare",
+   "ver": "scheduled 2026-12-15"
+  },
+  {
+   "cve": [
+    "CVE-2026-142748"
+   ],
+   "d": "2026-12-08",
+   "k": "rules_update",
+   "t": "Windows operating system managed rule group : Released static version 2.7 of this rule group.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-08-ba09d4bf9c",
+   "v": "aws",
+   "ver": "2.7"
+  },
+  {
+   "cve": [],
+   "d": "2026-12-08",
+   "k": "release",
+   "t": "WAF - WAF Emergency Release - 2026-12-08",
+   "u": "https://developers.cloudflare.com/changelog/post/2026-12-08-emergency-waf-release/",
+   "v": "cloudflare",
+   "ver": ""
+  },
   {
    "cve": [],
    "d": "2026-12-08",
@@ -2649,18 +2782,6 @@
    "u": "https://github.com/crowdsecurity/hub/commit/52af0963511519f005ee4b801a872c8fd4b44da5",
    "v": "crowdsec",
    "ver": ""
-  },
-  {
-   "cve": [
-    "CVE-2026-131914",
-    "CVE-2026-21589"
-   ],
-   "d": "2026-12-01",
-   "k": "rules_update",
-   "t": "WAF - WAF Release - Scheduled changes for 2026-12-08",
-   "u": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/",
-   "v": "cloudflare",
-   "ver": "scheduled 2026-12-08"
   },
   {
    "cve": [],
@@ -3862,28 +3983,28 @@
     "release",
     "rules_update"
    ],
-   "last": "2026-12-08",
-   "lt": "WAF - Updated prompt injection detection for AI Security for Apps",
-   "lu": "https://developers.cloudflare.com/changelog/post/2026-12-08-ai-security-for-apps-prompt-injection-detection/",
-   "n30": 15,
-   "n90": 41,
+   "last": "2026-12-09",
+   "lt": "WAF - WAF Release - 2026-12-09",
+   "lu": "https://developers.cloudflare.com/changelog/post/2026-12-09-waf-release/",
+   "n30": 18,
+   "n90": 44,
    "name": "Cloudflare",
    "v": "cloudflare",
-   "ver": ""
+   "ver": "2026-12-09"
   },
   {
-   "gap": 10,
+   "gap": 13,
    "k": [
     "rules_update"
    ],
-   "last": "2026-11-23",
-   "lt": "AWS WAF AI Security rule group: Released Version_1.0 of the AWS WAF AI Security managed rule group, AWSManagedRulesAISecurityRuleSet .",
-   "lu": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-11-23-c1e2f9fa4c",
-   "n30": 9,
-   "n90": 15,
+   "last": "2026-12-08",
+   "lt": "Windows operating system managed rule group : Released static version 2.7 of this rule group.",
+   "lu": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-08-ba09d4bf9c",
+   "n30": 10,
+   "n90": 16,
    "name": "AWS WAF",
    "v": "aws",
-   "ver": ""
+   "ver": "2.7"
   },
   {
    "gap": 46,
@@ -3942,15 +4063,15 @@
    "ver": ""
   },
   {
-   "gap": 7,
+   "gap": 8,
    "k": [
     "cve_coverage"
    ],
-   "last": "2026-11-30",
-   "lt": "Ghost Bits: Imperva Customers Protected Against Unicode Encoding Bypass Attacks",
-   "lu": "https://www.imperva.com/blog/ghost-bits-imperva-customers-protected-against-unicode-encoding-bypass-attacks/",
-   "n30": 7,
-   "n90": 15,
+   "last": "2026-12-09",
+   "lt": "NemesIIS (CVE-2026-142748): Critical Remote Code Execution Vulnerability in Microsoft IIS and ASP.NET",
+   "lu": "https://www.imperva.com/blog/nemesiis-cve-2026-142748-critical-remote-code-execution-vulnerability-in-microsoft-iis-and-asp-net/",
+   "n30": 8,
+   "n90": 16,
    "name": "Imperva",
    "v": "imperva",
    "ver": ""
@@ -3974,11 +4095,11 @@
    "k": [
     "rules_update"
    ],
-   "last": "2026-12-01",
-   "lt": "fix(crs-exclusion-plugin-google-oauth2): point data URLs at the existing sec-lists folder (#2035)",
-   "lu": "https://github.com/crowdsecurity/hub/commit/410c62bc992bac603af605d968bf076961ba58ea",
-   "n30": 7,
-   "n90": 20,
+   "last": "2026-12-09",
+   "lt": "Add 6 new virtual patching rules (#2044)",
+   "lu": "https://github.com/crowdsecurity/hub/commit/2ca6d3fdb95e3277292808d5f890bbc696a21624",
+   "n30": 8,
+   "n90": 21,
    "name": "CrowdSec",
    "v": "crowdsec",
    "ver": ""
