@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "definitions": "悪用確認クロックの集計 (定義 v1、2026-11-28)。collect.py の出力から計算し、結果に定義と元データの版を書く。\n\n定義 (v1)\n- 悪用確認日 = CISA KEV の dateAdded (米国東部の日付)。攻撃開始日ではない。実際の攻撃はこれより前のことがある。\n- 公開日     = CVE.org の datePublished (UTC 時刻) を米国東部の日付にしたもの。\n- 攻撃側 (公開 -> 悪用確認) = 悪用確認日 - 公開日 [日]。0 以下は「公開日かそれ以前に悪用が確認された」。\n- 日本の注意喚起日 = その CVE に言及した JPCERT/CC 注意喚起の初出 (公開) 日 (日本の日付)。\n    文書の更新で後から CVE が足された場合も初出日を使う (速く見える側に偏る。限界として明記)。\n    CVE 番号を書いていない注意喚起は、本文と CVE 記録で同じ脆弱性と確かめたものだけ jp_manual.json で対応させる。\n- 防御側 (悪用確認 -> 日本の注意喚起) = 注意喚起日(JST) - 悪用確認日(ET) [日]。日付どうしの差なので ±1 日の誤差がある。\n    負 = 先回り (日本が KEV より先に警告)。0〜30 = 30 日以内。31 以上 = 遅れて。なし = 未。\n- 主指標 = 月ごと (悪用確認月) の「30 日以内到達率」= (先回り + 0〜30 日) / その月の KEV 追加件数。未も分母に入る。\n    悪用確認から 30 日たっていない件が残る月は暫定。",
- "generated": "2026-12-10T04:31:27Z",
+ "generated": "2026-12-11T04:31:15Z",
  "headline": {
   "alerted": 80,
   "by_next_day": 64,
   "reach30": 76,
   "reach30_pct": 13,
   "recent30": 52,
-  "recent30_alerted": 3,
-  "settled": 568,
+  "recent30_alerted": 4,
+  "settled": 572,
   "spark_months": [
    "2025-11",
    "2025-12",
@@ -41,12 +41,12 @@
  },
  "license": "CC BY 4.0",
  "meta": {
-  "computed": "2026-12-09",
+  "computed": "2026-12-10",
   "definition": "v1 (2026-11-28)",
-  "jpcert_alerts": 120,
-  "kev_catalog_version": "2026.12.09",
-  "kev_sha256": "3867e597aba92be9",
-  "kev_snapshot": "kev-20261210.json",
+  "jpcert_alerts": 121,
+  "kev_catalog_version": "2026.12.10",
+  "kev_sha256": "6e42a70597dc4d88",
+  "kev_snapshot": "kev-20261211.json",
   "manual_map": 3
  },
  "monthly": [
@@ -402,20 +402,84 @@
   },
   {
    "ahead": 0,
-   "attack_le0_share_new": 0.455,
+   "attack_le0_share_new": 0.4,
    "attack_median_all": 1,
    "attack_median_new": 1,
    "late": 0,
    "month": "2026-12",
-   "n": 11,
-   "n_new": 11,
-   "none": 9,
+   "n": 15,
+   "n_new": 15,
+   "none": 12,
    "provisional": true,
-   "reach30": 0.182,
-   "within30": 2
+   "reach30": 0.2,
+   "within30": 3
   }
  ],
  "rows": [
+  {
+   "attack_days": 8,
+   "category": "middleware",
+   "cve": "CVE-2026-136858",
+   "defense_days": null,
+   "jp": null,
+   "jp_class": "none",
+   "jp_id": null,
+   "kev": "2026-12-10",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "product": "TeamCity",
+   "published": "2026-12-02",
+   "ransomware": "Unknown",
+   "settled": false,
+   "vendor": "JetBrains"
+  },
+  {
+   "attack_days": 1,
+   "category": "network",
+   "cve": "CVE-2026-147577",
+   "defense_days": null,
+   "jp": null,
+   "jp_class": "none",
+   "jp_id": null,
+   "kev": "2026-12-10",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "product": "FortiAnalyzer and FortiManager",
+   "published": "2026-12-09",
+   "ransomware": "Unknown",
+   "settled": false,
+   "vendor": "Fortinet"
+  },
+  {
+   "attack_days": 1,
+   "category": "network",
+   "cve": "CVE-2026-0342",
+   "defense_days": null,
+   "jp": null,
+   "jp_class": "none",
+   "jp_id": null,
+   "kev": "2026-12-10",
+   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "product": "PAN-OS",
+   "published": "2026-12-09",
+   "ransomware": "Unknown",
+   "settled": false,
+   "vendor": "Palo Alto Networks"
+  },
+  {
+   "attack_days": 0,
+   "category": "os",
+   "cve": "CVE-2026-105519",
+   "defense_days": null,
+   "jp": null,
+   "jp_class": "none",
+   "jp_id": null,
+   "kev": "2026-12-10",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "product": "Windows",
+   "published": "2026-12-10",
+   "ransomware": "Unknown",
+   "settled": false,
+   "vendor": "Microsoft"
+  },
   {
    "attack_days": 19,
    "category": "webapp",
@@ -452,15 +516,15 @@
    "attack_days": 1,
    "category": "library",
    "cve": "CVE-2026-142748",
-   "defense_days": null,
-   "jp": null,
-   "jp_class": "none",
-   "jp_id": null,
+   "defense_days": 1,
+   "jp": "2026-12-10",
+   "jp_class": "within30",
+   "jp_id": "at260039",
    "kev": "2026-12-09",
    "name": "Microsoft .NET Framework Code Injection Vulnerability",
    "product": ".NET Framework",
    "published": "2026-12-08",
-   "ransomware": "Unknown",
+   "ransomware": "Known",
    "settled": false,
    "vendor": "Microsoft"
   },
@@ -1197,7 +1261,7 @@
    "product": "GPUStack",
    "published": "2026-11-04",
    "ransomware": "Unknown",
-   "settled": false,
+   "settled": true,
    "vendor": "GPUStack"
   },
   {
@@ -1213,7 +1277,7 @@
    "product": "OpenSSH",
    "published": "2026-11-05",
    "ransomware": "Unknown",
-   "settled": false,
+   "settled": true,
    "vendor": "OpenBSD"
   },
   {
@@ -1229,7 +1293,7 @@
    "product": "FreeSwitch",
    "published": "2026-11-05",
    "ransomware": "Unknown",
-   "settled": false,
+   "settled": true,
    "vendor": "SignalWire"
   },
   {
@@ -1245,7 +1309,7 @@
    "product": "Aspera Faspex",
    "published": "2026-11-06",
    "ransomware": "Unknown",
-   "settled": false,
+   "settled": true,
    "vendor": "IBM"
   },
   {

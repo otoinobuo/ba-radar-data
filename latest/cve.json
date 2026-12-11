@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "categories": [
   {
    "cloud": 0,
@@ -220,11 +220,75 @@
  ],
  "cve_notable": [
   {
+   "category": "webapp",
+   "cvss": 9.1,
+   "cvss_disp": "9.1",
+   "epss": 0.01662,
+   "epss_disp": "2%",
+   "id": "CVE-2026-136858",
+   "kev": 1,
+   "kev_date": "2026-12-10",
+   "kev_disp": "あり",
+   "pdisp": "TeamCity",
+   "product": "TeamCity",
+   "published": "2026-12-02",
+   "title": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during…",
+   "vendor": "JetBrains"
+  },
+  {
+   "category": "network",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.00991,
+   "epss_disp": "1%",
+   "id": "CVE-2026-147577",
+   "kev": 1,
+   "kev_date": "2026-12-10",
+   "kev_disp": "あり",
+   "pdisp": "FortiAnalyzer and FortiManager",
+   "product": "FortiAnalyzer and FortiManager",
+   "published": "2026-12-09",
+   "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2,…",
+   "vendor": "Fortinet"
+  },
+  {
+   "category": "network",
+   "cvss": 7.5,
+   "cvss_disp": "7.5",
+   "epss": 0.00426,
+   "epss_disp": "0%",
+   "id": "CVE-2026-0342",
+   "kev": 1,
+   "kev_date": "2026-12-10",
+   "kev_disp": "あり",
+   "pdisp": "PAN-OS",
+   "product": "PAN-OS",
+   "published": "2026-12-09",
+   "title": "An improper validation vulnerability in the SAML authentication feature of Palo Alto…",
+   "vendor": "Palo Alto Networks"
+  },
+  {
+   "category": "os",
+   "cvss": 8.1,
+   "cvss_disp": "8.1",
+   "epss": 0.0,
+   "epss_disp": "0%",
+   "id": "CVE-2026-105519",
+   "kev": 1,
+   "kev_date": "2026-12-10",
+   "kev_disp": "あり",
+   "pdisp": "Windows",
+   "product": "Windows",
+   "published": "2026-12-10",
+   "title": "Improper resolution of path equivalence in Microsoft Internet Information Services allows…",
+   "vendor": "Microsoft"
+  },
+  {
    "category": "os",
    "cvss": 3.5,
    "cvss_disp": "3.5",
-   "epss": 0.0048,
-   "epss_disp": "0%",
+   "epss": 0.01474,
+   "epss_disp": "1%",
    "id": "CVE-2026-23871",
    "kev": 1,
    "kev_date": "2026-12-09",
@@ -239,7 +303,7 @@
    "category": "network",
    "cvss": 7.8,
    "cvss_disp": "7.8",
-   "epss": 0.00157,
+   "epss": 0.00407,
    "epss_disp": "0%",
    "id": "CVE-2026-52910",
    "kev": 1,
@@ -255,8 +319,8 @@
    "category": "library",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.09176,
-   "epss_disp": "9%",
+   "epss": 0.99064,
+   "epss_disp": "99%",
    "id": "CVE-2026-142748",
    "kev": 1,
    "kev_date": "2026-12-09",
@@ -271,8 +335,8 @@
    "category": "network",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.0,
-   "epss_disp": "0%",
+   "epss": 0.04357,
+   "epss_disp": "4%",
    "id": "CVE-2026-145717",
    "kev": 1,
    "kev_date": "2026-12-09",
@@ -287,8 +351,8 @@
    "category": "network",
    "cvss": 6.5,
    "cvss_disp": "6.5",
-   "epss": 0.0,
-   "epss_disp": "0%",
+   "epss": 0.0249,
+   "epss_disp": "2%",
    "id": "CVE-2026-144435",
    "kev": 1,
    "kev_date": "2026-12-09",
@@ -303,8 +367,8 @@
    "category": "network",
    "cvss": 6.5,
    "cvss_disp": "6.5",
-   "epss": 0.0,
-   "epss_disp": "0%",
+   "epss": 0.02379,
+   "epss_disp": "2%",
    "id": "CVE-2026-131530",
    "kev": 1,
    "kev_date": "2026-12-09",
@@ -314,70 +378,6 @@
    "published": "2026-12-09",
    "title": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email…",
    "vendor": "Cisco"
-  },
-  {
-   "category": "middleware",
-   "cvss": 9.3,
-   "cvss_disp": "9.3",
-   "epss": 0.03058,
-   "epss_disp": "3%",
-   "id": "CVE-2026-145693",
-   "kev": 1,
-   "kev_date": "2026-12-07",
-   "kev_disp": "あり",
-   "pdisp": "Exchange Server",
-   "product": "Exchange Server",
-   "published": "2026-12-07",
-   "title": "Improper neutralization of input during web page generation ('cross-site scripting') in…",
-   "vendor": "Microsoft"
-  },
-  {
-   "category": "cloud",
-   "cvss": 9.8,
-   "cvss_disp": "9.8",
-   "epss": 0.09728,
-   "epss_disp": "10%",
-   "id": "CVE-2026-139934",
-   "kev": 1,
-   "kev_date": "2026-12-04",
-   "kev_disp": "あり",
-   "pdisp": "Azure API Management (APIM)",
-   "product": "Azure API Management (APIM)",
-   "published": "2026-12-04",
-   "title": "Incorrect authorization in Azure API Management allows an unauthorized attacker to…",
-   "vendor": "Microsoft"
-  },
-  {
-   "category": "webapp",
-   "cvss": 9.9,
-   "cvss_disp": "9.9",
-   "epss": 0.32436,
-   "epss_disp": "32%",
-   "id": "CVE-2026-80325",
-   "kev": 1,
-   "kev_date": "2026-12-04",
-   "kev_disp": "あり",
-   "pdisp": "PingIDM",
-   "product": "PingIDM",
-   "published": "2026-12-02",
-   "title": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an…",
-   "vendor": "Ping Identity"
-  },
-  {
-   "category": "webapp",
-   "cvss": 8.8,
-   "cvss_disp": "8.8",
-   "epss": 0.02527,
-   "epss_disp": "3%",
-   "id": "CVE-2026-80326",
-   "kev": 1,
-   "kev_date": "2026-12-04",
-   "kev_disp": "あり",
-   "pdisp": "PingIDM",
-   "product": "PingIDM",
-   "published": "2026-12-02",
-   "title": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged…",
-   "vendor": "Ping Identity"
   },
   {
    "category": "middleware",
@@ -508,7 +508,7 @@
    "vendor": "Linux"
   }
  ],
- "generated": "2026-12-10T04:31:19Z",
+ "generated": "2026-12-11T04:31:06Z",
  "monthly": [
   {
    "kev": 16,
@@ -633,22 +633,27 @@
  ],
  "stats": [
   {
-   "epss50_disp": "3,533",
+   "epss50_disp": "3,534",
    "epss90_disp": "349",
    "kev30_disp": "52",
-   "kev7_disp": "11"
+   "kev7_disp": "15"
   }
  ],
  "vendors": [
   {
    "cve_30d": 45,
-   "kev_90d": 6,
+   "kev_90d": 7,
    "vendor": "Microsoft"
   },
   {
    "cve_30d": 24,
    "kev_90d": 8,
    "vendor": "Cisco"
+  },
+  {
+   "cve_30d": 11,
+   "kev_90d": 3,
+   "vendor": "Fortinet"
   },
   {
    "cve_30d": 11,
@@ -664,11 +669,6 @@
    "cve_30d": 10,
    "kev_90d": 5,
    "vendor": "Linux"
-  },
-  {
-   "cve_30d": 10,
-   "kev_90d": 2,
-   "vendor": "Fortinet"
   },
   {
    "cve_30d": 8,
