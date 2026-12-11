@@ -1,6 +1,253 @@
 {
- "generated": "2026-12-10T00:03:44Z",
+ "generated": "2026-12-10T23:57:50Z",
  "incidents": [
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "o": "広南病院",
+   "oe": "Kohnan Hospital",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-10",
+     "t": "看護部の問い合わせフォームで個人情報が流出 - 広南病院",
+     "u": "https://www.security-next.com/193164"
+    }
+   ],
+   "t": "leak",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-10",
+     "t": "不正アクセスによる個人情報漏えいのおそれに関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594835.pdf"
+    }
+   ],
+   "o": "フィットイージー",
+   "oe": "Fit-Easy",
+   "on": "https://www.release.tdnet.info/inbs/140120261210594835.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-10",
+     "t": "不正アクセスによる個人情報漏えいのおそれに関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594835.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-10",
+     "t": "当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594821.pdf"
+    }
+   ],
+   "o": "学究社",
+   "oe": "Gakkyusha Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261210594821.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-10",
+     "t": "当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594821.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "Gakken IDへの不正アクセスおよび関連サービスの停止に関するお知らせとお詫び（第1報）",
+     "u": "https://www.gakken.co.jp/ja/news/20269370289940480.html"
+    },
+    {
+     "d": "",
+     "t": "学研ホールディングス 委託先メール配信サービスへの不正アクセスに関するお知らせ（第2報）",
+     "u": "https://www.gakken.co.jp/ja/news/20269370289940468.html"
+    }
+   ],
+   "o": "学研ホールディングス",
+   "oe": "Gakken Holdings Co., Ltd.",
+   "on": "https://www.gakken.co.jp/ja/news/20269370289940480.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-10",
+     "t": "学研HDのGakken IDに不正アクセス 最大262万5,279件の個人情報漏えい",
+     "u": "https://cybersecurity-jp.com/news/120645"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-10",
+     "t": "不正アクセスによる個人情報等の漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594569.pdf"
+    }
+   ],
+   "o": "エブリー",
+   "oe": "every, Inc.",
+   "on": "https://www.release.tdnet.info/inbs/140120261210594569.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-10",
+     "t": "不正アクセスによる個人情報等の漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594569.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-10",
+     "t": "当社サーバーへの不正アクセスに関するお知らせ（最終報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594405.pdf"
+    }
+   ],
+   "o": "モイ",
+   "oe": "Moi Corporation",
+   "on": "https://www.release.tdnet.info/inbs/140120261210594405.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-10",
+     "t": "当社サーバーへの不正アクセスに関するお知らせ（最終報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594405.pdf"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-10",
+     "t": "当社サーバーへの不正アクセスに伴う特別損失の計上及び業績予想の修正並びに役員報酬の減額に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594439.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-10",
+     "t": "当社に対するサイバー攻撃による決算発表の延期に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594348.pdf"
+    }
+   ],
+   "o": "東建コーポ",
+   "oe": "Token Corporation",
+   "on": "https://www.release.tdnet.info/inbs/140120261210594348.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-10",
+     "t": "当社に対するサイバー攻撃による決算発表の延期に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594348.pdf"
+    }
+   ],
+   "t": "other",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "東京電力エナジーパートナー 公式発表（PDF）",
+     "u": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf"
+    }
+   ],
+   "o": "東京電力エナジーパートナー",
+   "oe": "TEPCO Energy Partner",
+   "on": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-10",
+     "t": "東京電力エナジーパートナーで不正アクセス、最大91万5,976件の顧客情報漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/120555"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "o": "データセンター事業者",
+   "oe": "Data Center Operator",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-10",
+     "t": "サーバー管理会社への不正アクセスとは？委託先経由の被害と対策",
+     "u": "https://cybersecurity-jp.com/column/120533"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-10",
+   "ls": "none_found",
+   "o": "モンベル",
+   "oe": "Mont-bell Co., Ltd.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-10",
+     "t": "ウェブサイトで顧客の個人情報が流出 - モンベル",
+     "u": "https://www.security-next.com/194002"
+    }
+   ],
+   "t": "leak",
+   "v": "webapp",
+   "x": "yes"
+  },
   {
    "d": "2026-12-10",
    "ls": "none_found",
@@ -17,7 +264,7 @@
    ],
    "t": "ransomware",
    "v": "unknown",
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "d": "2026-12-10",
@@ -47,7 +294,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -91,7 +338,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -215,8 +462,8 @@
     }
    ],
    "t": "other",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "vendor_cloud",
+   "x": "yes"
   },
   {
    "d": "2026-12-09",
@@ -241,22 +488,22 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "credential",
+   "x": "yes"
   },
   {
    "d": "2026-12-09",
    "ls": "none_found",
    "nn": [
     {
-     "d": "2026-12-09",
+     "d": "",
      "t": "業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
-     "u": "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+     "u": "https://pdf.irpocket.com/C7085/xoA3/Bj3y/ed3R/cbCd.pdf"
     }
    ],
    "o": "カーブスHD",
    "oe": "Curves Holdings Co., Ltd.",
-   "on": "https://www.release.tdnet.info/inbs/140120261209593765.pdf",
+   "on": "https://pdf.irpocket.com/C7085/xoA3/Bj3y/ed3R/cbCd.pdf",
    "os": "tdnet",
    "s": [
     {
@@ -264,10 +511,16 @@
      "p": "2026-12-09",
      "t": "業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
      "u": "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-10",
+     "t": "カーブスHDが委託先i-entryの不正アクセスで最大32万件の漏えいのおそれを公表",
+     "u": "https://cybersecurity-jp.com/news/120543"
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "vendor_cloud",
    "x": "unknown"
   },
   {
@@ -293,7 +546,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "vendor_cloud",
    "x": "unknown"
   },
   {
@@ -571,8 +824,18 @@
    "nn": [
     {
      "d": "2026-11-24",
+     "t": "当社MDMサービス「FiT SDM」および「FiT サイネージ」への不正アクセス発生、サービス一時停止に関するお知らせとお詫び",
+     "u": "https://www.isb.co.jp/newsroom/general-news/release20261124"
+    },
+    {
+     "d": "2026-11-24",
      "t": "atsoho アイ・エス・ビーの不正アクセス（第三報の整理）",
      "u": "https://atsoho.com/blog/isb-fit-sdm-data-breach"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "当社サービス「FiT SDM」および「FiT サイネージ」への不正アクセスに関するお知らせ（第二報）",
+     "u": "https://www.isb.co.jp/newsroom/general-news/release20261130"
     }
    ],
    "o": "アイ・エス・ビー",
@@ -585,6 +848,12 @@
      "p": "2026-12-08",
      "t": "アイ・エス・ビーのMDMがランサムウェア被害に遭い契約企業の情報が流出のおそれ",
      "u": "https://cybersecurity-jp.com/news/120278"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-11",
+     "t": "MDM、デジタルサイネージに不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/11/57019.html"
     }
    ],
    "t": "ransomware",
@@ -929,6 +1198,12 @@
      "p": "2026-12-06",
      "t": "ZOZOは不正アクセスによる情報漏えいの第二報を公表、取引先3,324社と従業員の情報も対象に",
      "u": "https://cybersecurity-jp.com/news/119867"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-11",
+     "t": "ZOZOシステムに不正アクセス、開発環境のシステムの脆弱性を悪用",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/11/57018.html"
     }
    ],
    "t": "unauthorized_access",
@@ -1758,6 +2033,26 @@
    "ls": "none_found",
    "nn": [
     {
+     "d": "2026-12-04",
+     "t": "【１０９シネマズ】12月4日（金）～12月6日（日）上映分の新規チケット販売停止に関するお知らせ",
+     "u": "https://www.tokyu-rec.co.jp/news/6074"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "【１０９シネマズ】12月7日（月）休館に関するお知らせ",
+     "u": "https://www.tokyu-rec.co.jp/news/6083"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "【１０９シネマズ】システムへの不正アクセスの可能性に関するお知らせ",
+     "u": "https://www.tokyu-rec.co.jp/news/6051"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "【１０９シネマズ】12月8日（火）～9日（水）休館に関するお知らせ",
+     "u": "https://www.tokyu-rec.co.jp/news/6106"
+    },
+    {
      "d": "",
      "t": "東急レクリエーション",
      "u": "https://www.tokyu-rec.co.jp/"
@@ -1775,7 +2070,7 @@
    ],
    "o": "東急レクリエーション",
    "oe": "Tokyu Recreation Co., Ltd.",
-   "on": "https://www.tokyu-rec.co.jp/",
+   "on": "https://www.tokyu-rec.co.jp/news/6074",
    "os": "found",
    "s": [
     {
@@ -1795,6 +2090,12 @@
      "p": "2026-12-07",
      "t": "109シネマズへの不正アクセスで会員情報約170万件漏えいの可能性 東急レクリエーション",
      "u": "https://cybersecurity-jp.com/news/119937"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-11",
+     "t": "109シネマズ公式ウェブサイトに不正アクセス、12//8～9は全劇場を休館",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/11/57020.html"
     }
    ],
    "t": "unauthorized_access",
@@ -2772,7 +3073,7 @@
    ],
    "o": "GMOペパボ",
    "oe": "GMO Pepabo, Inc.",
-   "on": "https://pepabo.com/news/information/202611271430",
+   "on": "https://muumuu-domain.com/?mode=info&id=5974",
    "os": "found",
    "s": [
     {
@@ -5447,6 +5748,11 @@
      "d": "",
      "t": "企業情報オンライン（日本インタビュ新聞）",
      "u": "https://www.media-ir.com/news?p=188606"
+    },
+    {
+     "d": "",
+     "t": "プレイド KARTEをご利用の企業向けご案内",
+     "u": "https://plaid.co.jp/notice/202611-faq"
     }
    ],
    "o": "WOWOW",
@@ -5459,6 +5765,12 @@
      "p": "2026-11-18",
      "t": "WOWOWが委託先KARTEへの不正アクセスで顧客情報の一部漏えいの可能性を公表",
      "u": "https://cybersecurity-jp.com/news/118608"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-10",
+     "t": "WOWOWが委託先KARTEへの不正アクセスで顧客531万件の生年月日などの漏えいを発表",
+     "u": "https://cybersecurity-jp.com/news/120646"
     }
    ],
    "t": "unauthorized_access",
