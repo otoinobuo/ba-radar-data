@@ -1,6 +1,219 @@
 {
- "generated": "2026-12-10T23:57:50Z",
+ "generated": "2026-12-11T23:54:57Z",
  "incidents": [
+  {
+   "d": "2026-12-12",
+   "ls": "none_found",
+   "o": "日本航空",
+   "oe": "Japan Airlines Co., Ltd.",
+   "os": "not_found",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-12",
+     "t": "Amadeus のシステム障害による多数の国内線欠航についてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/12/012155"
+    }
+   ],
+   "t": "outage",
+   "v": "vendor_cloud",
+   "x": "no"
+  },
+  {
+   "d": "2026-12-11",
+   "ls": "none_found",
+   "o": "全国銀行協会",
+   "oe": "The Japanese Bankers Association",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-11",
+     "t": "信用情報センターで個人情報流出の可能性 - 全銀協",
+     "u": "https://www.security-next.com/194095"
+    }
+   ],
+   "t": "leak",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-11",
+   "ls": "none_found",
+   "o": "テレビ朝日",
+   "oe": "TV Asahi Corporation",
+   "os": "not_found",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-11",
+     "t": "業務システムで情報流出か、放送への影響は確認されず - テレ朝",
+     "u": "https://www.security-next.com/194064"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-11",
+   "ls": "none_found",
+   "o": "全国銀行個人信用情報センター",
+   "oe": "All Banks Personal Credit Information Center",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-11",
+     "t": "全国銀行協会が個人信用情報センターの不正アクセスを発表 約12万4千人分流出の恐れ",
+     "u": "https://cybersecurity-jp.com/news/120705"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-11",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-10",
+     "t": "楽天証券 外部委託先サービス「KARTE」への不正アクセスに伴う情報漏えいについて",
+     "u": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
+    }
+   ],
+   "o": "楽天証券",
+   "oe": "Rakuten Securities",
+   "on": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-11",
+     "t": "楽天証券が委託先KARTEへの不正アクセスで顧客情報最大約163万2,000件漏えい",
+     "u": "https://cybersecurity-jp.com/news/120706"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "vl": [
+    {
+     "b": "report",
+     "c": "",
+     "p": "KARTE",
+     "s": "https://cybersecurity-jp.com/news/120706",
+     "v": ""
+    }
+   ],
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-11",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-17",
+     "t": "「idemitsu オートシェア」への不正アクセスによる個人情報漏洩およびサービス停止について（第一報）",
+     "u": "https://www.idemitsu.com/jp/information/2026/261209.pdf"
+    },
+    {
+     "d": "2026-11-17",
+     "t": "出光興産 カーメンテ予約 第二報（2026年11月17日）",
+     "u": "https://www.idemitsu.com/jp/information/2026/261117.pdf"
+    }
+   ],
+   "o": "出光興産",
+   "oe": "Idemitsu Kosan Co., Ltd.",
+   "on": "https://www.idemitsu.com/jp/information/2026/261209.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-11",
+     "t": "出光興産のカーシェアで不正アクセス、免許証番号など2,997件の個人情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/120667"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-11",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "カインズ（公式発表）",
+     "u": "https://www.cainz.co.jp/news/19269"
+    }
+   ],
+   "o": "カインズ",
+   "oe": "Cainz Corporation",
+   "on": "https://www.cainz.co.jp/news/19269",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-11",
+     "t": "カインズがリフォームサイトへの不正アクセスで顧客情報1万7,127件の漏えいの可能性を公表",
+     "u": "https://cybersecurity-jp.com/news/120668"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-11",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-07",
+     "t": "当社製品情報サイトへの不正アクセスに関するお知らせとお詫び",
+     "u": "https://www.parker.co.jp/ja/_pdf/topics/261207_security.pdf"
+    },
+    {
+     "d": "",
+     "t": "日本パーカライジング株式会社 公式サイト（お知らせ掲載ページ）",
+     "u": "https://www.parker.co.jp/ja"
+    }
+   ],
+   "o": "日本パーカライジング",
+   "oe": "Nihon Parkerizing Co., Ltd.",
+   "on": "https://www.parker.co.jp/ja/_pdf/topics/261207_security.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-11",
+     "t": "日本パーカライジング製品情報サイトに不正アクセス最大1,360件漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/120669"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-11",
+   "ls": "none_found",
+   "o": "東急パワーサプライ",
+   "oe": "Tokyu Power Supply",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-11",
+     "t": "東急パワーサプライが料金計算システムへの不正アクセスとみられる通信を検知し11サービスを停止",
+     "u": "https://cybersecurity-jp.com/news/120670"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-10",
    "ls": "none_found",
@@ -42,7 +255,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -125,7 +338,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -165,14 +378,14 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "2026-12-10",
-     "t": "当社に対するサイバー攻撃による決算発表の延期に関するお知らせ",
-     "u": "https://www.release.tdnet.info/inbs/140120261210594348.pdf"
+     "d": "",
+     "t": "東建コーポレーション、サイバー攻撃受け決算発表を延期（中日BIZナビ）",
+     "u": "https://biz.chunichi.co.jp/news/article/10/134851"
     }
    ],
    "o": "東建コーポ",
    "oe": "Token Corporation",
-   "on": "https://www.release.tdnet.info/inbs/140120261210594348.pdf",
+   "on": "https://biz.chunichi.co.jp/news/article/10/134851",
    "os": "tdnet",
    "s": [
     {
@@ -180,9 +393,15 @@
      "p": "2026-12-10",
      "t": "当社に対するサイバー攻撃による決算発表の延期に関するお知らせ",
      "u": "https://www.release.tdnet.info/inbs/140120261210594348.pdf"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-11",
+     "t": "東建コーポレーションがランサムウェア被害で中間決算の発表を延期し日程は未定",
+     "u": "https://cybersecurity-jp.com/news/120707"
     }
    ],
-   "t": "other",
+   "t": "ransomware",
    "v": "unknown",
    "x": "unknown"
   },
@@ -496,6 +715,11 @@
    "ls": "none_found",
    "nn": [
     {
+     "d": "2026-12-09",
+     "t": "業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+    },
+    {
      "d": "",
      "t": "業務委託先企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
      "u": "https://pdf.irpocket.com/C7085/xoA3/Bj3y/ed3R/cbCd.pdf"
@@ -503,7 +727,7 @@
    ],
    "o": "カーブスHD",
    "oe": "Curves Holdings Co., Ltd.",
-   "on": "https://pdf.irpocket.com/C7085/xoA3/Bj3y/ed3R/cbCd.pdf",
+   "on": "https://www.release.tdnet.info/inbs/140120261209593765.pdf",
    "os": "tdnet",
    "s": [
     {
@@ -840,7 +1064,7 @@
    ],
    "o": "アイ・エス・ビー",
    "oe": "ISB Corporation",
-   "on": "https://atsoho.com/blog/isb-fit-sdm-data-breach",
+   "on": "https://www.isb.co.jp/newsroom/general-news/release20261124",
    "os": "found",
    "s": [
     {
@@ -5753,6 +5977,16 @@
      "d": "",
      "t": "プレイド KARTEをご利用の企業向けご案内",
      "u": "https://plaid.co.jp/notice/202611-faq"
+    },
+    {
+     "d": "",
+     "t": "WOWOW ニュース（第1報）",
+     "u": "https://news.wowow.co.jp/5846.html"
+    },
+    {
+     "d": "",
+     "t": "WOWOW ニュース（第2報）",
+     "u": "https://news.wowow.co.jp/5867.html"
     }
    ],
    "o": "WOWOW",
@@ -5964,6 +6198,11 @@
      "d": "2026-12-04",
      "t": "楽天証券 お客様情報漏えいに関する経緯と今後の対応について（第3報）PDF",
      "u": "https://www.rakuten-sec.co.jp/web/company/newsrelease/pdf/press2026120401.pdf"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "お客様情報漏えいに関する取り組み進捗およびお客様への対応について(第4報)",
+     "u": "https://www.rakuten-sec.co.jp/web/info/info20261211-05.html"
     }
    ],
    "o": "楽天証券",
