@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T23:54:57Z",
+ "generated": "2026-12-12T23:49:49Z",
  "incidents": [
   {
    "d": "2026-12-12",
@@ -70,8 +70,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-11",
@@ -84,7 +84,7 @@
     }
    ],
    "o": "楽天証券",
-   "oe": "Rakuten Securities",
+   "oe": "Rakuten Securities, Inc.",
    "on": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
    "os": "found",
    "s": [
@@ -378,6 +378,11 @@
    "ls": "none_found",
    "nn": [
     {
+     "d": "2026-12-10",
+     "t": "当社に対するサイバー攻撃による決算発表の延期に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261210594348.pdf"
+    },
+    {
      "d": "",
      "t": "東建コーポレーション、サイバー攻撃受け決算発表を延期（中日BIZナビ）",
      "u": "https://biz.chunichi.co.jp/news/article/10/134851"
@@ -385,7 +390,7 @@
    ],
    "o": "東建コーポ",
    "oe": "Token Corporation",
-   "on": "https://biz.chunichi.co.jp/news/article/10/134851",
+   "on": "https://www.release.tdnet.info/inbs/140120261210594348.pdf",
    "os": "tdnet",
    "s": [
     {
@@ -13254,7 +13259,7 @@
   },
   {
    "d": "2026-10-28",
-   "ls": "none_found",
+   "ls": "unchecked",
    "o": "Rakuten Travel Xchange",
    "oe": "Rakuten Travel Xchange",
    "os": "not_found",
