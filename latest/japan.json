@@ -1,6 +1,326 @@
 {
- "generated": "2026-12-12T23:49:49Z",
+ "generated": "2026-12-14T00:23:06Z",
  "incidents": [
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "「レスポンス」および「Media Innovation」の会員情報の漏洩に関するお詫びとお知らせ",
+     "u": "https://response.jp/pages/info/notice.html"
+    }
+   ],
+   "o": "株式会社イード",
+   "oe": "IID, Inc.",
+   "on": "https://response.jp/pages/info/notice.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-14",
+     "t": "イードが運営する2媒体の会員情報漏えい、業務システムの脆弱性を悪用",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/14/57039.html"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-07",
+     "t": "SEIBU PRINCE CLUB 会員情報への不正アクセスに関するお詫びとお知らせ",
+     "u": "https://www.seibuholdings.co.jp//file/20261207_spcweb_jp.pdf"
+    }
+   ],
+   "o": "西武",
+   "oe": "Seibu Holdings Inc.",
+   "on": "https://www.seibuholdings.co.jp//file/20261207_spcweb_jp.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-14",
+     "t": "西武「SEIBU PRINCE CLUB」会員約286万人の個人情報が漏えい、アプリ向けの照会機能に第三者が直接アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/14/57034.html"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "o": "西武ホールディングス",
+   "oe": "Seibu Holdings Inc.",
+   "os": "not_found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-14",
+     "t": "PASMOがカードからAndroidへの移行機能を停止 ～ 西武「SEIBU PRINCE CLUB」会員情報漏えいを受け",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/14/57033.html"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "o": "モンベル・",
+   "oe": "Montbell",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-14",
+     "t": "「モンベル・ウェブサイト」に不正アクセス、のべ約439万件の個人情報漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/14/57032.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "スルッとQRtto基盤における不正アクセスに関するお知らせ",
+     "u": "https://surutto-qrtto.com/news/news-content.html?id=98a46a24-668d-4c87-8a37-100374d984a3"
+    }
+   ],
+   "o": "株式会社スルッとKANSAI",
+   "oe": "Surutto KANSAI",
+   "on": "https://surutto-qrtto.com/news/news-content.html?id=98a46a24-668d-4c87-8a37-100374d984a3",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-14",
+     "t": "関西のデジタル乗車券「スルッとQRtto」基盤に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/14/57031.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-01",
+     "t": "アークヒルズクラブウェブサイト会員専用ページへの不正アクセスによる個人情報漏洩の可能性に関するお詫びとお知らせ",
+     "u": "https://www.mori-hospitality.com/ja/InfoAppendItems/file_preview/41/20261201"
+    }
+   ],
+   "o": "森ビルホスピタリティ",
+   "oe": "Mori Building Hospitality",
+   "on": "https://www.mori-hospitality.com/ja/InfoAppendItems/file_preview/41/20261201",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-14",
+     "t": "森ビルホスピタリティ、アークヒルズクラブ会員専用ページへの不正アクセスで最大1,200名の情報漏えい懸念",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-27",
+     "t": "株式会社ビックカメラの一部システムへの不正アクセスによるお客様情報の漏えいの可能性に関するお詫びとお知らせ",
+     "u": "https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf"
+    }
+   ],
+   "o": "株式会社ビックカメラ",
+   "oe": "BIC Camera Inc.",
+   "on": "https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-14",
+     "t": "ビックカメラの一部システムに不正アクセス、配送に関する情報と取引先情報が漏えいした可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-13",
+   "ls": "none_found",
+   "o": "国税庁",
+   "oe": "National Tax Agency",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-13",
+     "t": "国税庁の公売電子入札システムが不正アクセスを受け232人分の個人情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/120758"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-13",
+   "ls": "none_found",
+   "o": "はてなブログ",
+   "oe": "Hatena Blog",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-13",
+     "t": "はてなが「はてなブログ」の脆弱性悪用による不正アクセスで情報漏えいと128名のなりすまし被害を発表",
+     "u": "https://cybersecurity-jp.com/news/120759"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "vl": [
+    {
+     "b": "report",
+     "c": "",
+     "p": "はてなブログ",
+     "s": "https://cybersecurity-jp.com/news/120759",
+     "v": ""
+    }
+   ],
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-13",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-11",
+     "t": "セキュリティ対策Lab トライアルの決済アプリ「SU-PAY」にサイバー攻撃、約1万300名の情報漏洩を確認",
+     "u": "https://rocket-boys.co.jp/security-measures-lab/trial-su-pay-cyberattack-data-breach-10300-20261211"
+    }
+   ],
+   "o": "SU-PAY",
+   "oe": "SU-PAY",
+   "on": "https://rocket-boys.co.jp/security-measures-lab/trial-su-pay-cyberattack-data-breach-10300-20261211",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-13",
+     "t": "トライアルHD傘下のSU-PAYが不正アクセスを受け約1万300名の個人情報が流出",
+     "u": "https://cybersecurity-jp.com/news/120760"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-13",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "当社ECシステムへの不正アクセス確認とサービス停止に関するお詫びとお知らせ（第一報）｜ゴールドウイン",
+     "u": "https://about.goldwin.co.jp/news/page-41146"
+    },
+    {
+     "d": "",
+     "t": "当社ECシステムへの不正アクセスによるお客さま情報漏えいの可能性に関するお詫びとお知らせ（第二報）｜ゴールドウイン",
+     "u": "https://about.goldwin.co.jp/news/page-41185"
+    }
+   ],
+   "o": "ゴールドウイン",
+   "oe": "Goldwin Inc.",
+   "on": "https://about.goldwin.co.jp/news/page-41146",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-13",
+     "t": "ゴールドウインがECサイトへの不正アクセスを発表し顧客情報が外部に持ち出された可能性",
+     "u": "https://cybersecurity-jp.com/news/120762"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-13",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-10",
+     "t": "雨風太陽 公式お知らせ（不正アクセスの検知に伴うポケットマルシェのサービス停止について）",
+     "u": "https://ame-kaze-taiyo.jp/news/2026121022124596"
+    }
+   ],
+   "o": "雨風太陽",
+   "oe": "Ame Kaze Taiyo, Inc.",
+   "on": "https://ame-kaze-taiyo.jp/news/2026121022124596",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-13",
+     "t": "雨風太陽のポケットマルシェで不正アクセス サービス停止し1,696人の情報漏えいを確認",
+     "u": "https://cybersecurity-jp.com/news/120765"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-13",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-11",
+     "t": "NHK 「ブレイブソフト」不正アクセス 約198万件情報漏えいのおそれ",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261211de90466"
+    }
+   ],
+   "o": "ブレイブソフト",
+   "oe": "Bravesoft",
+   "on": "https://news.web.nhk/newsweb/na/nd-20261211de90466",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-13",
+     "t": "ブレイブソフトのeventosに不正アクセス、74社の約198万件が漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/120763"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-12",
    "ls": "none_found",
@@ -6208,6 +6528,11 @@
      "d": "2026-12-11",
      "t": "お客様情報漏えいに関する取り組み進捗およびお客様への対応について(第4報)",
      "u": "https://www.rakuten-sec.co.jp/web/info/info20261211-05.html"
+    },
+    {
+     "d": "2026-12-11",
+     "t": "楽天証券 お客様情報漏えいに関する取り組み進捗およびお客様への対応について（第4報）",
+     "u": "https://www.rakuten-sec.co.jp/web/company/newsrelease/pdf/press2026121101.pdf"
     }
    ],
    "o": "楽天証券",
@@ -6250,6 +6575,18 @@
      "p": "2026-12-06",
      "t": "楽天証券の441万件漏えい 原因はSQLインジェクションとWAF設定漏れと判明",
      "u": "https://cybersecurity-jp.com/news/119865"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-13",
+     "t": "楽天証券が初会見 テスト環境の本番データ流出で約441万件の個人情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/120761"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-14",
+     "t": "楽天証券の情報漏えい、検証環境で「未加工の本番データ」を規定違反で利用 WAFの設定不備と重なり侵入許す",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/14/57036.html"
     }
    ],
    "t": "unauthorized_access",

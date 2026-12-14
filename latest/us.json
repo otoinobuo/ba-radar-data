@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -9,7 +9,7 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-13T00:50:19Z",
+ "generated": "2026-12-14T00:44:20Z",
  "incidents": [
   {
    "a": null,
@@ -60,6 +60,12 @@
      "p": "2026-12-11",
      "t": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print? (1)",
      "u": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-13",
+     "t": "SinCity Hosting LLC’s “Request for Official Company Documentation”",
+     "u": "https://databreaches.net/2026/12/13/sincity-hosting-llcs-request-for-offical-company-documentation/"
     }
    ],
    "sec": "technology",
@@ -901,7 +907,7 @@
    "sec": "technology",
    "st": "",
    "t": "data_breach",
-   "v": "unknown",
+   "v": "third_party",
    "vl": [],
    "x": "unknown"
   },
@@ -118525,97 +118531,86 @@
   "30": {
    "affected": {
     "buckets": {
-     "100k": 1,
+     "100k": 0,
      "10k": 0,
      "1k": 0,
-     "1m": 1,
-     "lt1k": 2
+     "1m": 0,
+     "lt1k": 0
     },
-    "known": 4,
-    "max": 1831295,
-    "median": 252140,
-    "p90": 1433040,
-    "sum": 2336075
+    "known": 0,
+    "max": 0,
+    "median": 0,
+    "p90": 0,
+    "sum": 0
    },
-   "both": 7,
+   "both": 5,
    "ch": {
-    "ca": 60,
-    "hhs": 4,
+    "ca": 52,
+    "hhs": 0,
     "me": 0,
-    "press": 39,
+    "press": 36,
     "sec8k": 2,
-    "stateag": 60
+    "stateag": 52
    },
-   "claim": 8,
-   "claim_checked": 96,
+   "claim": 6,
+   "claim_checked": 85,
    "ext_no": 2,
-   "ext_unknown": 81,
+   "ext_unknown": 70,
    "ext_yes": 13,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 35,
-      "median": 53,
-      "p90": 297
-     },
-     "hhs": {
-      "known": 2,
-      "median": 345,
-      "p90": 473
+      "known": 32,
+      "median": 50,
+      "p90": 289
      }
     },
     "hist": {
      "31_60": 7,
      "61_90": 2,
-     "8_30": 11,
+     "8_30": 10,
      "91_180": 7,
-     "gt180": 8,
+     "gt180": 6,
      "lt8": 0
     },
-    "known": 35,
-    "median": 53,
-    "p90": 297
+    "known": 32,
+    "median": 50,
+    "p90": 289
    },
-   "n": 96,
-   "official_only": 57,
-   "press_only": 32,
-   "prev": 158,
-   "route_unknown": 64,
+   "n": 85,
+   "official_only": 49,
+   "press_only": 31,
+   "prev": 163,
+   "route_unknown": 55,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 3,
-    "email_phishing": 11,
+    "email_phishing": 8,
     "insider": 1,
     "misdirected": 1,
-    "third_party": 6,
-    "unknown": 64,
+    "third_party": 7,
+    "unknown": 55,
     "webapp_vuln": 9
    },
    "sectors": {
-    "education": 5,
+    "education": 4,
     "finance": 12,
     "government": 13,
-    "healthcare": 22,
-    "manufacturing": 5,
+    "healthcare": 15,
+    "manufacturing": 4,
     "other": 6,
     "professional_services": 7,
     "retail": 7,
-    "technology": 19
+    "technology": 17
    },
    "types": {
-    "bec": 3,
-    "data_breach": 76,
-    "intrusion": 6,
+    "bec": 2,
+    "data_breach": 70,
+    "intrusion": 2,
     "ransomware": 11
    },
-   "vuln": 4,
+   "vuln": 3,
    "vulns_top": [
-    {
-     "c": "",
-     "kev": false,
-     "n": 2,
-     "p": "Cacti"
-    },
     {
      "c": "",
      "kev": false,
@@ -118626,7 +118621,7 @@
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Defunct Idunno AntiCsrf Library"
+     "p": "Cacti"
     },
     {
      "c": "",
@@ -118650,12 +118645,6 @@
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Juniper Session Smart Conductor"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
      "p": "MiCollab"
     },
     {
@@ -118669,9 +118658,21 @@
      "kev": false,
      "n": 1,
      "p": "Oracle PeopleSoft"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "Outlook"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "PHP Patches Seven"
     }
    ],
-   "yoy": 84
+   "yoy": 83
   },
   "365": {
    "affected": {
@@ -118735,8 +118736,8 @@
    "n": 1151,
    "official_only": 1083,
    "press_only": 55,
-   "prev": 811,
-   "route_unknown": 848,
+   "prev": 809,
+   "route_unknown": 847,
    "routes": {
     "cloud_misconfig": 3,
     "credential": 23,
@@ -118745,8 +118746,8 @@
     "insider": 10,
     "misdirected": 27,
     "physical": 3,
-    "third_party": 48,
-    "unknown": 848,
+    "third_party": 49,
+    "unknown": 847,
     "webapp_vuln": 34
    },
    "sectors": {
@@ -118829,7 +118830,7 @@
      "p": "E-Business Suite"
     }
    ],
-   "yoy": 811
+   "yoy": 809
   },
   "7": {
    "affected": {
@@ -118851,14 +118852,14 @@
     "ca": 14,
     "hhs": 0,
     "me": 0,
-    "press": 10,
+    "press": 9,
     "sec8k": 2,
     "stateag": 14
    },
    "claim": 3,
-   "claim_checked": 25,
+   "claim_checked": 24,
    "ext_no": 1,
-   "ext_unknown": 22,
+   "ext_unknown": 21,
    "ext_yes": 2,
    "lag": {
     "by_ch": {
@@ -118880,20 +118881,20 @@
     "median": 94,
     "p90": 254
    },
-   "n": 25,
+   "n": 24,
    "official_only": 15,
-   "press_only": 9,
+   "press_only": 8,
    "prev": 22,
-   "route_unknown": 18,
+   "route_unknown": 17,
    "routes": {
     "email_phishing": 1,
     "misdirected": 1,
     "third_party": 3,
-    "unknown": 18,
+    "unknown": 17,
     "webapp_vuln": 2
    },
    "sectors": {
-    "finance": 4,
+    "finance": 3,
     "government": 3,
     "healthcare": 1,
     "manufacturing": 3,
@@ -118902,7 +118903,7 @@
     "technology": 7
    },
    "types": {
-    "data_breach": 21,
+    "data_breach": 20,
     "intrusion": 2,
     "ransomware": 2
    },
@@ -118913,43 +118914,43 @@
   "90": {
    "affected": {
     "buckets": {
-     "100k": 15,
+     "100k": 13,
      "10k": 25,
-     "1k": 59,
+     "1k": 58,
      "1m": 8,
      "lt1k": 50
     },
-    "known": 157,
+    "known": 154,
     "max": 8179772,
-    "median": 3173,
-    "p90": 213220,
-    "sum": 31575512
+    "median": 3123,
+    "p90": 191112,
+    "sum": 30465158
    },
-   "both": 13,
+   "both": 12,
    "ch": {
-    "ca": 187,
-    "hhs": 157,
+    "ca": 184,
+    "hhs": 154,
     "me": 0,
-    "press": 68,
+    "press": 67,
     "sec8k": 3,
-    "stateag": 187
+    "stateag": 184
    },
    "claim": 15,
-   "claim_checked": 377,
+   "claim_checked": 372,
    "ext_no": 19,
-   "ext_unknown": 328,
-   "ext_yes": 30,
+   "ext_unknown": 324,
+   "ext_yes": 29,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 105,
+      "known": 104,
       "median": 76,
-      "p90": 334
+      "p90": 331
      },
      "hhs": {
-      "known": 16,
+      "known": 15,
       "median": 59,
-      "p90": 353
+      "p90": 324
      }
     },
     "hist": {
@@ -118957,35 +118958,35 @@
      "61_90": 12,
      "8_30": 18,
      "91_180": 15,
-     "gt180": 33,
+     "gt180": 32,
      "lt8": 0
     },
-    "known": 105,
+    "known": 104,
     "median": 76,
-    "p90": 334
+    "p90": 331
    },
-   "n": 377,
-   "official_only": 309,
+   "n": 372,
+   "official_only": 305,
    "press_only": 55,
-   "prev": 282,
-   "route_unknown": 263,
+   "prev": 286,
+   "route_unknown": 260,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 9,
     "device": 1,
-    "email_phishing": 47,
+    "email_phishing": 46,
     "insider": 1,
     "misdirected": 16,
     "physical": 1,
     "third_party": 18,
-    "unknown": 263,
-    "webapp_vuln": 20
+    "unknown": 260,
+    "webapp_vuln": 19
    },
    "sectors": {
     "education": 24,
-    "finance": 30,
-    "government": 24,
-    "healthcare": 194,
+    "finance": 29,
+    "government": 23,
+    "healthcare": 191,
     "manufacturing": 7,
     "other": 16,
     "professional_services": 28,
@@ -118994,8 +118995,8 @@
    },
    "types": {
     "bec": 5,
-    "data_breach": 215,
-    "intrusion": 136,
+    "data_breach": 213,
+    "intrusion": 133,
     "ransomware": 21
    },
    "vuln": 10,
@@ -119061,7 +119062,7 @@
      "p": "GL.iNet"
     }
    ],
-   "yoy": 215
+   "yoy": 214
   },
   "all": {
    "affected": {
@@ -119126,7 +119127,7 @@
    "official_only": 2622,
    "press_only": 55,
    "prev": null,
-   "route_unknown": 1998,
+   "route_unknown": 1997,
    "routes": {
     "cloud_misconfig": 9,
     "credential": 72,
@@ -119135,8 +119136,8 @@
     "insider": 20,
     "misdirected": 57,
     "physical": 7,
-    "third_party": 125,
-    "unknown": 1998,
+    "third_party": 126,
+    "unknown": 1997,
     "webapp_vuln": 86
    },
    "sectors": {
