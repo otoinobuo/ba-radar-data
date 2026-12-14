@@ -223,8 +223,8 @@
    "category": "webapp",
    "cvss": 9.1,
    "cvss_disp": "9.1",
-   "epss": 0.04621,
-   "epss_disp": "5%",
+   "epss": 0.04264,
+   "epss_disp": "4%",
    "id": "CVE-2026-140097",
    "kev": 1,
    "kev_date": "2026-12-11",
@@ -479,8 +479,8 @@
    "category": "webapp",
    "cvss": 10.0,
    "cvss_disp": "10.0",
-   "epss": 0.93416,
-   "epss_disp": "93%",
+   "epss": 0.93641,
+   "epss_disp": "94%",
    "id": "CVE-2025-59528",
    "kev": 0,
    "kev_date": "",
@@ -508,7 +508,7 @@
    "vendor": "Linux"
   }
  ],
- "generated": "2026-12-13T04:30:29Z",
+ "generated": "2026-12-14T04:31:20Z",
  "monthly": [
   {
    "kev": 16,
@@ -633,7 +633,7 @@
  ],
  "stats": [
   {
-   "epss50_disp": "3,394",
+   "epss50_disp": "3,399",
    "epss90_disp": "306",
    "kev30_disp": "47",
    "kev7_disp": "15"
