@@ -1,4 +1,16 @@
 {
+ "about": {
+  "archive": "https://github.com/otoinobuo/ba-radar-data",
+  "as_of": "2026-12-11",
+  "author": "Nobuo Otoi (ba-cybersecurity.com)",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-11. https://ba-cybersecurity.com/radar/cve/ .",
+  "data": "https://ba-cybersecurity.com/radar/cve/data.json",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
+  "page": "https://ba-cybersecurity.com/radar/cve/",
+  "publisher": "ba-cybersecurity.com",
+  "title": "Vulnerability Radar"
+ },
  "asof": "2026-12-11",
  "categories": [
   {
@@ -447,7 +459,7 @@
    "category": "library",
    "cvss": 5.6,
    "cvss_disp": "5.6",
-   "epss": 0.97057,
+   "epss": 0.97011,
    "epss_disp": "97%",
    "id": "CVE-2025-27636",
    "kev": 0,
@@ -508,7 +520,7 @@
    "vendor": "Linux"
   }
  ],
- "generated": "2026-12-14T04:31:20Z",
+ "generated": "2026-12-15T04:30:29Z",
  "monthly": [
   {
    "kev": 16,
@@ -618,12 +630,12 @@
   {
    "kev": 43,
    "month": "2026-09",
-   "total": 14925
+   "total": 14923
   },
   {
    "kev": 36,
    "month": "2026-10",
-   "total": 17047
+   "total": 17042
   },
   {
    "kev": 44,
