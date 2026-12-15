@@ -1,6 +1,270 @@
 {
- "generated": "2026-12-14T00:23:06Z",
+ "about": {
+  "archive": "https://github.com/otoinobuo/ba-radar-data",
+  "as_of": "2026-12-15",
+  "author": "Nobuo Otoi (ba-cybersecurity.com)",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-15. https://ba-cybersecurity.com/radar/ .",
+  "data": "https://ba-cybersecurity.com/radar/data.json",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
+  "page": "https://ba-cybersecurity.com/radar/",
+  "publisher": "ba-cybersecurity.com",
+  "title": "Japan Breach Radar"
+ },
+ "generated": "2026-12-15T00:03:02Z",
  "incidents": [
+  {
+   "d": "2026-12-15",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-09-07",
+     "t": "不正アクセスによるシステム障害について（第二報）",
+     "u": "https://ef.musashino-u.ac.jp/news/20260907-8715.html"
+    },
+    {
+     "d": "2026-11-30",
+     "t": "不正アクセスに伴うシステム障害について（第三報）",
+     "u": "https://ef.musashino-u.ac.jp/news/20261130-9041.html"
+    }
+   ],
+   "o": "学校法人武蔵野大学",
+   "oe": "Musashino University",
+   "on": "https://ef.musashino-u.ac.jp/news/20260907-8715.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-15",
+     "t": "VPN脆弱性とフィッシング等で取得された認証情報悪用 ～ 武蔵野大学へのランサムウェア攻撃",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/15/57053.html"
+    }
+   ],
+   "t": "ransomware",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-15",
+   "ls": "none_found",
+   "o": "GitHub",
+   "oe": "GitHub",
+   "os": "not_found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-15",
+     "t": "GitHubが5月の社内リポジトリ流出の最終報告、VS Code拡張機能で社員のトークンを盗んでリポジトリ約4300件複製",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/15/57050.html"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-15",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-10",
+     "t": "当社サービスの開発・検証環境への不正アクセスによる情報漏えいに関するお詫びとお知らせ",
+     "u": "https://corporate.kakaku.com/news/20261210"
+    }
+   ],
+   "o": "カカクコム",
+   "oe": "Kakaku.com, Inc.",
+   "on": "https://corporate.kakaku.com/news/20261210",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-15",
+     "t": "「食べログ」開発・検証環境に不正アクセス、氏名やメールなど約8.5万件が漏えいのおそれ",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-11",
+     "t": "【初報】「証明書発行サービス」への不正アクセスについて",
+     "u": "https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf"
+    }
+   ],
+   "o": "NTT西日本",
+   "oe": "NTT West Japan Corporation",
+   "on": "https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-14",
+     "t": "NTT西の大学向け証明書発行サービスで侵害 - 証明書が流出か",
+     "u": "https://www.security-next.com/194161"
+    },
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-15",
+     "t": "NTT西日本の「証明書発行サービス」への不正アクセスについてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "カインズ 第三者による不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ（第一報）",
+     "u": "https://www.cainz.co.jp/news/19269"
+    },
+    {
+     "d": "",
+     "t": "カインズ 第三者による不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ（第二報）",
+     "u": "https://www.cainz.co.jp/news/19318"
+    }
+   ],
+   "o": "カインズ",
+   "oe": "CAINZ Corporation",
+   "on": "https://www.cainz.co.jp/news/19269",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-14",
+     "t": "カインズが会員管理システムへの不正アクセスを公表し会員番号38万件超が漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/120847"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "ヨドバシカメラ 公式お知らせ",
+     "u": "https://global.yodobashi/announcement/2382"
+    }
+   ],
+   "o": "ヨドバシカメラ",
+   "oe": "Yodobashi Camera",
+   "on": "https://global.yodobashi/announcement/2382",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-14",
+     "t": "ヨドバシカメラが外部連携システムへの不正アクセスでメールアドレス1,043万件の流出を発表",
+     "u": "https://cybersecurity-jp.com/news/120846"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "株式会社ジェリービーンズグループ「資金流出事案に関する調査結果の公表及び再発防止策に関するお知らせ」（PDF）",
+     "u": "https://ssl4.eir-parts.net/doc/3070/tdnet/2889393/00.pdf"
+    }
+   ],
+   "o": "ジェリービーンズグループ",
+   "oe": "Jelly Beans Group Co., Ltd.",
+   "on": "https://ssl4.eir-parts.net/doc/3070/tdnet/2889393/00.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-14",
+     "t": "社長なりすましLINE詐欺とは？4,500万円被害の手口と企業の対策",
+     "u": "https://cybersecurity-jp.com/column/120746"
+    }
+   ],
+   "t": "phishing",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "unchecked",
+   "o": "Notion Labs",
+   "oe": "Notion Labs",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-14",
+     "t": "AIチャットの情報漏えいとは？Notion事案に学ぶ企業の対策",
+     "u": "https://cybersecurity-jp.com/column/120676"
+    }
+   ],
+   "t": "leak",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "ANA公式サイト 【重要】不正アクセス検知に伴う予防的措置としての会員向けサービスの一時利用停止について",
+     "u": "https://www.ana.co.jp/ja/jp/special-notice/001661.html?p1=top&p2=ja&p3=global"
+    }
+   ],
+   "o": "ANA",
+   "oe": "ANA",
+   "on": "https://www.ana.co.jp/ja/jp/special-notice/001661.html?p1=top&p2=ja&p3=global",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-14",
+     "t": "ANAが不正アクセスの試みを検知しマイレージクラブ会員向けサービスを一時停止",
+     "u": "https://cybersecurity-jp.com/news/120818"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-14",
+   "ls": "none_found",
+   "o": "ニッセン",
+   "oe": "Nissen Co., Ltd.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-14",
+     "t": "ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出",
+     "u": "https://www.security-next.com/194015"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-14",
    "ls": "none_found",
@@ -188,15 +452,29 @@
   {
    "d": "2026-12-13",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-11",
+     "t": "はてなの告知",
+     "u": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000"
+    }
+   ],
    "o": "はてなブログ",
    "oe": "Hatena Blog",
-   "os": "candidate",
+   "on": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+   "os": "found",
    "s": [
     {
      "h": "cybersecurity-jp.com",
      "p": "2026-12-13",
      "t": "はてなが「はてなブログ」の脆弱性悪用による不正アクセスで情報漏えいと128名のなりすまし被害を発表",
      "u": "https://cybersecurity-jp.com/news/120759"
+    },
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-14",
+     "t": "はてなブログへの不正アクセスについてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323"
     }
    ],
    "t": "unauthorized_access",
@@ -266,8 +544,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-13",
@@ -318,8 +596,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "credential",
+   "x": "yes"
   },
   {
    "d": "2026-12-12",
@@ -413,6 +691,12 @@
      "p": "2026-12-11",
      "t": "楽天証券が委託先KARTEへの不正アクセスで顧客情報最大約163万2,000件漏えい",
      "u": "https://cybersecurity-jp.com/news/120706"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-15",
+     "t": "楽天証券、KARTEへの不正アクセスで顧客の年代や性別など最大約156.8万件が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/15/57049.html"
     }
    ],
    "t": "unauthorized_access",
@@ -6982,15 +7266,49 @@
   {
    "d": "2026-11-17",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "「エコめがね」への不正アクセス調査状況について（2報）　不正アクセスによる『スマイルeポイント』サービスの不正交換に関するお詫びとお知らせについて",
+     "u": "https://nttse.com/news/pressrelease/2026/11-06/3292"
+    },
+    {
+     "d": "",
+     "t": "太陽光発電遠隔監視サービス『エコめがね』サービスのシステム停止および個人情報漏洩の可能性に関するお詫びとお知らせ",
+     "u": "https://nttse.com/news/pressrelease/2026/10-30/3288"
+    },
+    {
+     "d": "",
+     "t": "『エコめがね』への不正アクセス調査状況について（第3報）",
+     "u": "https://nttse.com/news/pressrelease/2026/11-13/3310"
+    },
+    {
+     "d": "",
+     "t": "『エコめがね』への不正アクセス調査状況について（第4報）",
+     "u": "https://nttse.com/news/pressrelease/2026/11-27/3314"
+    },
+    {
+     "d": "",
+     "t": "『エコめがね』一部サービスの再開時期変更に関するお知らせ（第5報）",
+     "u": "https://nttse.com/news/pressrelease/2026/12-10/3321"
+    }
+   ],
    "o": "NTTスマイルエナジー",
    "oe": "NTT Smile Energy",
-   "os": "candidate",
+   "on": "https://nttse.com/news/pressrelease/2026/11-06/3292",
+   "os": "found",
    "s": [
     {
      "h": "security-next.com",
      "p": "2026-11-17",
      "t": "太陽光発電遠隔監視サービスで侵害 - ポイント不正交換も",
      "u": "https://www.security-next.com/192657"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-15",
+     "t": "太陽光発電遠隔監視サービス「エコめがね」に不正アクセス、調査過程でデジタルギフトコードの大量交換も判明",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/15/57046.html"
     }
    ],
    "t": "unauthorized_access",
