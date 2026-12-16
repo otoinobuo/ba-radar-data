@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-15",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-11. https://ba-cybersecurity.com/radar/cve/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-15. https://ba-cybersecurity.com/radar/cve/ .",
   "data": "https://ba-cybersecurity.com/radar/cve/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Vulnerability Radar"
  },
- "asof": "2026-12-11",
+ "asof": "2026-12-15",
  "categories": [
   {
    "cloud": 0,
@@ -232,11 +232,43 @@
  ],
  "cve_notable": [
   {
+   "category": "cloud",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.05861,
+   "epss_disp": "6%",
+   "id": "CVE-2026-142119",
+   "kev": 1,
+   "kev_date": "2026-12-15",
+   "kev_disp": "あり",
+   "pdisp": "Workspace",
+   "product": "Workspace",
+   "published": "2026-12-07",
+   "title": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the…",
+   "vendor": "ONLYOFFICE"
+  },
+  {
+   "category": "middleware",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.20709,
+   "epss_disp": "21%",
+   "id": "CVE-2026-123903",
+   "kev": 1,
+   "kev_date": "2026-12-15",
+   "kev_disp": "あり",
+   "pdisp": "VMware vCenter Server",
+   "product": "VMware vCenter Server",
+   "published": "2026-11-26",
+   "title": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory…",
+   "vendor": "Broadcom"
+  },
+  {
    "category": "webapp",
    "cvss": 9.1,
    "cvss_disp": "9.1",
-   "epss": 0.04264,
-   "epss_disp": "4%",
+   "epss": 0.04779,
+   "epss_disp": "5%",
    "id": "CVE-2026-140097",
    "kev": 1,
    "kev_date": "2026-12-11",
@@ -251,8 +283,8 @@
    "category": "webapp",
    "cvss": 9.1,
    "cvss_disp": "9.1",
-   "epss": 0.10789,
-   "epss_disp": "11%",
+   "epss": 0.685,
+   "epss_disp": "68%",
    "id": "CVE-2026-136858",
    "kev": 1,
    "kev_date": "2026-12-10",
@@ -299,8 +331,8 @@
    "category": "os",
    "cvss": 8.1,
    "cvss_disp": "8.1",
-   "epss": 0.55467,
-   "epss_disp": "55%",
+   "epss": 0.87938,
+   "epss_disp": "88%",
    "id": "CVE-2026-105519",
    "kev": 1,
    "kev_date": "2026-12-10",
@@ -315,8 +347,8 @@
    "category": "os",
    "cvss": 3.5,
    "cvss_disp": "3.5",
-   "epss": 0.01586,
-   "epss_disp": "2%",
+   "epss": 0.02656,
+   "epss_disp": "3%",
    "id": "CVE-2026-23871",
    "kev": 1,
    "kev_date": "2026-12-09",
@@ -347,7 +379,7 @@
    "category": "library",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.9999,
+   "epss": 0.99992,
    "epss_disp": "100%",
    "id": "CVE-2026-142748",
    "kev": 1,
@@ -360,42 +392,10 @@
    "vendor": "Microsoft"
   },
   {
-   "category": "network",
-   "cvss": 9.8,
-   "cvss_disp": "9.8",
-   "epss": 0.1246,
-   "epss_disp": "12%",
-   "id": "CVE-2026-145717",
-   "kev": 1,
-   "kev_date": "2026-12-09",
-   "kev_disp": "あり",
-   "pdisp": "BIG-IP APM",
-   "product": "BIG-IP APM",
-   "published": "2026-12-09",
-   "title": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is…",
-   "vendor": "F5"
-  },
-  {
-   "category": "network",
-   "cvss": 6.5,
-   "cvss_disp": "6.5",
-   "epss": 0.0249,
-   "epss_disp": "2%",
-   "id": "CVE-2026-144435",
-   "kev": 1,
-   "kev_date": "2026-12-09",
-   "kev_disp": "あり",
-   "pdisp": "AI Guardrails and Red Team",
-   "product": "AI Guardrails and Red Team",
-   "published": "2026-12-09",
-   "title": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to…",
-   "vendor": "F5"
-  },
-  {
    "category": "middleware",
    "cvss": 6.5,
    "cvss_disp": "6.5",
-   "epss": 0.99822,
+   "epss": 0.99884,
    "epss_disp": "100%",
    "id": "CVE-2025-53771",
    "kev": 0,
@@ -411,7 +411,7 @@
    "category": "os",
    "cvss": 8.8,
    "cvss_disp": "8.8",
-   "epss": 0.98952,
+   "epss": 0.99265,
    "epss_disp": "99%",
    "id": "CVE-2026-43284",
    "kev": 0,
@@ -424,10 +424,26 @@
    "vendor": "Linux"
   },
   {
+   "category": "webapp",
+   "cvss": 9.1,
+   "cvss_disp": "9.1",
+   "epss": 0.99225,
+   "epss_disp": "99%",
+   "id": "CVE-2025-29927",
+   "kev": 0,
+   "kev_date": "",
+   "kev_disp": "—",
+   "pdisp": "Next.Js",
+   "product": "Next.Js",
+   "published": "2025-03-21",
+   "title": "Next.js is a React framework for building full-stack web applications. Starting in…",
+   "vendor": "Vercel"
+  },
+  {
    "category": "os",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.98508,
+   "epss": 0.99221,
    "epss_disp": "99%",
    "id": "CVE-2025-1974",
    "kev": 0,
@@ -456,6 +472,22 @@
    "vendor": ""
   },
   {
+   "category": "webapp",
+   "cvss": 7.6,
+   "cvss_disp": "7.6",
+   "epss": 0.97396,
+   "epss_disp": "97%",
+   "id": "CVE-2025-4123",
+   "kev": 0,
+   "kev_date": "",
+   "kev_disp": "—",
+   "pdisp": "Grafana",
+   "product": "Grafana",
+   "published": "2025-05-22",
+   "title": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client…",
+   "vendor": "Grafana"
+  },
+  {
    "category": "library",
    "cvss": 5.6,
    "cvss_disp": "5.6",
@@ -472,43 +504,11 @@
    "vendor": "Apache"
   },
   {
-   "category": "webapp",
-   "cvss": 9.1,
-   "cvss_disp": "9.1",
-   "epss": 0.95237,
-   "epss_disp": "95%",
-   "id": "CVE-2025-29927",
-   "kev": 0,
-   "kev_date": "",
-   "kev_disp": "—",
-   "pdisp": "Next.Js",
-   "product": "Next.Js",
-   "published": "2025-03-21",
-   "title": "Next.js is a React framework for building full-stack web applications. Starting in…",
-   "vendor": "Vercel"
-  },
-  {
-   "category": "webapp",
-   "cvss": 10.0,
-   "cvss_disp": "10.0",
-   "epss": 0.93641,
-   "epss_disp": "94%",
-   "id": "CVE-2025-59528",
-   "kev": 0,
-   "kev_date": "",
-   "kev_disp": "—",
-   "pdisp": "Flowise",
-   "product": "Flowise",
-   "published": "2025-09-22",
-   "title": "",
-   "vendor": "Flowiseai"
-  },
-  {
    "category": "os",
    "cvss": 7.8,
    "cvss_disp": "7.8",
-   "epss": 0.93051,
-   "epss_disp": "93%",
+   "epss": 0.94296,
+   "epss_disp": "94%",
    "id": "CVE-2026-43500",
    "kev": 0,
    "kev_date": "",
@@ -520,7 +520,7 @@
    "vendor": "Linux"
   }
  ],
- "generated": "2026-12-15T04:30:29Z",
+ "generated": "2026-12-16T04:30:48Z",
  "monthly": [
   {
    "kev": 16,
@@ -645,10 +645,10 @@
  ],
  "stats": [
   {
-   "epss50_disp": "3,399",
-   "epss90_disp": "306",
+   "epss50_disp": "3,534",
+   "epss90_disp": "349",
    "kev30_disp": "47",
-   "kev7_disp": "15"
+   "kev7_disp": "13"
   }
  ],
  "vendors": [
@@ -659,18 +659,13 @@
   },
   {
    "cve_30d": 24,
-   "kev_90d": 8,
+   "kev_90d": 7,
    "vendor": "Cisco"
   },
   {
    "cve_30d": 11,
    "kev_90d": 3,
    "vendor": "Fortinet"
-  },
-  {
-   "cve_30d": 11,
-   "kev_90d": 3,
-   "vendor": "Google"
   },
   {
    "cve_30d": 11,
@@ -681,6 +676,11 @@
    "cve_30d": 10,
    "kev_90d": 5,
    "vendor": "Linux"
+  },
+  {
+   "cve_30d": 10,
+   "kev_90d": 3,
+   "vendor": "Google"
   },
   {
    "cve_30d": 8,
