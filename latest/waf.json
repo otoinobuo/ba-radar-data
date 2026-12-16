@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-15. https://ba-cybersecurity.com/radar/waf/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-16. https://ba-cybersecurity.com/radar/waf/ .",
   "data": "https://ba-cybersecurity.com/radar/waf/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,10 +11,10 @@
   "publisher": "ba-cybersecurity.com",
   "title": "WAF Rule Watch"
  },
- "asof": "2026-12-15",
+ "asof": "2026-12-16",
  "coverage": {
   "any": 23,
-  "kev90": 113,
+  "kev90": 115,
   "per_vendor": {
    "akamai": 0,
    "aws": 5,
@@ -29,6 +29,42 @@
   "radar_obs": 22,
   "radar_only": 14,
   "rows": [
+   {
+    "added": "2026-12-15",
+    "c": "CVE-2026-142119",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "ONLYOFFICE Workspace",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-15",
+    "c": "CVE-2026-123903",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Broadcom VMware vCenter Server",
+    "src": "kev"
+   },
    {
     "added": "2026-12-11",
     "c": "CVE-2026-140097",
@@ -2556,12 +2592,12 @@
     "src": "radar"
    }
   ],
-  "targets": 127
+  "targets": 129
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-15T01:30:20Z",
+ "generated": "2026-12-16T01:30:19Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -2705,13 +2741,24 @@
   }
  ],
  "totals": {
-  "items_all": 449,
+  "items_all": 450,
   "n30": 53,
   "n90": 126,
   "since": "2022-02-01",
-  "vendors30": 8
+  "vendors30": 7
  },
  "updates": [
+  {
+   "cve": [
+    "CVE-2026-142748"
+   ],
+   "d": "2026-12-15",
+   "k": "rules_update",
+   "t": "update CVE-2026-142748 rule (#2056)",
+   "u": "https://github.com/crowdsecurity/hub/commit/b8d0410c5931545973b78a65c4702a749c07aea6",
+   "v": "crowdsec",
+   "ver": ""
+  },
   {
    "cve": [
     "CVE-2026-142748"
@@ -4091,15 +4138,6 @@
    "u": "https://developers.cloudflare.com/changelog/post/2026-09-22-waf-release/",
    "v": "cloudflare",
    "ver": "2026-09-22"
-  },
-  {
-   "cve": [],
-   "d": "2026-09-17",
-   "k": "release",
-   "t": "Cloud Armor release notes: September 17, 2026",
-   "u": "https://docs.cloud.google.com/armor/docs/release-notes#September_17_2026",
-   "v": "gcp",
-   "ver": ""
   }
  ],
  "vendor_table": [
@@ -4155,8 +4193,8 @@
    "last": "2026-11-16",
    "lt": "Cloud Armor release notes: November 16, 2026",
    "lu": "https://docs.cloud.google.com/armor/docs/release-notes#November_16_2026",
-   "n30": 1,
-   "n90": 5,
+   "n30": 0,
+   "n90": 4,
    "name": "Google Cloud Armor",
    "v": "gcp",
    "ver": ""
@@ -4222,11 +4260,11 @@
    "k": [
     "rules_update"
    ],
-   "last": "2026-12-14",
-   "lt": "vpatch-CVE-2026-142748: detect VB radix literals (&H, &O, &B) in the line number (#2052)",
-   "lu": "https://github.com/crowdsecurity/hub/commit/70250a02ebcc6a63321941eee5768ba9044a9f0f",
-   "n30": 9,
-   "n90": 23,
+   "last": "2026-12-15",
+   "lt": "update CVE-2026-142748 rule (#2056)",
+   "lu": "https://github.com/crowdsecurity/hub/commit/b8d0410c5931545973b78a65c4702a749c07aea6",
+   "n30": 10,
+   "n90": 24,
    "name": "CrowdSec",
    "v": "crowdsec",
    "ver": ""

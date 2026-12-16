@@ -11,8 +11,251 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-15T00:03:02Z",
+ "generated": "2026-12-15T23:59:02Z",
  "incidents": [
+  {
+   "d": "2026-12-16",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "コーセー 企業情報サイト（お詫びとお知らせ）",
+     "u": "https://koseholdings.co.jp/ja/kose/news/10379"
+    },
+    {
+     "d": "",
+     "t": "コーセー 企業情報サイト（重要なお知らせ）",
+     "u": "https://koseholdings.co.jp/ja/kose/urgent/10373"
+    }
+   ],
+   "o": "コーセー",
+   "oe": "KOSE Corporation",
+   "on": "https://koseholdings.co.jp/ja/kose/news/10379",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-16",
+     "t": "コーセーのコスメデコルテ肌解析サービスで不正アクセス、顔画像3,644件など漏えい",
+     "u": "https://cybersecurity-jp.com/news/120936"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-16",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-15",
+     "t": "NHK「バローHD のべ14万件余の従業員個人情報 漏えい発表」",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261215de91926"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "NHK「バローHD 従業員らの個人情報のべ14万件余漏えい」",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261215de92079"
+    }
+   ],
+   "o": "バローHD",
+   "oe": "Valor Holdings",
+   "on": "https://news.web.nhk/newsweb/na/nd-20261215de91926",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-16",
+     "t": "バローHDがクラウド不正アクセスで従業員と退職者の個人情報のべ14万536件の漏えいを発表",
+     "u": "https://cybersecurity-jp.com/news/120926"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "no"
+  },
+  {
+   "d": "2026-12-16",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "不正アクセスによるお客様情報の漏えいに関するお知らせとお詫び",
+     "u": "https://freestyleonline.net/blog_article.php?ITEM_ID=348"
+    }
+   ],
+   "o": "有限会社パーフェクトピッチ",
+   "oe": "Perfect Pitch",
+   "on": "https://freestyleonline.net/blog_article.php?ITEM_ID=348",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-16",
+     "t": "レコード通販ショップ「FreestyleOnline」に不正アクセス、ブログやメールマガジン配信用プログラムの脆弱性を悪用",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/16/57071.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-16",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "弊社が運営する「ビールの側」への不正アクセスによるクレジットカード情報を含む個人情報えいに関するお詫びと調査結果のご報告",
+     "u": "https://www.haradacorp.co.jp/admin/temp/%E3%80%8E%E3%83%93%E3%83%BC%E3%83%AB%E3%81%AE%E7%B8%81%E5%81%B4%E3%80%8F%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E5%A0%B1%E5%91%8A%EF%BC%88%E6%9C%80%E7%B5%82%E5%A0%B1%EF%BC%89.pdf"
+    }
+   ],
+   "o": "原田産業株式会社",
+   "oe": "Harada Industry",
+   "on": "https://www.haradacorp.co.jp/admin/temp/%E3%80%8E%E3%83%93%E3%83%BC%E3%83%AB%E3%81%AE%E7%B8%81%E5%81%B4%E3%80%8F%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E5%A0%B1%E5%91%8A%EF%BC%88%E6%9C%80%E7%B5%82%E5%A0%B1%EF%BC%89.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-16",
+     "t": "ECサイト「ビールの縁側」に不正アクセス、決済未完了分含む14名のカード情報漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/16/57064.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-15",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-15",
+     "t": "トレンドマイクロ「【重要】お客さま情報の漏洩に関するお知らせ」",
+     "u": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
+    }
+   ],
+   "o": "トレンドマイクロ",
+   "oe": "Trend Micro Incorporated",
+   "on": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-15",
+     "t": "トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で",
+     "u": "https://www.security-next.com/194244"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-16",
+     "t": "トレンドマイクロがNemesIIS悪用の攻撃を受けパートナーポータル利用者の情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/120933"
+    }
+   ],
+   "t": "leak",
+   "v": "webapp",
+   "vl": [
+    {
+     "b": "report",
+     "c": "",
+     "p": "Microsoft IIS",
+     "s": "https://cybersecurity-jp.com/news/120933",
+     "v": ""
+    }
+   ],
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-15",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-15",
+     "t": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261215597326.pdf"
+    }
+   ],
+   "o": "ゴルフ・ドゥ",
+   "oe": "Golf DO Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261215597326.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-15",
+     "t": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261215597326.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-15",
+   "ls": "none_found",
+   "o": "ラコステ ジャパン",
+   "oe": "Lacoste Japan",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-15",
+     "t": "ラコステ ジャパンのオンラインストアに不正アクセス、2万6,701人分の個人情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/120880"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-15",
+   "ls": "none_found",
+   "o": "日本損害保険協会",
+   "oe": "The General Insurance Association of Japan",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-15",
+     "t": "日本損害保険協会の資格情報システムが不正アクセス被害を受け最大2万868件の情報を取得される",
+     "u": "https://cybersecurity-jp.com/news/120877"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-15",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-15",
+     "t": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261215597049.pdf"
+    }
+   ],
+   "o": "クロスプラス",
+   "oe": "Cross Plus Inc.",
+   "on": "https://www.release.tdnet.info/inbs/140120261215597049.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-15",
+     "t": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261215597049.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-15",
    "ls": "none_found",
@@ -59,8 +302,8 @@
     }
    ],
    "t": "leak",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "credential",
+   "x": "no"
   },
   {
    "d": "2026-12-15",
@@ -85,8 +328,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "vendor_cloud",
+   "x": "yes"
   },
   {
    "d": "2026-12-14",
@@ -174,7 +417,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "vendor_cloud",
    "x": "unknown"
   },
   {
@@ -200,8 +443,8 @@
     }
    ],
    "t": "phishing",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "email",
+   "x": "no"
   },
   {
    "d": "2026-12-14",
@@ -262,8 +505,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-14",
@@ -288,8 +531,8 @@
     }
    ],
    "t": "leak",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-14",
@@ -314,8 +557,8 @@
     }
    ],
    "t": "leak",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-14",
@@ -350,8 +593,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-14",
@@ -376,7 +619,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "vendor_cloud",
    "x": "unknown"
   },
   {
@@ -402,8 +645,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-14",
@@ -446,8 +689,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-13",
@@ -478,7 +721,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "webapp",
    "vl": [
     {
      "b": "report",
@@ -488,7 +731,7 @@
      "v": ""
     }
    ],
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "d": "2026-12-13",
@@ -567,11 +810,17 @@
      "p": "2026-12-13",
      "t": "雨風太陽のポケットマルシェで不正アクセス サービス停止し1,696人の情報漏えいを確認",
      "u": "https://cybersecurity-jp.com/news/120765"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-15",
+     "t": "雨風太陽のポケットマルシェ不正アクセスで消費者38万5,024名分の情報漏えいを確認",
+     "u": "https://cybersecurity-jp.com/news/120873"
     }
    ],
    "t": "unauthorized_access",
    "v": "unknown",
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "d": "2026-12-13",
@@ -2090,18 +2339,32 @@
   {
    "d": "2026-12-05",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "ＭＭ総研 サイバー攻撃による漏えい情報は10月末までに約3.8億件",
+     "u": "https://www.m2ri.jp/release/detail.html?id=745"
+    }
+   ],
    "o": "パーク24",
    "oe": "Park24 Co., Ltd.",
-   "os": "candidate",
+   "on": "https://www.m2ri.jp/release/detail.html?id=745",
+   "os": "tdnet",
    "s": [
     {
      "h": "cybersecurity-jp.com",
      "p": "2026-12-05",
      "t": "MM総研が漏えい動向調査を発表し10月末までの事案は661件で過去5年最多",
      "u": "https://cybersecurity-jp.com/news/119857"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-15",
+     "t": "タイムズカーWebシステムへの不正アクセスによる個人情報漏えいに関する再発防止策およびガバナンス強化策について",
+     "u": "https://www.release.tdnet.info/inbs/140120261215596931.pdf"
     }
    ],
-   "t": "leak",
+   "t": "unauthorized_access",
    "v": "credential",
    "x": "yes"
   },
@@ -2513,6 +2776,12 @@
      "p": "2026-12-04",
      "t": "施設運営管理システムに不正アクセス、個人情報が流出 - ミズノ",
      "u": "https://www.security-next.com/193768"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-16",
+     "t": "ミズノ・ミズノスポーツサービス運営施設で利用している「BIZ MANAGER」に不正アクセス、合計80施設の会員情報漏えいの可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/16/57065.html"
     }
    ],
    "t": "unauthorized_access",
@@ -2704,18 +2973,37 @@
   {
    "d": "2026-12-03",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-02",
+     "t": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.anrakutei.co.jp/ir/2026/20261202_01.pdf"
+    },
+    {
+     "d": "",
+     "t": "安楽亭",
+     "u": "https://www.anrakutei.co.jp/"
+    }
+   ],
    "o": "安楽亭",
    "oe": "Anrakutei Co., Ltd.",
-   "os": "candidate",
+   "on": "https://www.anrakutei.co.jp/ir/2026/20261202_01.pdf",
+   "os": "found",
    "s": [
     {
      "h": "security-next.com",
      "p": "2026-12-03",
      "t": "飲食チェーンの顧客や従業員の個人情報流出 - 安楽亭",
      "u": "https://www.security-next.com/193696"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-16",
+     "t": "安楽亭が運用するシステムに不正アクセス、約56万件の個人情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/16/57066.html"
     }
    ],
-   "t": "leak",
+   "t": "unauthorized_access",
    "v": "unknown",
    "x": "unknown"
   },
@@ -2763,6 +3051,11 @@
      "d": "2026-12-02",
      "t": "NHK「京都銀行で顧客情報漏えい 本人確認書類の画像データも」",
      "u": "https://news.web.nhk/newsweb/na/nd-20261202de85294"
+    },
+    {
+     "d": "",
+     "t": "弊行が利用する外部システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.kyotobank.co.jp/news/2026/1202_01.pdf"
     }
    ],
    "o": "京都銀行",
@@ -2775,6 +3068,12 @@
      "p": "2026-12-03",
      "t": "京都銀行のローン申込システムに不正アクセス NTTデータ提供分で1万638人の情報漏えい",
      "u": "https://cybersecurity-jp.com/news/119275"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-16",
+     "t": "NTTデータ「ローンデジタルプラットフォーム」に不正アクセス、京都銀行顧客の本人確認書類画像データが漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/16/57067.html"
     }
    ],
    "t": "unauthorized_access",
@@ -5304,9 +5603,17 @@
   {
    "d": "2026-11-24",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "タワーレコード オンラインへの不正アクセスおよび個人情報流出に関するお詫びとお知らせ",
+     "u": "https://tower.jp/information"
+    }
+   ],
    "o": "タワーレコード",
    "oe": "Tower Records",
-   "os": "candidate",
+   "on": "https://tower.jp/information",
+   "os": "found",
    "s": [
     {
      "h": "cybersecurity-jp.com",
@@ -5319,6 +5626,12 @@
      "p": "2026-11-24",
      "t": "タワレコ通販サイト、顧客情報が流出",
      "u": "https://www.security-next.com/193228"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-16",
+     "t": "タワーレコード オンラインに不正アクセス、会員情報約1,100万件が流出",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/16/57070.html"
     }
    ],
    "t": "unauthorized_access",
