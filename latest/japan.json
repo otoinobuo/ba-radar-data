@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-17",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-15. https://ba-cybersecurity.com/radar/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-17. https://ba-cybersecurity.com/radar/ .",
   "data": "https://ba-cybersecurity.com/radar/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,8 +11,277 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-15T23:59:02Z",
+ "generated": "2026-12-17T00:35:33Z",
  "incidents": [
+  {
+   "d": "2026-12-17",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "当社サイトへの不正アクセスによるお客様情報流出のお詫びとお知らせ（最終報）｜ソースネクスト",
+     "u": "https://www.sourcenext.com/support/i/2026/1211_info"
+    }
+   ],
+   "o": "ソースネクスト",
+   "oe": "Sourcenext Corporation",
+   "on": "https://www.sourcenext.com/support/i/2026/1211_info",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-17",
+     "t": "ソースネクスト、2,251万件の会員情報流出の最終報告公表 2023年から認証なしのAPIが外部露出",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/17/57082.html"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-17",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-15",
+     "t": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.mwt.co.jp/press/2026/press_20261215.pdf"
+    }
+   ],
+   "o": "名鉄観光サービス",
+   "oe": "",
+   "on": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-17",
+     "t": "名鉄観光サービスに不正アクセス、パスポート番号など最大約400万件が漏えいの可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/17/57081.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-17",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-04",
+     "t": "当社の委託先（株式会社クレアンスメアード）への不正アクセスに伴う「m3.com」ポイント交換サービス「Point Club」における個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    }
+   ],
+   "o": "m3.com",
+   "oe": "m3.com",
+   "on": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-17",
+     "t": "「m3.com」のポイント交換サービス「Point Club」委託先に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/17/57078.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-17",
+   "ls": "none_found",
+   "o": "犬山市職員",
+   "oe": "",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-17",
+     "t": "犬山市職員が児童生徒と保護者の個人情報が記載された文書ファイル1冊を紛失、戒告の処分に",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/17/57077.html"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-17",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "試験運営システムへの不正アクセスに関するお詫びとお知らせ",
+     "u": "https://cbt-s.com/examinee/news/detail/9474.html"
+    }
+   ],
+   "o": "日本ニュース時事能力検定協会",
+   "oe": "",
+   "on": "https://cbt-s.com/examinee/news/detail/9474.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-17",
+     "t": "試験申込・受験システムに不正アクセス、ログインID・パスワードを改ざんし不正ログイン",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/17/57075.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-17",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-14",
+     "t": "【重要】「お名前.com レンタルサーバー」「ConoHa WING」への第三者による不正アクセスとサービスの停止に関するお知らせとお詫び",
+     "u": "https://internet.gmo/info/news/3"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "【重要】「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスのご報告とサービス再開のご案内",
+     "u": "https://internet.gmo/info/news/4"
+    },
+    {
+     "d": "2026-12-16",
+     "t": "【重要】「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスとサービスの再開状況について(2026年12月16日 5:45時点)",
+     "u": "https://internet.gmo/info/news/5"
+    }
+   ],
+   "o": "お名前 .com レンタルサーバー",
+   "oe": "",
+   "on": "https://internet.gmo/info/news/3",
+   "os": "found",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-17",
+     "t": "お名前 .com レンタルサーバーへの不正アクセスについてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015951"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-16",
+   "ls": "none_found",
+   "o": "中古ゴルフ用品",
+   "oe": "",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-16",
+     "t": "中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出",
+     "u": "https://www.security-next.com/194275"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-16",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "日刊スポーツホールディングス",
+     "u": "https://www.nikkansports.com/company/company-holdings.html"
+    }
+   ],
+   "o": "日刊スポーツ",
+   "oe": "",
+   "on": "https://www.nikkansports.com/company/company-holdings.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-16",
+     "t": "ランサム被害の疑い、約30社の新聞番組表に影響 - 日刊スポーツ",
+     "u": "https://www.security-next.com/194011"
+    }
+   ],
+   "t": "ransomware",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-16",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-16",
+     "t": "当社クラウドサービス「アタボー５」における不正アクセスおよびランサムウェア侵入の発生報告",
+     "u": "https://www.release.tdnet.info/inbs/140120261216597855.pdf"
+    }
+   ],
+   "o": "日本ラッド",
+   "oe": "Nippon RAD Inc.",
+   "on": "https://www.release.tdnet.info/inbs/140120261216597855.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-16",
+     "t": "当社クラウドサービス「アタボー５」における不正アクセスおよびランサムウェア侵入の発生報告",
+     "u": "https://www.release.tdnet.info/inbs/140120261216597855.pdf"
+    }
+   ],
+   "t": "ransomware",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-16",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-04",
+     "t": "当社サービスへの不正アクセスに関するご報告",
+     "u": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204"
+    },
+    {
+     "d": "2026-12-04",
+     "t": "【重要】システムメンテナンスのお知らせ",
+     "u": "https://www.josys.com/jp/news/notice-system-maintenance-20261205"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "【重要】システムメンテナンス期間延長のお知らせ",
+     "u": "https://www.josys.com/jp/news/notice-system-maintenance-extension-20261207"
+    },
+    {
+     "d": "2026-12-08",
+     "t": "Josysサービスの段階的な再開のお知らせ",
+     "u": "https://www.josys.com/jp/news/news-20261208-service-resumption"
+    }
+   ],
+   "o": "ジョーシス",
+   "oe": "",
+   "on": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+   "os": "found",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-16",
+     "t": "ジョーシスへの不正アクセスとコロプラへの波及についてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-16",
    "ls": "none_found",
@@ -124,8 +393,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-15",
@@ -191,7 +460,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -253,8 +522,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "credential",
+   "x": "yes"
   },
   {
    "d": "2026-12-15",
@@ -554,9 +823,15 @@
      "p": "2026-12-14",
      "t": "西武「SEIBU PRINCE CLUB」会員約286万人の個人情報が漏えい、アプリ向けの照会機能に第三者が直接アクセス",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/14/57034.html"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-16",
+     "t": "会員サービスで第三者が個人情報を参照 - 西武HD",
+     "u": "https://www.security-next.com/193896"
     }
    ],
-   "t": "leak",
+   "t": "unauthorized_access",
    "v": "webapp",
    "x": "yes"
   },
@@ -9444,6 +9719,11 @@
      "u": "https://www.arara.com/dcms_media/other/arara_20261106.pdf"
     },
     {
+     "d": "2026-12-04",
+     "t": "当社が提供する「アララメッセージ」への不正アクセスに関する調査結果および再発防止策について",
+     "u": "https://www.arara.com/dcms_media/other/arara_20261204.pdf"
+    },
+    {
      "d": "",
      "t": "【重要】アララ メッセージのサービス停止および個人情報流出に関するお詫びとご報告",
      "u": "https://am.arara.com/info/news"
@@ -9471,6 +9751,12 @@
      "p": "2026-12-05",
      "t": "アララメッセージへの不正アクセスはSQLインジェクションが起点でメール8203万件漏えい確定",
      "u": "https://cybersecurity-jp.com/news/119850"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-17",
+     "t": "「アララメッセージ」への不正アクセス、サーバに存在したSQLインジェクションの脆弱性を悪用",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/17/57079.html"
     }
    ],
    "t": "unauthorized_access",
