@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-17. https://ba-cybersecurity.com/radar/waf/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-18. https://ba-cybersecurity.com/radar/waf/ .",
   "data": "https://ba-cybersecurity.com/radar/waf/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,10 +11,10 @@
   "publisher": "ba-cybersecurity.com",
   "title": "WAF Rule Watch"
  },
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "coverage": {
   "any": 27,
-  "kev90": 134,
+  "kev90": 137,
   "per_vendor": {
    "akamai": 0,
    "aws": 5,
@@ -29,6 +29,60 @@
   "radar_obs": 22,
   "radar_only": 13,
   "rows": [
+   {
+    "added": "2026-12-17",
+    "c": "CVE-2026-154269",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Drupal Core",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-17",
+    "c": "CVE-2026-151754",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Barracuda Networks Email Security Gateway (ESG)",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-17",
+    "c": "CVE-2026-133146",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Ping Identity PingAM",
+    "src": "kev"
+   },
    {
     "added": "2026-12-16",
     "c": "CVE-2026-86934",
@@ -2936,12 +2990,12 @@
     "src": "radar"
    }
   ],
-  "targets": 147
+  "targets": 150
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-17T01:30:16Z",
+ "generated": "2026-12-18T01:30:15Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -3085,13 +3139,95 @@
   }
  ],
  "totals": {
-  "items_all": 451,
-  "n30": 49,
-  "n90": 127,
+  "items_all": 459,
+  "n30": 51,
+  "n90": 135,
   "since": "2022-02-01",
   "vendors30": 7
  },
  "updates": [
+  {
+   "cve": [
+    "CVE-2026-151070",
+    "CVE-2026-151113"
+   ],
+   "d": "2026-12-17",
+   "k": "cve_coverage",
+   "t": "Imperva Protects Against CVE-2026-151070 and CVE-2026-151113 PHP Vulnerabilities",
+   "u": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-151070-and-cve-2026-151113-php-vulnerabilities/",
+   "v": "imperva",
+   "ver": ""
+  },
+  {
+   "cve": [],
+   "d": "2026-12-17",
+   "k": "rules_update",
+   "t": "Amazon IP reputation list managed rule group : Added IP addresses associated with agentic offensive frameworks to the IP reputation list.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-17-974b9b7b7f",
+   "v": "aws",
+   "ver": ""
+  },
+  {
+   "cve": [],
+   "d": "2026-12-17",
+   "k": "rules_update",
+   "t": "Core rule set (CRS) managed rule group : Released static version 1.24 of this rule group.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-17-bf5cd98137",
+   "v": "aws",
+   "ver": "1.24"
+  },
+  {
+   "cve": [
+    "CVE-2026-119618"
+   ],
+   "d": "2026-12-17",
+   "k": "rules_update",
+   "t": "Known bad inputs managed rule group : Released static version 1.30 of this rule group.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-17-4c000483d5",
+   "v": "aws",
+   "ver": "1.30"
+  },
+  {
+   "cve": [
+    "CVE-2026-151070"
+   ],
+   "d": "2026-12-17",
+   "k": "rules_update",
+   "t": "SQL database managed rule group : Released static version 2.7 of this rule group.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-17-e3984337de",
+   "v": "aws",
+   "ver": "2.7"
+  },
+  {
+   "cve": [],
+   "d": "2026-12-17",
+   "k": "rules_update",
+   "t": "SQL database managed rule group : Released static version 2.6 of this rule group.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-17-c659758aef",
+   "v": "aws",
+   "ver": "2.6"
+  },
+  {
+   "cve": [
+    "CVE-2026-128988",
+    "CVE-2026-150728"
+   ],
+   "d": "2026-12-17",
+   "k": "rules_update",
+   "t": "PHP application managed rule group : Released static version 2.7 of this rule group.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-17-7b42438585",
+   "v": "aws",
+   "ver": "2.7"
+  },
+  {
+   "cve": [],
+   "d": "2026-12-17",
+   "k": "release",
+   "t": "WAF - WAF Emergency Release - 2026-12-17",
+   "u": "https://developers.cloudflare.com/changelog/post/2026-12-17-emergency-waf-release/",
+   "v": "cloudflare",
+   "ver": ""
+  },
   {
    "cve": [],
    "d": "2026-12-15",
@@ -4501,28 +4637,28 @@
     "release",
     "rules_update"
    ],
-   "last": "2026-12-15",
-   "lt": "WAF - WAF Release - 2026-12-15",
-   "lu": "https://developers.cloudflare.com/changelog/post/2026-12-15-waf-release/",
-   "n30": 18,
-   "n90": 45,
+   "last": "2026-12-17",
+   "lt": "WAF - WAF Emergency Release - 2026-12-17",
+   "lu": "https://developers.cloudflare.com/changelog/post/2026-12-17-emergency-waf-release/",
+   "n30": 17,
+   "n90": 46,
    "name": "Cloudflare",
    "v": "cloudflare",
-   "ver": "2026-12-15"
+   "ver": ""
   },
   {
-   "gap": 10,
+   "gap": 6,
    "k": [
     "rules_update"
    ],
-   "last": "2026-12-11",
-   "lt": "Windows operating system managed rule group : Released static version 2.8 of this rule group.",
-   "lu": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-11-e8326676fa",
-   "n30": 6,
-   "n90": 17,
+   "last": "2026-12-17",
+   "lt": "Amazon IP reputation list managed rule group : Added IP addresses associated with agentic offensive frameworks to the IP reputation list.",
+   "lu": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-17-974b9b7b7f",
+   "n30": 12,
+   "n90": 23,
    "name": "AWS WAF",
    "v": "aws",
-   "ver": "2.8"
+   "ver": ""
   },
   {
    "gap": 46,
@@ -4560,7 +4696,7 @@
    "last": "2026-11-23",
    "lt": "[Launched] Generally Available: WAF Insights for Azure Front Door",
    "lu": "https://azure.microsoft.com/updates?id=579285",
-   "n30": 3,
+   "n30": 2,
    "n90": 9,
    "name": "Azure WAF",
    "v": "azure",
@@ -4581,15 +4717,15 @@
    "ver": ""
   },
   {
-   "gap": 7,
+   "gap": 6,
    "k": [
     "cve_coverage"
    ],
-   "last": "2026-12-11",
-   "lt": "Imperva Protects Against CVE-2026-105519: Microsoft IIS Zero-Day Vulnerability",
-   "lu": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-105519-microsoft-iis-zero-day-vulnerability/",
-   "n30": 9,
-   "n90": 18,
+   "last": "2026-12-17",
+   "lt": "Imperva Protects Against CVE-2026-151070 and CVE-2026-151113 PHP Vulnerabilities",
+   "lu": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-151070-and-cve-2026-151113-php-vulnerabilities/",
+   "n30": 8,
+   "n90": 19,
    "name": "Imperva",
    "v": "imperva",
    "ver": ""
@@ -4616,7 +4752,7 @@
    "last": "2026-12-15",
    "lt": "update CVE-2026-142748 rule (#2056)",
    "lu": "https://github.com/crowdsecurity/hub/commit/b8d0410c5931545973b78a65c4702a749c07aea6",
-   "n30": 10,
+   "n30": 9,
    "n90": 24,
    "name": "CrowdSec",
    "v": "crowdsec",
