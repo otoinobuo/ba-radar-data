@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-17. https://ba-cybersecurity.com/radar/us/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-18. https://ba-cybersecurity.com/radar/us/ .",
   "data": "https://ba-cybersecurity.com/radar/us/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "US Breach Radar"
  },
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -21,8 +21,666 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-18T00:57:50Z",
+ "generated": "2026-12-19T00:53:38Z",
  "incidents": [
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "",
+   "id": 4060,
+   "nd": "",
+   "nn": [],
+   "o": "Central Kentucky Radiology, PLLC",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-18",
+     "t": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
+     "u": "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/"
+    }
+   ],
+   "sec": "other",
+   "st": "",
+   "t": "ransomware",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "",
+   "id": 4059,
+   "nd": "",
+   "nn": [],
+   "o": "AT&T",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-18",
+     "t": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
+     "u": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/"
+    }
+   ],
+   "sec": "other",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "",
+   "id": 4058,
+   "nd": "",
+   "nn": [],
+   "o": "US State Department",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-18",
+     "t": "US State Department takes some systems offline following ‘potential security incident,’ internal memo shows",
+     "u": "https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/"
+    }
+   ],
+   "sec": "other",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "",
+   "id": 4057,
+   "nd": "",
+   "nn": [],
+   "o": "1Password",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-18",
+     "t": "1Password links November security breach to fake job interview",
+     "u": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-18",
+     "t": "Fake Job Interview Led to 1Password Data Breach",
+     "u": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "ransomware",
+   "v": "cloud_misconfig",
+   "vl": [],
+   "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "2026-08-15",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "2026-08-17",
+   "id": 4056,
+   "nd": "2026-12-18",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634667"
+    },
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/Paradigm%20Press%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+    }
+   ],
+   "o": "Paradigm Press, LLC",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634667",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-18",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634667"
+    }
+   ],
+   "sec": "education",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-10-12",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "2026-10-21",
+   "id": 4055,
+   "nd": "2026-12-18",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634693"
+    },
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/ELN-29260%20Quest%203%20Ad%20CM%20General%20r2prf.pdf"
+    }
+   ],
+   "o": "Quest Diagnostics Incorporated",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634693",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-18",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634693"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-10-19",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "2026-11-25",
+   "id": 4054,
+   "nd": "2026-12-18",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634701"
+    },
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20%28combined%29_0.pdf"
+    }
+   ],
+   "o": "Coinbase, Inc.",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634701",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-18",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634701"
+    }
+   ],
+   "sec": "finance",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-11-12",
+   "ch": [
+    "ca"
+   ],
+   "cl": "yes",
+   "d": "2026-12-18",
+   "dd": "2026-11-20",
+   "id": 4053,
+   "nd": "2026-12-18",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634730"
+    },
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/The%20Whiting-Turner%20Contracting%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+    }
+   ],
+   "o": "The Whiting-Turner Contracting Company",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634730",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-18",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634730"
+    }
+   ],
+   "sec": "manufacturing",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-10-02",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "",
+   "id": 4052,
+   "nd": "2026-12-18",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634735"
+    },
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/Papa%2C%20Inc%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+    }
+   ],
+   "o": "Papa, Inc.",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634735",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-18",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634735"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2025-05-06",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "2026-09-15",
+   "id": 4051,
+   "nd": "2026-12-18",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634743"
+    },
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/OCHS%20-%20Regulatory%20Notification%20Letter%20-%20CA_0.pdf"
+    }
+   ],
+   "o": "Orange County Head Start, Inc.",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634743",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-18",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634743"
+    }
+   ],
+   "sec": "government",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-11-02",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "",
+   "id": 4050,
+   "nd": "2026-12-18",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634744"
+    },
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/USBFS6040_Too%20Lost%2C%20LLC%20-%20Sample_Redacted.pdf"
+    }
+   ],
+   "o": "Too Lost LLC",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634744",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-18",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634744"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-10-03",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "",
+   "id": 4049,
+   "nd": "2026-12-18",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634745"
+    },
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/CA%20Notification%20of%20Data%20Breach.pdf"
+    }
+   ],
+   "o": "Wild Health, LLC",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634745",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-18",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634745"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-10-27",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "2026-10-27",
+   "id": 4048,
+   "nd": "2026-12-18",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634757"
+    },
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/Star%20and%20Crescent%20Boat%20Company%20-%20dba%20Flagship%20Cruises%20%26%20Events%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+    }
+   ],
+   "o": "Star and Crescent Boat Company",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634757",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-18",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634757"
+    }
+   ],
+   "sec": "manufacturing",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-08-13",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-17",
+   "dd": "2026-08-14",
+   "id": 4047,
+   "nd": "2026-12-17",
+   "nn": [
+    {
+     "d": "2026-12-17",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634657"
+    },
+    {
+     "d": "2026-12-17",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/Scripps%20-%20FINAL%20Adult%20No%20CM_.pdf"
+    }
+   ],
+   "o": "Scripps Health",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634657",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-17",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634657"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-08-10",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-17",
+   "dd": "2026-09-10",
+   "id": 4046,
+   "nd": "2026-12-17",
+   "nn": [
+    {
+     "d": "2026-12-17",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634659"
+    },
+    {
+     "d": "2026-12-17",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/Leafwell%20CA%20Regulatory%20Notice%20Letter_0.pdf"
+    }
+   ],
+   "o": "Leafwell, Inc.",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634659",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-17",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634659"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [
+    {
+     "b": "official",
+     "c": "",
+     "p": "Metabase",
+     "s": "https://oag.ca.gov/system/files/Leafwell%20CA%20Regulatory%20Notice%20Letter_0.pdf",
+     "v": ""
+    }
+   ],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-17",
+   "dd": "",
+   "id": 4039,
+   "nd": "",
+   "nn": [],
+   "o": "Abbott",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-17",
+     "t": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+     "u": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "",
+   "t": "ransomware",
+   "v": "email_phishing",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-17",
+   "dd": "",
+   "id": 4038,
+   "nd": "",
+   "nn": [],
+   "o": "US Department of Justice",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-17",
+     "t": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+     "u": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+    }
+   ],
+   "sec": "government",
+   "st": "",
+   "t": "ransomware",
+   "v": "webapp_vuln",
+   "vl": [
+    {
+     "b": "analysis",
+     "c": "",
+     "p": "NemesIIS",
+     "s": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+     "v": ""
+    }
+   ],
+   "x": "yes"
+  },
   {
    "a": null,
    "bd": "",
@@ -58,12 +716,12 @@
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634645"
     }
    ],
-   "sec": "other",
+   "sec": "healthcare",
    "st": "",
    "t": "data_breach",
-   "v": "unknown",
+   "v": "credential",
    "vl": [],
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "a": null,
@@ -100,7 +758,7 @@
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634648"
     }
    ],
-   "sec": "other",
+   "sec": "healthcare",
    "st": "",
    "t": "data_breach",
    "v": "unknown",
@@ -184,7 +842,7 @@
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634653"
     }
    ],
-   "sec": "other",
+   "sec": "finance",
    "st": "",
    "t": "data_breach",
    "v": "unknown",
@@ -226,7 +884,7 @@
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634656"
     }
    ],
-   "sec": "other",
+   "sec": "healthcare",
    "st": "",
    "t": "data_breach",
    "v": "unknown",
@@ -385,6 +1043,48 @@
     }
    ],
    "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-15",
+   "dd": "2026-10-29",
+   "id": 4045,
+   "nd": "2026-12-15",
+   "nn": [
+    {
+     "d": "2026-12-15",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634423"
+    },
+    {
+     "d": "2026-12-15",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/Sample%20Notice%20Letter_9.pdf"
+    }
+   ],
+   "o": "Voya Financial Advisors, Inc.",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634423",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-15",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634423"
+    }
+   ],
+   "sec": "finance",
    "st": "",
    "t": "data_breach",
    "v": "unknown",
@@ -1202,6 +1902,18 @@
      "p": "2026-12-14",
      "t": "Deloitte Notifies US Employees of Payroll Data Breach",
      "u": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-18",
+     "t": "Deloitte data breach exposed info of nearly 390,000 employees",
+     "u": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-18",
+     "t": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+     "u": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
     }
    ],
    "sec": "professional_services",
@@ -3451,6 +4163,12 @@
      "p": "2026-12-11",
      "t": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
      "u": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"
+    },
+    {
+     "h": "therecord.media",
+     "p": "2026-12-18",
+     "t": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+     "u": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
     }
    ],
    "sec": "government",
@@ -3957,6 +4675,12 @@
      "p": "2026-12-17",
      "t": "NemesIIS exploitation: From reconnaissance to ransomware",
      "u": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-18",
+     "t": "Microsoft Security Scan Triggered Major Azure Outage",
+     "u": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
     }
    ],
    "sec": "technology",
@@ -4609,6 +5333,174 @@
    "x": "unknown"
   },
   {
+   "a": 3047,
+   "bd": "",
+   "ch": [
+    "hhs"
+   ],
+   "cl": "no",
+   "d": "2026-11-16",
+   "dd": "",
+   "id": 4044,
+   "nd": "2026-11-16",
+   "nn": [
+    {
+     "d": "2026-11-16",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#af90e1abc526989d"
+    },
+    {
+     "d": "2026-11-16",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+    }
+   ],
+   "o": "Renew Health Family Chiropractic",
+   "on": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#af90e1abc526989d",
+   "s": [
+    {
+     "h": "ocrportal.hhs.gov",
+     "p": "2026-11-16",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#af90e1abc526989d"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "MI",
+   "t": "intrusion",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": 10803,
+   "bd": "",
+   "ch": [
+    "hhs"
+   ],
+   "cl": "no",
+   "d": "2026-11-16",
+   "dd": "",
+   "id": 4043,
+   "nd": "2026-11-16",
+   "nn": [
+    {
+     "d": "2026-11-16",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#1b30deb7529fd4aa"
+    },
+    {
+     "d": "2026-11-16",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+    }
+   ],
+   "o": "Urologic Specialists of Oklahoma, Inc.",
+   "on": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#1b30deb7529fd4aa",
+   "s": [
+    {
+     "h": "ocrportal.hhs.gov",
+     "p": "2026-11-16",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#1b30deb7529fd4aa"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "OK",
+   "t": "intrusion",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": 1852,
+   "bd": "",
+   "ch": [
+    "hhs"
+   ],
+   "cl": "no",
+   "d": "2026-11-16",
+   "dd": "",
+   "id": 4042,
+   "nd": "2026-11-16",
+   "nn": [
+    {
+     "d": "2026-11-16",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#23273b982e50c689"
+    },
+    {
+     "d": "2026-11-16",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+    }
+   ],
+   "o": "ALBERTSONS COMPANIES, INCORPORATED",
+   "on": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#23273b982e50c689",
+   "s": [
+    {
+     "h": "ocrportal.hhs.gov",
+     "p": "2026-11-16",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#23273b982e50c689"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "ID",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": 500,
+   "bd": "",
+   "ch": [
+    "hhs"
+   ],
+   "cl": "no",
+   "d": "2026-11-16",
+   "dd": "",
+   "id": 4041,
+   "nd": "2026-11-16",
+   "nn": [
+    {
+     "d": "2026-11-16",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#8d5212eea0b6f410"
+    },
+    {
+     "d": "2026-11-16",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+    }
+   ],
+   "o": "Centro San Vicente",
+   "on": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#8d5212eea0b6f410",
+   "s": [
+    {
+     "h": "ocrportal.hhs.gov",
+     "p": "2026-11-16",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#8d5212eea0b6f410"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "TX",
+   "t": "intrusion",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
    "a": 1300,
    "bd": "",
    "ch": [
@@ -4784,9 +5676,10 @@
    "x": "unknown"
   },
   {
-   "a": null,
+   "a": 286645,
    "bd": "2026-09-16",
    "ch": [
+    "hhs",
     "ca"
    ],
    "cl": "no",
@@ -4806,6 +5699,18 @@
      "k": "ca",
      "t": "Notice of data breach (CA AG submission)",
      "u": "https://oag.ca.gov/system/files/DBM-6224_KERN_SAS_L01.pdf"
+    },
+    {
+     "d": "2026-11-16",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#c73c1102947e2249"
+    },
+    {
+     "d": "2026-11-16",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
     }
    ],
    "o": "Kern Medical, owned and operated by Kern County Hospital Authority (\"Kern Medical\")",
@@ -4816,11 +5721,17 @@
      "p": "2026-11-16",
      "t": "California Attorney General breach list entry",
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633011"
+    },
+    {
+     "h": "ocrportal.hhs.gov",
+     "p": "2026-11-16",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#c73c1102947e2249"
     }
    ],
    "sec": "healthcare",
-   "st": "",
-   "t": "data_breach",
+   "st": "CA",
+   "t": "intrusion",
    "v": "credential",
    "vl": [],
    "x": "yes"
@@ -5209,9 +6120,10 @@
    "x": "unknown"
   },
   {
-   "a": null,
+   "a": 1326066,
    "bd": "2026-10-18",
    "ch": [
+    "hhs",
     "ca"
    ],
    "cl": "yes",
@@ -5231,6 +6143,18 @@
      "k": "ca",
      "t": "Notice of data breach (CA AG submission)",
      "u": "https://oag.ca.gov/system/files/Impacted%20Individual%20Sample%20Letter.pdf"
+    },
+    {
+     "d": "2026-11-14",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#27b17021838332f8"
+    },
+    {
+     "d": "2026-11-14",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
     }
    ],
    "o": "Prism Medical Products, LLC",
@@ -5241,11 +6165,17 @@
      "p": "2026-11-13",
      "t": "California Attorney General breach list entry",
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-632932"
+    },
+    {
+     "h": "ocrportal.hhs.gov",
+     "p": "2026-11-14",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#27b17021838332f8"
     }
    ],
    "sec": "healthcare",
-   "st": "",
-   "t": "data_breach",
+   "st": "NC",
+   "t": "intrusion",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -10665,6 +11595,12 @@
      "p": "2026-10-23",
      "t": "Quest Diagnostics confirms data breach exposed patient records",
      "u": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-confirms-data-breach-exposed-patient-records/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-18",
+     "t": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+     "u": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
     }
    ],
    "sec": "healthcare",
@@ -66968,6 +67904,48 @@
    "x": "unknown"
   },
   {
+   "a": 6242,
+   "bd": "",
+   "ch": [
+    "hhs"
+   ],
+   "cl": "unchecked",
+   "d": "2025-07-24",
+   "dd": "",
+   "id": 4040,
+   "nd": "2025-07-24",
+   "nn": [
+    {
+     "d": "2025-07-24",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#97ecaff544ff05f9"
+    },
+    {
+     "d": "2025-07-24",
+     "k": "hhs",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+    }
+   ],
+   "o": "Nova Recovery, LLC d/b/a Nova Recovery Center",
+   "on": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#97ecaff544ff05f9",
+   "s": [
+    {
+     "h": "ocrportal.hhs.gov",
+     "p": "2025-07-24",
+     "t": "HHS OCR breach portal entry",
+     "u": "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf#97ecaff544ff05f9"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "TX",
+   "t": "intrusion",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
    "a": 58839,
    "bd": "",
    "ch": [
@@ -119542,11 +120520,11 @@
    "stateag": 45
   },
   {
-   "hhs": 28,
+   "hhs": 29,
    "m": "2025-07",
-   "n": 78,
+   "n": 79,
    "pc": {
-    "hhs": 28,
+    "hhs": 29,
     "press": 0,
     "sec8k": 0,
     "stateag": 50
@@ -119782,14 +120760,14 @@
    "stateag": 61
   },
   {
-   "hhs": 40,
+   "hhs": 46,
    "m": "2026-11",
-   "n": 119,
+   "n": 123,
    "pc": {
-    "hhs": 40,
+    "hhs": 46,
     "press": 26,
     "sec8k": 0,
-    "stateag": 53
+    "stateag": 51
    },
    "press": 35,
    "ransomware": 10,
@@ -119799,17 +120777,17 @@
   {
    "hhs": 0,
    "m": "2026-12",
-   "n": 63,
+   "n": 81,
    "pc": {
     "hhs": 0,
-    "press": 21,
+    "press": 27,
     "sec8k": 2,
-    "stateag": 40
+    "stateag": 52
    },
-   "press": 25,
-   "ransomware": 9,
+   "press": 31,
+   "ransomware": 13,
    "sec8k": 2,
-   "stateag": 40
+   "stateag": 52
   }
  ],
  "playbooks": {
@@ -119902,81 +120880,81 @@
      "10k": 0,
      "1k": 0,
      "1m": 0,
-     "lt1k": 1
+     "lt1k": 0
     },
-    "known": 1,
-    "max": 850,
-    "median": 850,
-    "p90": 850,
-    "sum": 850
+    "known": 0,
+    "max": 0,
+    "median": 0,
+    "p90": 0,
+    "sum": 0
    },
    "both": 7,
    "ch": {
-    "ca": 59,
-    "hhs": 1,
+    "ca": 69,
+    "hhs": 0,
     "me": 0,
-    "press": 41,
+    "press": 45,
     "sec8k": 2,
-    "stateag": 59
+    "stateag": 69
    },
-   "claim": 7,
-   "claim_checked": 96,
-   "ext_no": 3,
-   "ext_unknown": 78,
-   "ext_yes": 15,
+   "claim": 8,
+   "claim_checked": 109,
+   "ext_no": 2,
+   "ext_unknown": 90,
+   "ext_yes": 17,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 35,
-      "median": 48,
-      "p90": 297
+      "known": 43,
+      "median": 53,
+      "p90": 279
      }
     },
     "hist": {
-     "31_60": 9,
+     "31_60": 12,
      "61_90": 3,
-     "8_30": 10,
-     "91_180": 7,
+     "8_30": 11,
+     "91_180": 11,
      "gt180": 6,
      "lt8": 0
     },
-    "known": 35,
-    "median": 48,
-    "p90": 297
+    "known": 43,
+    "median": 53,
+    "p90": 279
    },
-   "n": 96,
-   "official_only": 55,
-   "press_only": 34,
-   "prev": 158,
-   "route_unknown": 64,
+   "n": 109,
+   "official_only": 64,
+   "press_only": 38,
+   "prev": 163,
+   "route_unknown": 75,
    "routes": {
+    "cloud_misconfig": 1,
     "credential": 2,
-    "email_phishing": 8,
+    "email_phishing": 9,
     "insider": 1,
     "misdirected": 1,
-    "physical": 1,
     "third_party": 6,
-    "unknown": 64,
-    "webapp_vuln": 13
+    "unknown": 75,
+    "webapp_vuln": 14
    },
    "sectors": {
     "education": 5,
-    "finance": 14,
-    "government": 14,
-    "healthcare": 16,
-    "manufacturing": 3,
-    "other": 11,
+    "finance": 17,
+    "government": 15,
+    "healthcare": 23,
+    "manufacturing": 5,
+    "other": 10,
     "professional_services": 8,
     "retail": 8,
-    "technology": 17
+    "technology": 18
    },
    "types": {
     "bec": 1,
-    "data_breach": 78,
+    "data_breach": 88,
     "intrusion": 2,
-    "ransomware": 15
+    "ransomware": 18
    },
-   "vuln": 4,
+   "vuln": 6,
    "vulns_top": [
     {
      "c": "",
@@ -120012,6 +120990,12 @@
      "c": "",
      "kev": false,
      "n": 1,
+     "p": "Metabase"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
      "p": "MiCollab"
     },
     {
@@ -120024,63 +121008,57 @@
      "c": "",
      "kev": false,
      "n": 1,
+     "p": "NemesIIS"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
      "p": "Oracle PeopleSoft"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Outlook"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "PHP Patches Seven"
     }
    ],
-   "yoy": 91
+   "yoy": 90
   },
   "365": {
    "affected": {
     "buckets": {
-     "100k": 44,
+     "100k": 45,
      "10k": 137,
-     "1k": 223,
-     "1m": 23,
-     "lt1k": 137
+     "1k": 225,
+     "1m": 24,
+     "lt1k": 138
     },
-    "known": 564,
+    "known": 569,
     "max": 15000000,
-    "median": 4734,
-    "p90": 139484,
-    "sum": 102150314
+    "median": 4725,
+    "p90": 144118,
+    "sum": 103687714
    },
    "both": 17,
    "ch": {
-    "ca": 592,
-    "hhs": 564,
+    "ca": 601,
+    "hhs": 569,
     "me": 0,
-    "press": 79,
+    "press": 85,
     "sec8k": 21,
-    "stateag": 592
+    "stateag": 601
    },
-   "claim": 16,
-   "claim_checked": 497,
+   "claim": 17,
+   "claim_checked": 519,
    "ext_no": 42,
-   "ext_unknown": 1065,
-   "ext_yes": 61,
+   "ext_unknown": 1080,
+   "ext_yes": 64,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 302,
-      "median": 99,
-      "p90": 359
+      "known": 309,
+      "median": 97,
+      "p90": 357
      },
      "hhs": {
-      "known": 49,
-      "median": 62,
-      "p90": 311
+      "known": 50,
+      "median": 61,
+      "p90": 308
      },
      "sec8k": {
       "known": 2,
@@ -120089,57 +121067,57 @@
      }
     },
     "hist": {
-     "31_60": 65,
+     "31_60": 68,
      "61_90": 40,
-     "8_30": 35,
-     "91_180": 67,
-     "gt180": 92,
+     "8_30": 37,
+     "91_180": 70,
+     "gt180": 91,
      "lt8": 3
     },
-    "known": 302,
-    "median": 99,
-    "p90": 359
+    "known": 309,
+    "median": 97,
+    "p90": 357
    },
-   "n": 1168,
-   "official_only": 1089,
-   "press_only": 62,
-   "prev": 818,
-   "route_unknown": 860,
+   "n": 1186,
+   "official_only": 1101,
+   "press_only": 68,
+   "prev": 822,
+   "route_unknown": 875,
    "routes": {
-    "cloud_misconfig": 3,
-    "credential": 22,
+    "cloud_misconfig": 4,
+    "credential": 23,
     "device": 3,
     "email_phishing": 156,
     "insider": 9,
     "misdirected": 26,
     "physical": 4,
     "third_party": 49,
-    "unknown": 860,
-    "webapp_vuln": 36
+    "unknown": 875,
+    "webapp_vuln": 37
    },
    "sectors": {
-    "education": 49,
-    "finance": 95,
-    "government": 37,
-    "healthcare": 695,
-    "manufacturing": 23,
-    "other": 54,
-    "professional_services": 81,
+    "education": 50,
+    "finance": 98,
+    "government": 39,
+    "healthcare": 706,
+    "manufacturing": 25,
+    "other": 53,
+    "professional_services": 80,
     "retail": 39,
-    "technology": 95
+    "technology": 96
    },
    "types": {
     "bec": 5,
-    "data_breach": 595,
-    "intrusion": 533,
-    "ransomware": 35
+    "data_breach": 605,
+    "intrusion": 537,
+    "ransomware": 39
    },
-   "vuln": 18,
+   "vuln": 20,
    "vulns_top": [
     {
      "c": "",
      "kev": false,
-     "n": 3,
+     "n": 4,
      "p": "Metabase"
     },
     {
@@ -120197,7 +121175,7 @@
      "p": "Entra Connect Health"
     }
    ],
-   "yoy": 818
+   "yoy": 822
   },
   "7": {
    "affected": {
@@ -120214,68 +121192,81 @@
     "p90": 0,
     "sum": 0
    },
-   "both": 3,
+   "both": 2,
    "ch": {
-    "ca": 19,
+    "ca": 24,
     "hhs": 0,
     "me": 0,
-    "press": 14,
+    "press": 15,
     "sec8k": 0,
-    "stateag": 19
+    "stateag": 24
    },
-   "claim": 2,
-   "claim_checked": 30,
+   "claim": 1,
+   "claim_checked": 37,
    "ext_no": 0,
-   "ext_unknown": 25,
-   "ext_yes": 5,
+   "ext_unknown": 31,
+   "ext_yes": 6,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 9,
-      "median": 81,
-      "p90": 241
+      "known": 14,
+      "median": 55,
+      "p90": 124
      }
     },
     "hist": {
-     "31_60": 2,
-     "61_90": 2,
-     "8_30": 1,
-     "91_180": 3,
+     "31_60": 5,
+     "61_90": 1,
+     "8_30": 3,
+     "91_180": 4,
      "gt180": 1,
      "lt8": 0
     },
-    "known": 9,
-    "median": 81,
-    "p90": 241
+    "known": 14,
+    "median": 55,
+    "p90": 124
    },
-   "n": 30,
-   "official_only": 16,
-   "press_only": 11,
-   "prev": 20,
-   "route_unknown": 22,
+   "n": 37,
+   "official_only": 22,
+   "press_only": 13,
+   "prev": 26,
+   "route_unknown": 28,
    "routes": {
-    "email_phishing": 2,
-    "third_party": 1,
-    "unknown": 22,
-    "webapp_vuln": 5
+    "cloud_misconfig": 1,
+    "credential": 1,
+    "email_phishing": 3,
+    "unknown": 28,
+    "webapp_vuln": 4
    },
    "sectors": {
-    "education": 2,
-    "finance": 4,
+    "education": 3,
+    "finance": 6,
     "government": 3,
-    "healthcare": 5,
-    "manufacturing": 1,
-    "other": 5,
-    "professional_services": 3,
+    "healthcare": 12,
+    "manufacturing": 2,
+    "other": 4,
+    "professional_services": 1,
     "retail": 2,
-    "technology": 5
+    "technology": 4
    },
    "types": {
-    "data_breach": 26,
-    "ransomware": 4
+    "data_breach": 30,
+    "ransomware": 7
    },
-   "vuln": 1,
+   "vuln": 3,
    "vulns_top": [
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "Metabase"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "NemesIIS"
+    },
     {
      "c": "",
      "kev": false,
@@ -120283,102 +121274,102 @@
      "p": "eRAD"
     }
    ],
-   "yoy": 23
+   "yoy": 25
   },
   "90": {
    "affected": {
     "buckets": {
-     "100k": 10,
-     "10k": 22,
-     "1k": 59,
-     "1m": 8,
-     "lt1k": 48
+     "100k": 11,
+     "10k": 23,
+     "1k": 61,
+     "1m": 9,
+     "lt1k": 49
     },
-    "known": 147,
+    "known": 153,
     "max": 8179772,
-    "median": 3000,
-    "p90": 175593,
-    "sum": 29415424
+    "median": 3047,
+    "p90": 226107,
+    "sum": 31044337
    },
    "both": 16,
    "ch": {
-    "ca": 189,
-    "hhs": 147,
+    "ca": 201,
+    "hhs": 153,
     "me": 0,
-    "press": 78,
+    "press": 84,
     "sec8k": 3,
-    "stateag": 189
+    "stateag": 201
    },
-   "claim": 16,
-   "claim_checked": 378,
+   "claim": 17,
+   "claim_checked": 400,
    "ext_no": 19,
-   "ext_unknown": 326,
-   "ext_yes": 33,
+   "ext_unknown": 345,
+   "ext_yes": 36,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 103,
-      "median": 72,
-      "p90": 324
+      "known": 112,
+      "median": 69,
+      "p90": 303
      },
      "hhs": {
-      "known": 14,
-      "median": 58,
-      "p90": 235
+      "known": 15,
+      "median": 57,
+      "p90": 228
      }
     },
     "hist": {
-     "31_60": 28,
+     "31_60": 31,
      "61_90": 12,
-     "8_30": 19,
-     "91_180": 15,
+     "8_30": 21,
+     "91_180": 19,
      "gt180": 29,
      "lt8": 0
     },
-    "known": 103,
-    "median": 72,
-    "p90": 324
+    "known": 112,
+    "median": 69,
+    "p90": 303
    },
-   "n": 378,
-   "official_only": 300,
-   "press_only": 62,
+   "n": 400,
+   "official_only": 316,
+   "press_only": 68,
    "prev": 294,
-   "route_unknown": 260,
+   "route_unknown": 278,
    "routes": {
-    "cloud_misconfig": 1,
-    "credential": 8,
+    "cloud_misconfig": 2,
+    "credential": 9,
     "device": 2,
-    "email_phishing": 48,
+    "email_phishing": 49,
     "insider": 1,
     "misdirected": 14,
     "physical": 2,
     "third_party": 18,
-    "unknown": 260,
-    "webapp_vuln": 24
+    "unknown": 278,
+    "webapp_vuln": 25
    },
    "sectors": {
-    "education": 26,
-    "finance": 32,
-    "government": 23,
-    "healthcare": 185,
-    "manufacturing": 7,
-    "other": 20,
+    "education": 27,
+    "finance": 35,
+    "government": 25,
+    "healthcare": 198,
+    "manufacturing": 9,
+    "other": 19,
     "professional_services": 27,
     "retail": 16,
-    "technology": 42
+    "technology": 44
    },
    "types": {
     "bec": 5,
-    "data_breach": 223,
-    "intrusion": 124,
-    "ransomware": 26
+    "data_breach": 236,
+    "intrusion": 129,
+    "ransomware": 30
    },
-   "vuln": 11,
+   "vuln": 13,
    "vulns_top": [
     {
      "c": "",
      "kev": false,
-     "n": 3,
+     "n": 4,
      "p": "Metabase"
     },
     {
@@ -120441,43 +121432,43 @@
   "all": {
    "affected": {
     "buckets": {
-     "100k": 88,
-     "10k": 261,
-     "1k": 337,
-     "1m": 35,
-     "lt1k": 194
+     "100k": 89,
+     "10k": 262,
+     "1k": 340,
+     "1m": 36,
+     "lt1k": 195
     },
-    "known": 915,
+    "known": 922,
     "max": 62224658,
-    "median": 5891,
-    "p90": 145950,
-    "sum": 219073391
+    "median": 5892,
+    "p90": 149429,
+    "sum": 220708546
    },
    "both": 17,
    "ch": {
-    "ca": 1773,
-    "hhs": 915,
+    "ca": 1785,
+    "hhs": 922,
     "me": 0,
-    "press": 79,
+    "press": 85,
     "sec8k": 65,
-    "stateag": 1773
+    "stateag": 1785
    },
-   "claim": 16,
-   "claim_checked": 497,
+   "claim": 17,
+   "claim_checked": 519,
    "ext_no": 95,
-   "ext_unknown": 2451,
-   "ext_yes": 172,
+   "ext_unknown": 2471,
+   "ext_yes": 175,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 956,
-      "median": 123,
-      "p90": 350
+      "known": 965,
+      "median": 122,
+      "p90": 349
      },
      "hhs": {
-      "known": 62,
-      "median": 65,
-      "p90": 319
+      "known": 63,
+      "median": 63,
+      "p90": 318
      },
      "sec8k": {
       "known": 3,
@@ -120486,52 +121477,52 @@
      }
     },
     "hist": {
-     "31_60": 168,
+     "31_60": 171,
      "61_90": 107,
-     "8_30": 85,
-     "91_180": 251,
+     "8_30": 87,
+     "91_180": 255,
      "gt180": 336,
      "lt8": 9
     },
-    "known": 956,
-    "median": 123,
-    "p90": 350
+    "known": 965,
+    "median": 122,
+    "p90": 349
    },
-   "n": 2718,
-   "official_only": 2639,
-   "press_only": 62,
+   "n": 2741,
+   "official_only": 2656,
+   "press_only": 68,
    "prev": null,
-   "route_unknown": 2015,
+   "route_unknown": 2034,
    "routes": {
-    "cloud_misconfig": 9,
-    "credential": 72,
+    "cloud_misconfig": 10,
+    "credential": 73,
     "device": 10,
-    "email_phishing": 310,
+    "email_phishing": 311,
     "insider": 20,
     "misdirected": 57,
     "physical": 8,
     "third_party": 126,
-    "unknown": 2015,
-    "webapp_vuln": 91
+    "unknown": 2034,
+    "webapp_vuln": 92
    },
    "sectors": {
-    "education": 141,
-    "finance": 303,
-    "government": 83,
-    "healthcare": 1329,
-    "manufacturing": 66,
-    "other": 215,
+    "education": 142,
+    "finance": 306,
+    "government": 85,
+    "healthcare": 1343,
+    "manufacturing": 68,
+    "other": 214,
     "professional_services": 215,
     "retail": 111,
-    "technology": 255
+    "technology": 257
    },
    "types": {
     "bec": 5,
-    "data_breach": 1714,
-    "intrusion": 884,
-    "ransomware": 115
+    "data_breach": 1727,
+    "intrusion": 890,
+    "ransomware": 119
    },
-   "vuln": 67,
+   "vuln": 69,
    "vulns_top": [
     {
      "c": "",
@@ -120548,7 +121539,7 @@
     {
      "c": "",
      "kev": false,
-     "n": 3,
+     "n": 4,
      "p": "Metabase"
     },
     {
