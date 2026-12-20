@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-19. https://ba-cybersecurity.com/radar/waf/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-20. https://ba-cybersecurity.com/radar/waf/ .",
   "data": "https://ba-cybersecurity.com/radar/waf/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,10 +11,10 @@
   "publisher": "ba-cybersecurity.com",
   "title": "WAF Rule Watch"
  },
- "asof": "2026-12-19",
+ "asof": "2026-12-20",
  "coverage": {
   "any": 27,
-  "kev90": 147,
+  "kev90": 146,
   "per_vendor": {
    "akamai": 0,
    "aws": 5,
@@ -2856,24 +2856,6 @@
     "src": "kev"
    },
    {
-    "added": "2026-09-21",
-    "c": "CVE-2026-7273",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Zyxel GS1900 Series Switches",
-    "src": "kev"
-   },
-   {
     "added": "",
     "c": "CVE-2026-72898",
     "cov": {
@@ -3170,12 +3152,12 @@
     "src": "radar"
    }
   ],
-  "targets": 160
+  "targets": 159
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-19T01:30:18Z",
+ "generated": "2026-12-20T01:30:18Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -3320,7 +3302,7 @@
  ],
  "totals": {
   "items_all": 462,
-  "n30": 48,
+  "n30": 41,
   "n90": 138,
   "since": "2022-02-01",
   "vendors30": 7
@@ -4851,7 +4833,7 @@
    "last": "2026-12-18",
    "lt": "WAF - Update: WAF Emergency Release - 2026-12-17",
    "lu": "https://developers.cloudflare.com/changelog/post/2026-12-17-emergency-waf-release/#update-2026-12-17T23-59",
-   "n30": 18,
+   "n30": 13,
    "n90": 48,
    "name": "Cloudflare",
    "v": "cloudflare",
@@ -4935,7 +4917,7 @@
    "last": "2026-12-17",
    "lt": "Imperva Protects Against CVE-2026-151070 and CVE-2026-151113 PHP Vulnerabilities",
    "lu": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-151070-and-cve-2026-151113-php-vulnerabilities/",
-   "n30": 7,
+   "n30": 5,
    "n90": 19,
    "name": "Imperva",
    "v": "imperva",

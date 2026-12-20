@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-18. https://ba-cybersecurity.com/radar/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-19. https://ba-cybersecurity.com/radar/ .",
   "data": "https://ba-cybersecurity.com/radar/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,8 +11,156 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-18T00:22:00Z",
+ "generated": "2026-12-19T23:56:58Z",
  "incidents": [
+  {
+   "d": "2026-12-19",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "t": "ファミリーマート「ファミマネットワークプリント」スマートフォンアプリにおける不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ",
+     "u": "https://www.family.co.jp/info/info_20261218.html"
+    }
+   ],
+   "o": "ファミリーマート",
+   "oe": "FamilyMart Co., Ltd.",
+   "on": "https://www.family.co.jp/info/info_20261218.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-19",
+     "t": "ファミリーマートの印刷アプリに不正アクセス、サムネイル画像36万5,303件が漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/121140"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-19",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "株式会社ジモティー 弊社サービスへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第1報）",
+     "u": "https://jmty.co.jp/archives/27260/news_release"
+    }
+   ],
+   "o": "ジモティー",
+   "oe": "Jimoty",
+   "on": "https://jmty.co.jp/archives/27260/news_release",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-19",
+     "t": "ジモティーで本人確認機能の仕様が悪用され9,351人分のニックネームなどが漏えい",
+     "u": "https://cybersecurity-jp.com/news/121119"
+    }
+   ],
+   "t": "leak",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-19",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-17",
+     "t": "エン株式会社 当社開発環境への不正アクセス発生に関するお詫びとご報告",
+     "u": "https://corp.en-japan.com/newsrelease/2026/46720.html"
+    }
+   ],
+   "o": "エン",
+   "oe": "en inc.",
+   "on": "https://corp.en-japan.com/newsrelease/2026/46720.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-19",
+     "t": "エンが開発環境への不正アクセスを発表 過去の個人情報約22万件が漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/121089"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-19",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "BANDAI SPIRITS「『プレミアムバンダイ』のイベント会場受取機能における個人情報漏えいに関するお知らせ」（PDF）",
+     "u": "https://bandai-a.akamaihd.net/corp/press/100001508625908.pdf"
+    }
+   ],
+   "o": "BANDAI SPIRITS",
+   "oe": "BANDAI SPIRITS",
+   "on": "https://bandai-a.akamaihd.net/corp/press/100001508625908.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-19",
+     "t": "BANDAI SPIRITSの委託先が不正アクセス被害、最大4万1,807人の情報漏えい",
+     "u": "https://cybersecurity-jp.com/news/121090"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-18",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "コナミデジタルエンタテインメント",
+     "u": "https://www.konami.com/games/corporate/ja"
+    }
+   ],
+   "o": "コナミデジタルエンタテインメント",
+   "oe": "Konami Digital Entertainment",
+   "on": "https://www.konami.com/games/corporate/ja",
+   "os": "found",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-18",
+     "t": "「コナミスタイル」、登録者や配送先が流出した可能性",
+     "u": "https://www.security-next.com/194414"
+    }
+   ],
+   "t": "leak",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-18",
+   "ls": "none_found",
+   "o": "北陸電力G会社",
+   "oe": "Hokuriku Electric Power Group",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-18",
+     "t": "サービス申込システムから本人確認書類が流出 - 北陸電力G会社",
+     "u": "https://www.security-next.com/194020"
+    }
+   ],
+   "t": "leak",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-18",
    "ls": "none_found",
@@ -23,8 +171,8 @@
      "u": "https://www.menicon.co.jp/company/news/vol1312.html"
     }
    ],
-   "o": "ClickMiru",
-   "oe": "ClickMiru",
+   "o": "株式会社メニコン",
+   "oe": "Menicon Co., Ltd.",
    "on": "https://www.menicon.co.jp/company/news/vol1312.html",
    "os": "found",
    "s": [
@@ -60,7 +208,7 @@
   {
    "d": "2026-12-17",
    "ls": "none_found",
-   "o": "協会けんぽ",
+   "o": "全国健康保険協会",
    "oe": "Japan Health Insurance Association",
    "os": "candidate",
    "s": [
@@ -173,6 +321,12 @@
      "p": "2026-12-17",
      "t": "ソースネクスト、2,251万件の会員情報流出の最終報告公表 2023年から認証なしのAPIが外部露出",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/17/57082.html"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-19",
+     "t": "内部APIの外部公開とは？情報漏えいの原因と企業の対策",
+     "u": "https://cybersecurity-jp.com/column/121093"
     }
    ],
    "t": "leak",
@@ -4483,6 +4637,12 @@
      "p": "2026-12-18",
      "t": "NHK文化センターに不正アクセス、受講者 約121万人の情報が漏えい",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/18/57096.html"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-19",
+     "t": "NHK文化センターが不正アクセスで受講者約121万人分の個人情報漏えいを発表",
+     "u": "https://cybersecurity-jp.com/news/121139"
     }
    ],
    "t": "unauthorized_access",
@@ -7972,7 +8132,7 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "",
+     "d": "2026-11-17",
      "t": "チャットプラス 当社サービスに対する不正アクセスに関するお知らせ（第一報）（TDnet）",
      "u": "https://www.release.tdnet.info/inbs/140120261117582334.pdf"
     }
@@ -8258,11 +8418,6 @@
      "d": "2026-11-13",
      "t": "緊急メンテナンスのためKARTE全体のサービスを停止します",
      "u": "https://status.karte.io/incidents/rs1gsmckc197"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "不正アクセスによる個人情報を含む可能性のある情報等の漏えいに関するお詫びとお知らせ",
-     "u": "https://plaid.co.jp/news/20261116"
     },
     {
      "d": "2026-11-20",
