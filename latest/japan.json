@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-21",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-19. https://ba-cybersecurity.com/radar/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-21. https://ba-cybersecurity.com/radar/ .",
   "data": "https://ba-cybersecurity.com/radar/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,8 +11,163 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-19T23:56:58Z",
+ "generated": "2026-12-21T00:11:17Z",
  "incidents": [
+  {
+   "d": "2026-12-21",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-10-11",
+     "t": "10 月 11 日に発生した不正アクセスに関する報告書（最終）",
+     "u": "https://raiden.site.ktaiwork.jp/wp-content/uploads/sites/2/2026/11/20261130_%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E6%9C%80%E7%B5%82%E5%A0%B1%E5%91%8A.pdf"
+    }
+   ],
+   "o": "株式会社アルカディア",
+   "oe": "Arcadia",
+   "on": "https://raiden.site.ktaiwork.jp/wp-content/uploads/sites/2/2026/11/20261130_%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E6%9C%80%E7%B5%82%E5%A0%B1%E5%91%8A.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-21",
+     "t": "月額利用料の10％減額を調整 ～ 不正アクセスによるSpeeCAN RAIDEN停止",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/21/57112.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-21",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "当社連結子会社のアンケートフォームシステムへの不正アクセスによる 個人情報流出に関するお詫びとお知らせ",
+     "u": "https://www.scalagrp.jp/news/scom-1208"
+    }
+   ],
+   "o": "株式会社スカラコミュニケーションズ",
+   "oe": "Scala Communications",
+   "on": "https://www.scalagrp.jp/news/scom-1208",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-21",
+     "t": "スカラコミュニケーションズ提供のアンケートフォームシステム「i-entry」に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/21/57109.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-21",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "不正アクセスによるカンフェティ会員情報漏洩に関するお問い合わせ窓口のご案内",
+     "u": "https://longrun.biz/important/1268"
+    },
+    {
+     "d": "",
+     "t": "不正アクセスによるカンフェティ会員情報漏洩に関するお詫びとご報告（第一報）",
+     "u": "https://longrun.biz/important/1122"
+    },
+    {
+     "d": "",
+     "t": "不正アクセスによるカンフェティ会員情報漏洩に関するお詫びとご報告（第二報）",
+     "u": "https://longrun.biz/important/1230"
+    },
+    {
+     "d": "",
+     "t": "不正アクセスによるカンフェティ会員情報漏洩に関するご報告（第三報）",
+     "u": "https://longrun.biz/important/1242"
+    }
+   ],
+   "o": "ロングランプランニング株式会社",
+   "oe": "Long Run Planning",
+   "on": "https://longrun.biz/important/1268",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-21",
+     "t": "チケット販売サービス「カンフェティ」に不正アクセス、全会員の情報流出の可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/21/57107.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-20",
+   "ls": "none_found",
+   "o": "JR東日本",
+   "oe": "East Japan Railway Company",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-20",
+     "t": "JR東日本がえきねっとの不正アクセスでJRE ID 13,336人分の漏えいを発表",
+     "u": "https://cybersecurity-jp.com/news/121157"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-20",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "t": "エムスリー 当社連結子会社における不正アクセスの発生および個人情報の漏えいに関するお詫びとお知らせ（2026年12月18日）",
+     "u": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/1sPPo2WB3z8AYCFgxhvhr7/3e6db323e159fd0021a3c0d38432b5bb/20261218_Public_J_1.pdf"
+    }
+   ],
+   "o": "エムスリー",
+   "oe": "M3, Inc.",
+   "on": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/1sPPo2WB3z8AYCFgxhvhr7/3e6db323e159fd0021a3c0d38432b5bb/20261218_Public_J_1.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-20",
+     "t": "エムスリーの海外子会社群が不正アクセス被害を受け個人情報漏えいとギフト券被害が発生",
+     "u": "https://cybersecurity-jp.com/news/121156"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-20",
+   "ls": "none_found",
+   "o": "一般社団法人キャッシュレス推進協議会",
+   "oe": "Cashless Promotion Council",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-20",
+     "t": "マイナポイント第2弾事務局で不正アクセス、問い合わせ記録など6万5,139件が漏えい",
+     "u": "https://cybersecurity-jp.com/news/121155"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-19",
    "ls": "none_found",
@@ -2389,6 +2544,12 @@
      "p": "2026-12-08",
      "t": "エレコムが委託先チャットプラスへの不正アクセスで最大11万件の情報漏えいの可能性を公表",
      "u": "https://cybersecurity-jp.com/news/120370"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-21",
+     "t": "チャットプラス社へ不正アクセス、エレコムの顧客情報最大約11万件漏えいの可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/21/57106.html"
     }
    ],
    "t": "unauthorized_access",
@@ -2512,14 +2673,14 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "2026-12-08",
-     "t": "当社連結子会社のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
-     "u": "https://www.release.tdnet.info/inbs/140120261208593063.pdf"
+     "d": "",
+     "t": "【重要】当社システムへの不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ（第二報）",
+     "u": "https://www.palcloset.jp/display/article/detail?acd=261208all_001&b=&bg=outlet"
     }
    ],
    "o": "パルグループHD",
    "oe": "PAL Group Holdings Co., Ltd.",
-   "on": "https://www.release.tdnet.info/inbs/140120261208593063.pdf",
+   "on": "https://www.palcloset.jp/display/article/detail?acd=261208all_001&b=&bg=outlet",
    "os": "tdnet",
    "s": [
     {
@@ -2533,6 +2694,12 @@
      "p": "2026-12-08",
      "t": "パルグループの通販パルクローゼットで会員情報約960万件が流出",
      "u": "https://cybersecurity-jp.com/news/120362"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-21",
+     "t": "ECサイト「PAL CLOSET」に不正アクセス、約960万件の会員情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/21/57108.html"
     }
    ],
    "t": "unauthorized_access",
@@ -3010,6 +3177,16 @@
      "d": "",
      "t": "大阪ガス 当社システムへの不正アクセスについて",
      "u": "https://www.osakagas.co.jp/company/press/pr2026/1828579_60967.html"
+    },
+    {
+     "d": "",
+     "t": "当社システムへの不正アクセスに伴う一部サービスの停止およびその再開について",
+     "u": "https://www.osakagas.co.jp/importance/1828613_2120.html"
+    },
+    {
+     "d": "",
+     "t": "当社システムへの不正アクセスについて（第2報）",
+     "u": "https://www.osakagas.co.jp/company/press/pr2026/1828625_60967.html"
     }
    ],
    "o": "大阪ガス",
@@ -3022,6 +3199,12 @@
      "p": "2026-12-05",
      "t": "大阪ガスが不正アクセスを受けマイ大阪ガスなど家庭用と業務用9サービスを停止",
      "u": "https://cybersecurity-jp.com/news/119410"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-21",
+     "t": "大阪ガスのシステムに不正アクセス、一部のサービスを停止",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/21/57110.html"
     }
    ],
    "t": "unauthorized_access",
@@ -8420,9 +8603,9 @@
      "u": "https://status.karte.io/incidents/rs1gsmckc197"
     },
     {
-     "d": "2026-11-20",
-     "t": "「KARTE」への不正アクセスに関する当社調査結果と、サービス再開の見通し等のお知らせ",
-     "u": "https://plaid.co.jp/news/20261120"
+     "d": "2026-11-16",
+     "t": "不正アクセスによる個人情報を含む可能性のある情報等の漏えいに関するお詫びとお知らせ",
+     "u": "https://plaid.co.jp/news/20261116"
     }
    ],
    "o": "モリサワ",
@@ -17864,7 +18047,7 @@
    ],
    "o": "岩井コスモ証券",
    "oe": "Iwai Cosmo Securities",
-   "on": "https://www.iwaicosmo.co.jp/news/2026/10161410.html",
+   "on": "https://www.iwaicosmo.co.jp/info/2026/10201710.html",
    "os": "found",
    "s": [
     {
