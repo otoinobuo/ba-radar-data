@@ -520,7 +520,7 @@
    "vendor": "Apache"
   }
  ],
- "generated": "2026-12-20T04:30:26Z",
+ "generated": "2026-12-21T04:30:28Z",
  "monthly": [
   {
    "kev": 16,
@@ -645,8 +645,8 @@
  ],
  "stats": [
   {
-   "epss50_disp": "3,531",
-   "epss90_disp": "348",
+   "epss50_disp": "3,530",
+   "epss90_disp": "347",
    "kev30_disp": "79",
    "kev7_disp": "38"
   }
