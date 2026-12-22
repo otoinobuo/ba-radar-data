@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-21. https://ba-cybersecurity.com/radar/waf/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-22. https://ba-cybersecurity.com/radar/waf/ .",
   "data": "https://ba-cybersecurity.com/radar/waf/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "WAF Rule Watch"
  },
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "coverage": {
   "any": 26,
   "kev90": 142,
@@ -26,8 +26,8 @@
    "imperva": 6,
    "wafcharm": 7
   },
-  "radar_obs": 22,
-  "radar_only": 13,
+  "radar_obs": 23,
+  "radar_only": 14,
   "rows": [
    {
     "added": "2026-12-18",
@@ -2945,6 +2945,26 @@
    },
    {
     "added": "",
+    "c": "CVE-2026-127227",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [
+     "us"
+    ],
+    "p": "",
+    "src": "radar"
+   },
+   {
+    "added": "",
     "c": "CVE-2026-118737",
     "cov": {
      "akamai": null,
@@ -3076,12 +3096,12 @@
     "src": "radar"
    }
   ],
-  "targets": 155
+  "targets": 156
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-21T01:30:14Z",
+ "generated": "2026-12-22T01:30:43Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -3225,13 +3245,44 @@
   }
  ],
  "totals": {
-  "items_all": 462,
-  "n30": 41,
-  "n90": 137,
+  "items_all": 465,
+  "n30": 44,
+  "n90": 139,
   "since": "2022-02-01",
   "vendors30": 7
  },
  "updates": [
+  {
+   "cve": [
+    "CVE-2026-58115"
+   ],
+   "d": "2026-12-21",
+   "k": "rules_update",
+   "t": "Add vpatch for CVE-2026-58115 (Node-RED unauthenticated RCE via POST /flows) (#2069)",
+   "u": "https://github.com/crowdsecurity/hub/commit/51b27faca2f2081135c04868600f615e04d7f76b",
+   "v": "crowdsec",
+   "ver": ""
+  },
+  {
+   "cve": [
+    "CVE-2026-123790"
+   ],
+   "d": "2026-12-21",
+   "k": "rules_update",
+   "t": "Add vpatch for CVE-2026-123790 (ComfyUI-Easy-Use arbitrary file write) (#2071)",
+   "u": "https://github.com/crowdsecurity/hub/commit/c1a1e61eb102bf37295bbc5201198f892cb51eee",
+   "v": "crowdsec",
+   "ver": ""
+  },
+  {
+   "cve": [],
+   "d": "2026-12-21",
+   "k": "rules_update",
+   "t": "POSIX operating system managed rule group : Released static version 3.4 of this rule group.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-21-ba429de1fc",
+   "v": "aws",
+   "ver": "3.4"
+  },
   {
    "cve": [],
    "d": "2026-12-18",
@@ -4724,17 +4775,6 @@
    "u": "https://developers.cloudflare.com/changelog/post/2026-09-25-emergency-waf-release/",
    "v": "cloudflare",
    "ver": "2026-09-25 Emergency"
-  },
-  {
-   "cve": [
-    "CVE-2026-87902"
-   ],
-   "d": "2026-09-23",
-   "k": "rules_update",
-   "t": "CVE-2026-87902 (#1904)",
-   "u": "https://github.com/crowdsecurity/hub/commit/bc436a0970c672b2d6707be43a8566d1364ce7d4",
-   "v": "crowdsec",
-   "ver": ""
   }
  ],
  "vendor_table": [
@@ -4759,14 +4799,14 @@
    "k": [
     "rules_update"
    ],
-   "last": "2026-12-17",
-   "lt": "Amazon IP reputation list managed rule group : Added IP addresses associated with agentic offensive frameworks to the IP reputation list.",
-   "lu": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-17-974b9b7b7f",
-   "n30": 10,
-   "n90": 23,
+   "last": "2026-12-21",
+   "lt": "POSIX operating system managed rule group : Released static version 3.4 of this rule group.",
+   "lu": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-21-ba429de1fc",
+   "n30": 11,
+   "n90": 24,
    "name": "AWS WAF",
    "v": "aws",
-   "ver": ""
+   "ver": "3.4"
   },
   {
    "gap": 46,
@@ -4853,15 +4893,15 @@
    "ver": ""
   },
   {
-   "gap": 6,
+   "gap": 5,
    "k": [
     "rules_update"
    ],
-   "last": "2026-12-18",
-   "lt": "WAF: Add agentic pentest framework detection rules (#2065)",
-   "lu": "https://github.com/crowdsecurity/hub/commit/873d1ff0b19f188fc0c663a0a99cba82d297684d",
-   "n30": 9,
-   "n90": 25,
+   "last": "2026-12-21",
+   "lt": "Add vpatch for CVE-2026-58115 (Node-RED unauthenticated RCE via POST /flows) (#2069)",
+   "lu": "https://github.com/crowdsecurity/hub/commit/51b27faca2f2081135c04868600f615e04d7f76b",
+   "n30": 11,
+   "n90": 26,
    "name": "CrowdSec",
    "v": "crowdsec",
    "ver": ""

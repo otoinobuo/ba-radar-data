@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-20. https://ba-cybersecurity.com/radar/us/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-21. https://ba-cybersecurity.com/radar/us/ .",
   "data": "https://ba-cybersecurity.com/radar/us/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "US Breach Radar"
  },
- "asof": "2026-12-20",
+ "asof": "2026-12-21",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -21,8 +21,66 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-21T00:45:52Z",
+ "generated": "2026-12-22T00:55:21Z",
  "incidents": [
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-21",
+   "dd": "",
+   "id": 4063,
+   "nd": "",
+   "nn": [],
+   "o": "Navigate360",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-21",
+     "t": "Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack",
+     "u": "https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/"
+    }
+   ],
+   "sec": "other",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-20",
+   "dd": "",
+   "id": 4062,
+   "nd": "",
+   "nn": [],
+   "o": "Evolve Bank & Trust",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-20",
+     "t": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+     "u": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/"
+    }
+   ],
+   "sec": "finance",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
   {
    "a": null,
    "bd": "",
@@ -101,6 +159,12 @@
      "p": "2026-12-18",
      "t": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
      "u": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-21",
+     "t": "Attorney General James Secures $59 Million from AT&T for Failing to Protect Customers from Two Major Data Breaches",
+     "u": "https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/"
     }
    ],
    "sec": "technology",
@@ -165,12 +229,18 @@
      "p": "2026-12-18",
      "t": "Fake Job Interview Led to 1Password Data Breach",
      "u": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-21",
+     "t": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+     "u": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
     }
    ],
    "sec": "technology",
    "st": "",
-   "t": "data_breach",
-   "v": "credential",
+   "t": "ransomware",
+   "v": "webapp_vuln",
    "vl": [],
    "x": "yes"
   },
@@ -262,7 +332,8 @@
    "a": null,
    "bd": "2026-10-19",
    "ch": [
-    "ca"
+    "ca",
+    "press"
    ],
    "cl": "no",
    "d": "2026-12-18",
@@ -291,6 +362,12 @@
      "p": "2026-12-18",
      "t": "California Attorney General breach list entry",
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634701"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-21",
+     "t": "Coinbase discloses vendor data breach exposing KYC verification info",
+     "u": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
     }
    ],
    "sec": "finance",
@@ -888,7 +965,8 @@
    "a": null,
    "bd": "2026-11-15",
    "ch": [
-    "ca"
+    "ca",
+    "press"
    ],
    "cl": "no",
    "d": "2026-12-17",
@@ -917,6 +995,12 @@
      "p": "2026-12-17",
      "t": "California Attorney General breach list entry",
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634656"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-21",
+     "t": "Yazio data breach exposes personal data of 26.5 million users",
+     "u": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
     }
    ],
    "sec": "healthcare",
@@ -4722,6 +4806,30 @@
      "p": "2026-12-18",
      "t": "Microsoft Security Scan Triggered Major Azure Outage",
      "u": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-21",
+     "t": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+     "u": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-21",
+     "t": "Nestlé data breach exposed information of 1 million accounts",
+     "u": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-21",
+     "t": "Why Infostealer-Stolen Passwords Outlive the Infection",
+     "u": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-21",
+     "t": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+     "u": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
     }
    ],
    "sec": "technology",
@@ -11642,11 +11750,23 @@
      "p": "2026-12-18",
      "t": "Quest Diagnostics breach exposes health data of 2.45 million patients",
      "u": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-21",
+     "t": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+     "u": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
+    },
+    {
+     "h": "therecord.media",
+     "p": "2026-12-21",
+     "t": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+     "u": "https://therecord.media/quest-cyberattack-data-sec"
     }
    ],
    "sec": "healthcare",
    "st": "",
-   "t": "data_breach",
+   "t": "ransomware",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -120796,7 +120916,7 @@
     "stateag": 49
    },
    "press": 18,
-   "ransomware": 6,
+   "ransomware": 7,
    "sec8k": 0,
    "stateag": 61
   },
@@ -120818,15 +120938,15 @@
   {
    "hhs": 0,
    "m": "2026-12",
-   "n": 82,
+   "n": 84,
    "pc": {
     "hhs": 0,
-    "press": 28,
+    "press": 30,
     "sec8k": 2,
     "stateag": 52
    },
-   "press": 32,
-   "ransomware": 12,
+   "press": 36,
+   "ransomware": 13,
    "sec8k": 2,
    "stateag": 52
   }
@@ -120929,20 +121049,20 @@
     "p90": 0,
     "sum": 0
    },
-   "both": 7,
+   "both": 9,
    "ch": {
     "ca": 65,
     "hhs": 0,
     "me": 0,
-    "press": 43,
+    "press": 45,
     "sec8k": 2,
     "stateag": 65
    },
    "claim": 7,
    "claim_checked": 103,
    "ext_no": 2,
-   "ext_unknown": 82,
-   "ext_yes": 19,
+   "ext_unknown": 84,
+   "ext_yes": 17,
    "lag": {
     "by_ch": {
      "ca": {
@@ -120964,44 +121084,37 @@
     "p90": 244
    },
    "n": 103,
-   "official_only": 60,
+   "official_only": 58,
    "press_only": 36,
-   "prev": 164,
-   "route_unknown": 66,
+   "prev": 160,
+   "route_unknown": 68,
    "routes": {
-    "credential": 4,
+    "credential": 3,
     "email_phishing": 9,
     "insider": 1,
     "misdirected": 1,
     "third_party": 7,
-    "unknown": 66,
-    "webapp_vuln": 15
+    "unknown": 68,
+    "webapp_vuln": 14
    },
    "sectors": {
     "education": 6,
-    "finance": 16,
-    "government": 15,
+    "finance": 17,
+    "government": 14,
     "healthcare": 22,
     "manufacturing": 5,
-    "other": 7,
+    "other": 8,
     "professional_services": 8,
     "retail": 6,
-    "technology": 18
+    "technology": 17
    },
    "types": {
-    "bec": 1,
-    "data_breach": 83,
+    "data_breach": 84,
     "intrusion": 2,
     "ransomware": 17
    },
-   "vuln": 6,
+   "vuln": 4,
    "vulns_top": [
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Azure API Management"
-    },
     {
      "c": "",
      "kev": false,
@@ -121013,18 +121126,6 @@
      "kev": false,
      "n": 1,
      "p": "Drupal Installer"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Entra Connect Health"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "GL.iNet"
     },
     {
      "c": "",
@@ -121042,22 +121143,28 @@
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Microsoft Entra Connect Health"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
      "p": "NemesIIS"
     },
     {
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Oracle PeopleSoft"
+     "p": "React2Shell"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "WordPress WP Rocket"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "eRAD"
     }
    ],
-   "yoy": 85
+   "yoy": 81
   },
   "365": {
    "affected": {
@@ -121074,25 +121181,25 @@
     "p90": 144532,
     "sum": 103654622
    },
-   "both": 17,
+   "both": 19,
    "ch": {
-    "ca": 596,
+    "ca": 595,
     "hhs": 566,
     "me": 0,
-    "press": 86,
+    "press": 90,
     "sec8k": 21,
-    "stateag": 596
+    "stateag": 595
    },
    "claim": 17,
-   "claim_checked": 520,
+   "claim_checked": 522,
    "ext_no": 42,
-   "ext_unknown": 1071,
-   "ext_yes": 66,
+   "ext_unknown": 1073,
+   "ext_yes": 65,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 308,
-      "median": 96,
+      "known": 307,
+      "median": 97,
       "p90": 357
      },
      "hhs": {
@@ -121109,50 +121216,50 @@
     "hist": {
      "31_60": 68,
      "61_90": 40,
-     "8_30": 37,
+     "8_30": 36,
      "91_180": 70,
      "gt180": 90,
      "lt8": 3
     },
-    "known": 308,
-    "median": 96,
+    "known": 307,
+    "median": 97,
     "p90": 357
    },
-   "n": 1179,
-   "official_only": 1093,
-   "press_only": 69,
-   "prev": 823,
-   "route_unknown": 864,
+   "n": 1180,
+   "official_only": 1090,
+   "press_only": 71,
+   "prev": 824,
+   "route_unknown": 866,
    "routes": {
     "cloud_misconfig": 3,
-    "credential": 25,
+    "credential": 24,
     "device": 3,
     "email_phishing": 157,
     "insider": 9,
     "misdirected": 26,
     "physical": 4,
     "third_party": 50,
-    "unknown": 864,
+    "unknown": 866,
     "webapp_vuln": 38
    },
    "sectors": {
-    "education": 50,
-    "finance": 98,
+    "education": 49,
+    "finance": 99,
     "government": 40,
     "healthcare": 703,
     "manufacturing": 25,
-    "other": 50,
+    "other": 51,
     "professional_services": 79,
     "retail": 39,
     "technology": 95
    },
    "types": {
     "bec": 5,
-    "data_breach": 602,
+    "data_breach": 601,
     "intrusion": 534,
-    "ransomware": 38
+    "ransomware": 40
    },
-   "vuln": 20,
+   "vuln": 19,
    "vulns_top": [
     {
      "c": "",
@@ -121215,7 +121322,7 @@
      "p": "Entra Connect Health"
     }
    ],
-   "yoy": 823
+   "yoy": 824
   },
   "7": {
    "affected": {
@@ -121232,68 +121339,68 @@
     "p90": 0,
     "sum": 0
    },
-   "both": 2,
+   "both": 3,
    "ch": {
-    "ca": 24,
+    "ca": 21,
     "hhs": 0,
     "me": 0,
-    "press": 16,
+    "press": 18,
     "sec8k": 0,
-    "stateag": 24
+    "stateag": 21
    },
    "claim": 1,
-   "claim_checked": 38,
+   "claim_checked": 36,
    "ext_no": 0,
    "ext_unknown": 30,
-   "ext_yes": 8,
+   "ext_yes": 6,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 14,
-      "median": 55,
-      "p90": 124
+      "known": 13,
+      "median": 58,
+      "p90": 125
      }
     },
     "hist": {
-     "31_60": 5,
+     "31_60": 4,
      "61_90": 1,
      "8_30": 3,
      "91_180": 4,
      "gt180": 1,
      "lt8": 0
     },
-    "known": 14,
-    "median": 55,
-    "p90": 124
+    "known": 13,
+    "median": 58,
+    "p90": 125
    },
-   "n": 38,
-   "official_only": 22,
-   "press_only": 14,
-   "prev": 25,
+   "n": 36,
+   "official_only": 18,
+   "press_only": 15,
+   "prev": 24,
    "route_unknown": 24,
    "routes": {
-    "credential": 3,
+    "credential": 2,
     "email_phishing": 4,
     "third_party": 2,
     "unknown": 24,
-    "webapp_vuln": 5
+    "webapp_vuln": 4
    },
    "sectors": {
     "education": 4,
     "finance": 6,
     "government": 4,
-    "healthcare": 13,
+    "healthcare": 12,
     "manufacturing": 2,
     "other": 1,
     "professional_services": 1,
-    "retail": 2,
+    "retail": 1,
     "technology": 5
    },
    "types": {
-    "data_breach": 32,
+    "data_breach": 30,
     "ransomware": 6
    },
-   "vuln": 3,
+   "vuln": 2,
    "vulns_top": [
     {
      "c": "",
@@ -121306,15 +121413,9 @@
      "kev": false,
      "n": 1,
      "p": "NemesIIS"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "eRAD"
     }
    ],
-   "yoy": 23
+   "yoy": 24
   },
   "90": {
    "affected": {
@@ -121331,25 +121432,25 @@
     "p90": 178202,
     "sum": 30784675
    },
-   "both": 16,
+   "both": 18,
    "ch": {
-    "ca": 196,
+    "ca": 195,
     "hhs": 151,
     "me": 0,
-    "press": 85,
+    "press": 89,
     "sec8k": 3,
-    "stateag": 196
+    "stateag": 195
    },
    "claim": 17,
-   "claim_checked": 395,
+   "claim_checked": 396,
    "ext_no": 19,
-   "ext_unknown": 338,
+   "ext_unknown": 339,
    "ext_yes": 38,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 110,
-      "median": 69,
+      "known": 109,
+      "median": 66,
       "p90": 302
      },
      "hhs": {
@@ -121363,46 +121464,46 @@
      "61_90": 12,
      "8_30": 21,
      "91_180": 19,
-     "gt180": 28,
+     "gt180": 27,
      "lt8": 0
     },
-    "known": 110,
-    "median": 69,
+    "known": 109,
+    "median": 66,
     "p90": 302
    },
-   "n": 395,
-   "official_only": 310,
-   "press_only": 69,
-   "prev": 291,
-   "route_unknown": 271,
+   "n": 396,
+   "official_only": 307,
+   "press_only": 71,
+   "prev": 290,
+   "route_unknown": 272,
    "routes": {
     "cloud_misconfig": 1,
-    "credential": 11,
+    "credential": 10,
     "device": 2,
     "email_phishing": 48,
     "insider": 1,
     "misdirected": 14,
     "physical": 2,
     "third_party": 19,
-    "unknown": 271,
-    "webapp_vuln": 26
+    "unknown": 272,
+    "webapp_vuln": 27
    },
    "sectors": {
     "education": 28,
-    "finance": 34,
+    "finance": 35,
     "government": 26,
-    "healthcare": 197,
+    "healthcare": 196,
     "manufacturing": 9,
-    "other": 15,
+    "other": 16,
     "professional_services": 27,
     "retail": 15,
     "technology": 44
    },
    "types": {
     "bec": 5,
-    "data_breach": 235,
+    "data_breach": 234,
     "intrusion": 127,
-    "ransomware": 28
+    "ransomware": 30
    },
    "vuln": 13,
    "vulns_top": [
@@ -121467,7 +121568,7 @@
      "p": "GL.iNet"
     }
    ],
-   "yoy": 219
+   "yoy": 217
   },
   "all": {
    "affected": {
@@ -121484,19 +121585,19 @@
     "p90": 149429,
     "sum": 220708546
    },
-   "both": 17,
+   "both": 19,
    "ch": {
     "ca": 1785,
     "hhs": 922,
     "me": 0,
-    "press": 86,
+    "press": 90,
     "sec8k": 65,
     "stateag": 1785
    },
    "claim": 17,
-   "claim_checked": 520,
+   "claim_checked": 522,
    "ext_no": 95,
-   "ext_unknown": 2470,
+   "ext_unknown": 2472,
    "ext_yes": 177,
    "lag": {
     "by_ch": {
@@ -121528,30 +121629,30 @@
     "median": 122,
     "p90": 349
    },
-   "n": 2742,
-   "official_only": 2656,
-   "press_only": 69,
+   "n": 2744,
+   "official_only": 2654,
+   "press_only": 71,
    "prev": null,
-   "route_unknown": 2030,
+   "route_unknown": 2032,
    "routes": {
     "cloud_misconfig": 9,
-    "credential": 75,
+    "credential": 74,
     "device": 10,
     "email_phishing": 312,
     "insider": 20,
     "misdirected": 57,
     "physical": 8,
     "third_party": 128,
-    "unknown": 2030,
-    "webapp_vuln": 93
+    "unknown": 2032,
+    "webapp_vuln": 94
    },
    "sectors": {
     "education": 143,
-    "finance": 306,
+    "finance": 307,
     "government": 86,
     "healthcare": 1344,
     "manufacturing": 68,
-    "other": 211,
+    "other": 212,
     "professional_services": 215,
     "retail": 111,
     "technology": 258
@@ -121560,7 +121661,7 @@
     "bec": 5,
     "data_breach": 1729,
     "intrusion": 890,
-    "ransomware": 118
+    "ransomware": 120
    },
    "vuln": 69,
    "vulns_top": [

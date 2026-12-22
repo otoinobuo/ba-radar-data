@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-21. https://ba-cybersecurity.com/radar/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-22. https://ba-cybersecurity.com/radar/ .",
   "data": "https://ba-cybersecurity.com/radar/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,8 +11,285 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-21T00:11:17Z",
+ "generated": "2026-12-22T00:15:58Z",
  "incidents": [
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "お客様情報の登録・確認・変更ページへの不正アクセスによる個人情報漏えいについて",
+     "u": "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html"
+    }
+   ],
+   "o": "独立行政法人日本貿易振興機構",
+   "oe": "Japan External Trade Organization",
+   "on": "https://www.jetro.go.jp/news/announcement/2026/3e7313960ca231e7.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-22",
+     "t": "JETRO「お客様情報の登録・確認・変更ページ」不正アクセス、16,215人分の個人情報を不正閲覧した形跡",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/22/57123.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-10",
+     "t": "不正アクセスによる個人情報等の漏洩に関するお詫びとご報告",
+     "u": "https://www.for-it.co.jp/pressroom/news/20261210"
+    },
+    {
+     "d": "2026-12-17",
+     "t": "【続報】不正アクセスによる個人情報等の漏洩に関する追加報告",
+     "u": "https://www.for-it.co.jp/pressroom/news/20261217"
+    }
+   ],
+   "o": "株式会社フォーイット",
+   "oe": "FOR-IT",
+   "on": "https://www.for-it.co.jp/pressroom/news/20261210",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-22",
+     "t": "アフィリエイトサービス「afb」に不正アクセス、トラッキングや成果計測等の主要機能への影響は確認されず",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/22/57121.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "県が運営する婚活マッチングシステムへの不正アクセスによる個人情報の漏えいについて（第1報）",
+     "u": "https://www.pref.niigata.lg.jp/sec/kodomokatei/0873307.html"
+    }
+   ],
+   "o": "新潟県",
+   "oe": "Niigata Prefecture",
+   "on": "https://www.pref.niigata.lg.jp/sec/kodomokatei/0873307.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-22",
+     "t": "新潟県運営の婚活マッチングシステム「ハートマッチにいがた」に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/22/57120.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-21",
+   "ls": "none_found",
+   "o": "ラコステ",
+   "oe": "Lacoste",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-21",
+     "t": "通販サイトで個人情報流出、大半は2013年以前のデータ - ラコステ",
+     "u": "https://www.security-next.com/194208"
+    }
+   ],
+   "t": "leak",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-21",
+   "ls": "none_found",
+   "o": "エイシス",
+   "oe": "Eisys Inc.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-21",
+     "t": "エイシスのCi-enで不正アクセス続報、クリエイター2万4,756名の情報が閲覧可能な状態に",
+     "u": "https://cybersecurity-jp.com/news/121246"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-21",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "全国書店ネットワークe-hon e-honサイトの一時停止について（第2報掲載ページ）",
+     "u": "https://www.e-hon.ne.jp/Sorry.html"
+    }
+   ],
+   "o": "トーハン",
+   "oe": "Tohan Corporation",
+   "on": "https://www.e-hon.ne.jp/Sorry.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-21",
+     "t": "トーハンのe-honが不正アクセスを受け会員約300万人の情報漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/121191"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-21",
+   "ls": "none_found",
+   "o": "港区",
+   "oe": "Minato City",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-21",
+     "t": "ベネフィット・ワンの管理システムが不正アクセスを受け金券コードが流出し一部で不正利用",
+     "u": "https://cybersecurity-jp.com/news/121194"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-21",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "PPIHの電子マネーmajicaで74.9万名の個人情報が漏えい（ビジネス+IT）",
+     "u": "https://www.sbbit.jp/article/cont1/189463"
+    }
+   ],
+   "o": "パン・パシフィック・インターナショナルホールディングス",
+   "oe": "Pan Pacific International Holdings Corporation",
+   "on": "https://www.sbbit.jp/article/cont1/189463",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-21",
+     "t": "PPIHの電子マネーmajicaで不正アクセス 顧客74万8,515件の情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/121192"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-21",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "ノジマ 社内データ分析用システムへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ（PDF）",
+     "u": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+    }
+   ],
+   "o": "ノジマ",
+   "oe": "Nojima Corporation",
+   "on": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-21",
+     "t": "ノジマ、社内分析システムへの不正アクセスでモバイル会員最大約1,848万件が漏えいと発表",
+     "u": "https://cybersecurity-jp.com/news/121190"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-21",
+   "ls": "none_found",
+   "o": "SonicWall",
+   "oe": "SonicWall",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-21",
+     "t": "SonicWallのメール対策製品に脆弱性 - 判定結果改ざんのおそれ",
+     "u": "https://www.security-next.com/194376"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "vl": [
+    {
+     "b": "report",
+     "c": "",
+     "p": "SonicWall Email Security",
+     "s": "https://www.security-next.com/194376",
+     "v": ""
+    },
+    {
+     "b": "report",
+     "c": "",
+     "p": "Capture ATP",
+     "s": "https://www.security-next.com/194376",
+     "v": ""
+    },
+    {
+     "b": "report",
+     "c": "",
+     "p": "Apache Traffic Server",
+     "s": "https://www.security-next.com/194376",
+     "v": ""
+    },
+    {
+     "b": "report",
+     "c": "",
+     "p": "VMware製品",
+     "s": "https://www.security-next.com/194376",
+     "v": ""
+    },
+    {
+     "b": "analysis",
+     "c": "",
+     "p": "PingAM",
+     "s": "https://www.security-next.com/194376",
+     "v": ""
+    },
+    {
+     "b": "analysis",
+     "c": "",
+     "p": "Drupal",
+     "s": "https://www.security-next.com/194376",
+     "v": ""
+    }
+   ],
+   "x": "unknown"
+  },
   {
    "d": "2026-12-21",
    "ls": "none_found",
@@ -36,8 +313,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-21",
@@ -62,8 +339,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-21",
@@ -103,8 +380,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-20",
@@ -121,8 +398,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "credential",
+   "x": "yes"
   },
   {
    "d": "2026-12-20",
@@ -165,8 +442,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "credential",
+   "x": "yes"
   },
   {
    "d": "2026-12-19",
@@ -833,6 +1110,12 @@
      "p": "2026-12-16",
      "t": "トレンドマイクロがNemesIIS悪用の攻撃を受けパートナーポータル利用者の情報が漏えい",
      "u": "https://cybersecurity-jp.com/news/120933"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-22",
+     "t": "「NemesIIS」を悪用した攻撃、トレンドマイクロ 法人向けパートナーポータル登録者情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/22/57125.html"
     }
    ],
    "t": "leak",
@@ -1011,6 +1294,12 @@
      "p": "2026-12-15",
      "t": "「食べログ」開発・検証環境に不正アクセス、氏名やメールなど約8.5万件が漏えいのおそれ",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-22",
+     "t": "カカクコムの開発・検証環境に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/22/57122.html"
     }
    ],
    "t": "unauthorized_access",
@@ -1074,6 +1363,12 @@
      "p": "2026-12-14",
      "t": "カインズが会員管理システムへの不正アクセスを公表し会員番号38万件超が漏えいのおそれ",
      "u": "https://cybersecurity-jp.com/news/120847"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-21",
+     "t": "カインズが不正アクセス第三報を公表、会員情報最大175万8,036件に漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/121245"
     }
    ],
    "t": "unauthorized_access",
@@ -1971,6 +2266,12 @@
      "p": "2026-12-11",
      "t": "東建コーポレーションがランサムウェア被害で中間決算の発表を延期し日程は未定",
      "u": "https://cybersecurity-jp.com/news/120707"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-22",
+     "t": "東建コーポレーションにランサムウェア攻撃、決算発表を延期",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/22/57124.html"
     }
    ],
    "t": "ransomware",
@@ -2464,6 +2765,11 @@
      "d": "2026-12-07",
      "t": "弊社サーバーへの不正アクセスに関するお知らせ【第2報】",
      "u": "https://nhn-techorus.com/support/detail/QsLiJWT9"
+    },
+    {
+     "d": "2026-12-18",
+     "t": "【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ",
+     "u": "https://nhn-techorus.com/support/detail/2026_1218_1"
     }
    ],
    "o": "NHN テコラス",
@@ -2673,14 +2979,14 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "",
-     "t": "【重要】当社システムへの不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ（第二報）",
-     "u": "https://www.palcloset.jp/display/article/detail?acd=261208all_001&b=&bg=outlet"
+     "d": "2026-12-08",
+     "t": "当社連結子会社のシステムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261208593063.pdf"
     }
    ],
    "o": "パルグループHD",
    "oe": "PAL Group Holdings Co., Ltd.",
-   "on": "https://www.palcloset.jp/display/article/detail?acd=261208all_001&b=&bg=outlet",
+   "on": "https://www.release.tdnet.info/inbs/140120261208593063.pdf",
    "os": "tdnet",
    "s": [
     {
@@ -2750,6 +3056,16 @@
      "d": "2026-12-02",
      "t": "当社システムに対する不正アクセスの発生および情報漏えいに関するお詫び",
      "u": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+    },
+    {
+     "d": "2026-12-09",
+     "t": "当社システムに対する不正アクセスの発生および情報漏えいに関するお詫び（第二報）",
+     "u": "https://www.fukoku-life.co.jp/about/news/upload/20261209_1.pdf"
+    },
+    {
+     "d": "",
+     "t": "当社システムに対する不正アクセスの発生および情報漏えいに関するお詫び",
+     "u": "https://www.fukoku-life.co.jp/about/information/mypage/access.html"
     }
    ],
    "o": "富国生命保険相互会社",
@@ -2762,6 +3078,12 @@
      "p": "2026-12-08",
      "t": "「フコク生命お客さまマイページ」に不正アクセス、約52万人の顧客情報が漏えいした可能性",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/08/56991.html"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-22",
+     "t": "「フコク生命お客さまマイページ」に不正アクセス、新たに預り金残高の漏えいが判明",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/22/57119.html"
     }
    ],
    "t": "unauthorized_access",
@@ -8601,11 +8923,6 @@
      "d": "2026-11-13",
      "t": "緊急メンテナンスのためKARTE全体のサービスを停止します",
      "u": "https://status.karte.io/incidents/rs1gsmckc197"
-    },
-    {
-     "d": "2026-11-16",
-     "t": "不正アクセスによる個人情報を含む可能性のある情報等の漏えいに関するお詫びとお知らせ",
-     "u": "https://plaid.co.jp/news/20261116"
     }
    ],
    "o": "モリサワ",
@@ -11975,7 +12292,7 @@
    ],
    "o": "堺市",
    "oe": "Sakai City",
-   "on": "https://www.city.sakai.lg.jp/shisei/koho/hodo/hodoteikyoshiryo/kakohodo/r8/r811/081105_06.html",
+   "on": "https://www.arara.com/dcms_media/other/arara_20261102__.pdf",
    "os": "found",
    "s": [
     {
@@ -13505,11 +13822,6 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "2026-09-16",
-     "t": "アイスタイル（9月16日付お知らせ）",
-     "u": "https://www.istyle.co.jp/news/info/2026/09/20260916-3.html"
-    },
-    {
      "d": "2026-10-23",
      "t": "アイスタイル（10月23日付お知らせ）",
      "u": "https://www.istyle.co.jp/news/info/2026/10/20261023.html"
@@ -13527,7 +13839,7 @@
    ],
    "o": "アイスタイル",
    "oe": "istyle Inc.",
-   "on": "https://www.istyle.co.jp/news/info/2026/09/20260916-3.html",
+   "on": "https://www.istyle.co.jp/news/info/2026/10/20261023.html",
    "os": "found",
    "s": [
     {
@@ -16177,18 +16489,13 @@
    "nn": [
     {
      "d": "2026-10-09",
-     "t": "不正アクセスによる個人情報漏えいに関するお詫びとご報告",
-     "u": "https://abahouse.co.jp/news/2005"
-    },
-    {
-     "d": "2026-10-09",
      "t": "【続報】不正アクセスによる個人情報漏えいに関するご報告（2026年10月9日）",
      "u": "https://abahouse.co.jp/news/2026"
     }
    ],
    "o": "アバハウスインターナショナル",
    "oe": "Abahouse International",
-   "on": "https://abahouse.co.jp/news/2005",
+   "on": "https://abahouse.co.jp/news/2026",
    "os": "found",
    "s": [
     {
