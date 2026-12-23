@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-22",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-18. https://ba-cybersecurity.com/radar/cve/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-22. https://ba-cybersecurity.com/radar/cve/ .",
   "data": "https://ba-cybersecurity.com/radar/cve/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Vulnerability Radar"
  },
- "asof": "2026-12-18",
+ "asof": "2026-12-22",
  "categories": [
   {
    "cloud": 0,
@@ -232,10 +232,42 @@
  ],
  "cve_notable": [
   {
+   "category": "webapp",
+   "cvss": 10.0,
+   "cvss_disp": "10.0",
+   "epss": 0.01582,
+   "epss_disp": "2%",
+   "id": "CVE-2026-138442",
+   "kev": 1,
+   "kev_date": "2026-12-22",
+   "kev_disp": "あり",
+   "pdisp": "ServiceNow AI Platform",
+   "product": "ServiceNow AI Platform",
+   "published": "2026-12-17",
+   "title": "ServiceNow has remediated a sandbox escape security issue that was identified in the…",
+   "vendor": "ServiceNow"
+  },
+  {
+   "category": "os",
+   "cvss": 7.0,
+   "cvss_disp": "7.0",
+   "epss": 0.00355,
+   "epss_disp": "0%",
+   "id": "CVE-2026-145459",
+   "kev": 1,
+   "kev_date": "2026-12-22",
+   "kev_disp": "あり",
+   "pdisp": "iOS and iPadOS",
+   "product": "iOS and iPadOS",
+   "published": "2026-12-21",
+   "title": "The issue was addressed by restricting folders where SQLite databases are processed…",
+   "vendor": "Apple"
+  },
+  {
    "category": "os",
    "cvss": 8.8,
    "cvss_disp": "8.8",
-   "epss": 0.01124,
+   "epss": 0.01,
    "epss_disp": "1%",
    "id": "CVE-2026-152070",
    "kev": 1,
@@ -251,8 +283,8 @@
    "category": "os",
    "cvss": 8.8,
    "cvss_disp": "8.8",
-   "epss": 0.03502,
-   "epss_disp": "4%",
+   "epss": 0.03462,
+   "epss_disp": "3%",
    "id": "CVE-2026-152079",
    "kev": 1,
    "kev_date": "2026-12-18",
@@ -267,7 +299,7 @@
    "category": "webapp",
    "cvss": 9.0,
    "cvss_disp": "9.0",
-   "epss": 0.0408,
+   "epss": 0.03843,
    "epss_disp": "4%",
    "id": "CVE-2026-146888",
    "kev": 1,
@@ -283,8 +315,8 @@
    "category": "webapp",
    "cvss": 6.5,
    "cvss_disp": "6.5",
-   "epss": 0.01572,
-   "epss_disp": "2%",
+   "epss": 0.01376,
+   "epss_disp": "1%",
    "id": "CVE-2026-146879",
    "kev": 1,
    "kev_date": "2026-12-18",
@@ -299,7 +331,7 @@
    "category": "webapp",
    "cvss": 9.9,
    "cvss_disp": "9.9",
-   "epss": 0.02095,
+   "epss": 0.02451,
    "epss_disp": "2%",
    "id": "CVE-2026-146868",
    "kev": 1,
@@ -315,7 +347,7 @@
    "category": "webapp",
    "cvss": 7.2,
    "cvss_disp": "7.2",
-   "epss": 0.03403,
+   "epss": 0.03163,
    "epss_disp": "3%",
    "id": "CVE-2026-146859",
    "kev": 1,
@@ -331,8 +363,8 @@
    "category": "webapp",
    "cvss": 7.2,
    "cvss_disp": "7.2",
-   "epss": 0.01649,
-   "epss_disp": "2%",
+   "epss": 0.01488,
+   "epss_disp": "1%",
    "id": "CVE-2026-146857",
    "kev": 1,
    "kev_date": "2026-12-18",
@@ -347,7 +379,7 @@
    "category": "library",
    "cvss": 7.8,
    "cvss_disp": "7.8",
-   "epss": 0.00642,
+   "epss": 0.0057,
    "epss_disp": "1%",
    "id": "CVE-2026-155117",
    "kev": 1,
@@ -357,38 +389,6 @@
    "product": "MiCollab",
    "published": "2026-12-18",
    "title": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab…",
-   "vendor": "Mitel"
-  },
-  {
-   "category": "webapp",
-   "cvss": 8.1,
-   "cvss_disp": "8.1",
-   "epss": 0.01771,
-   "epss_disp": "2%",
-   "id": "CVE-2026-155111",
-   "kev": 1,
-   "kev_date": "2026-12-18",
-   "kev_disp": "あり",
-   "pdisp": "MiCollab",
-   "product": "MiCollab",
-   "published": "2026-12-18",
-   "title": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel…",
-   "vendor": "Mitel"
-  },
-  {
-   "category": "webapp",
-   "cvss": 8.8,
-   "cvss_disp": "8.8",
-   "epss": 0.03292,
-   "epss_disp": "3%",
-   "id": "CVE-2026-155112",
-   "kev": 1,
-   "kev_date": "2026-12-18",
-   "kev_disp": "あり",
-   "pdisp": "MiCollab",
-   "product": "MiCollab",
-   "published": "2026-12-18",
-   "title": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV)…",
    "vendor": "Mitel"
   },
   {
@@ -520,7 +520,7 @@
    "vendor": "F5"
   }
  ],
- "generated": "2026-12-22T04:30:41Z",
+ "generated": "2026-12-23T04:30:44Z",
  "monthly": [
   {
    "kev": 16,
@@ -645,10 +645,10 @@
  ],
  "stats": [
   {
-   "epss50_disp": "3,529",
+   "epss50_disp": "3,531",
    "epss90_disp": "348",
-   "kev30_disp": "79",
-   "kev7_disp": "38"
+   "kev30_disp": "73",
+   "kev7_disp": "39"
   }
  ],
  "vendors": [
@@ -664,13 +664,13 @@
   },
   {
    "cve_30d": 13,
-   "kev_90d": 13,
-   "vendor": "Mitel"
+   "kev_90d": 5,
+   "vendor": "Apple"
   },
   {
-   "cve_30d": 12,
-   "kev_90d": 4,
-   "vendor": "Apple"
+   "cve_30d": 13,
+   "kev_90d": 13,
+   "vendor": "Mitel"
   },
   {
    "cve_30d": 11,
