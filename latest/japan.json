@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-22. https://ba-cybersecurity.com/radar/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-23. https://ba-cybersecurity.com/radar/ .",
   "data": "https://ba-cybersecurity.com/radar/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,8 +11,384 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-22T00:15:58Z",
+ "generated": "2026-12-23T00:30:04Z",
  "incidents": [
+  {
+   "d": "2026-12-23",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-25",
+     "t": "タイムズカーWebシステムへの不正アクセスに関するお見舞金のご案内（タイムズカーWebシステムへの不正アクセスによる情報漏えい関連・第6報）",
+     "u": "https://www.park24.co.jp/news/2026/11/20261125-1.html"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "代表取締役の異動に関するお知らせ",
+     "u": "https://www.park24.co.jp/news/pdf/20261215_05.pdf"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "タイムズカーWebシステムへの不正アクセスによる個人情報漏えいに関する再発防止策およびガバナンス強化策について（タイムズカーWebシステムへの不正アクセスによる情報漏えい関連・第7報）",
+     "u": "https://www.park24.co.jp/news/2026/12/20261215-1.html"
+    }
+   ],
+   "o": "タイムズモビリティ株式会社",
+   "oe": "",
+   "on": "https://www.park24.co.jp/news/2026/11/20261125-1.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "パーク24株式会社代表取締役社長CEOが会長に異動 不正アクセス経営責任踏まえて",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57137.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-23",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "Gakken IDへの不正アクセスおよび関連サービスの停止に関するお知らせとお詫び（第1報）",
+     "u": "https://www.gakken.co.jp/ja/news/20269370289940480.html"
+    },
+    {
+     "d": "",
+     "t": "Gakken IDへの不正アクセスを受けた関連サービスの再開について（第２報）",
+     "u": "https://www.gakken.co.jp/ja/news/20269370289940485.html"
+    }
+   ],
+   "o": "株式会社学研プロダクツサポート",
+   "oe": "",
+   "on": "https://www.gakken.co.jp/ja/news/20269370289940480.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "学研グループ共通会員IDサービス「Gakken ID」に不正アクセス、最大 262万5,279件の利用者情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57135.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-23",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-10",
+     "t": "外部委託先サービス「KARTE」への不正アクセスに伴う情報漏えいについて",
+     "u": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
+    }
+   ],
+   "o": "楽天証券",
+   "oe": "Rakuten Securities",
+   "on": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "プレイド提供の「KARTE」への不正アクセス、楽天証券の一部顧客の情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57134.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-23",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-09",
+     "t": "当社リフォーム管理システムへの不正アクセスに関するお詫びとお知らせ（第 2 報）",
+     "u": "https://www.yamada-denki.jp/information/pdf/261209_1.pdf"
+    }
+   ],
+   "o": "株式会社ヤマダデンキ",
+   "oe": "",
+   "on": "https://www.yamada-denki.jp/information/pdf/261209_1.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "ヤマダデンキのリフォーム管理システムに不正アクセス、見積データを保管するサーバのみデータが持ち出された可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57132.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-23",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "JFA公式アプリ「JFA Passport」への不正アクセスについて",
+     "u": "https://www.jfa.jp/about_jfa/news/00036934"
+    },
+    {
+     "d": "",
+     "t": "【第3報】JFA公式アプリ「JFA Passport」のサービス再開について",
+     "u": "https://www.jfa.jp/about_jfa/news/00036946"
+    },
+    {
+     "d": "",
+     "t": "【第4報】JFA公式アプリ「JFA Passport」への不正アクセスを試みる攻撃に伴う個人情報漏えいのおそれについて",
+     "u": "https://www.jfa.jp/news/00037132"
+    }
+   ],
+   "o": "公益財団法人日本サッカー協会",
+   "oe": "",
+   "on": "https://www.jfa.jp/about_jfa/news/00036934",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "JFA公式アプリ「JFA Passport」に不正アクセス、漏えいのおそれを否定できないものと判断",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57131.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "o": "三井住友信託銀",
+   "oe": "",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-22",
+     "t": "確定拠出年金の案内システムで個人情報流出か - 三井住友信託銀",
+     "u": "https://www.security-next.com/194537"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-22",
+     "t": "NHK ONEのシステムに不正アクセスがあり、メールアドレス変更とパスワード再設定を停止しています",
+     "u": "https://www.web.nhk/notification/xc341fin_r00"
+    }
+   ],
+   "o": "NHK ONE",
+   "oe": "NHK ONE",
+   "on": "https://www.web.nhk/notification/xc341fin_r00",
+   "os": "found",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-22",
+     "t": "NHK ONEへの不正アクセスについてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/22/230245"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "o": "りそな銀",
+   "oe": "",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-22",
+     "t": "マンション管理向け振込承認サービスで情報流出か - りそな銀",
+     "u": "https://www.security-next.com/194336"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "障害・メンテナンス",
+     "u": "https://myna.go.jp/html/info/index.html"
+    }
+   ],
+   "o": "デジタル庁",
+   "oe": "",
+   "on": "https://myna.go.jp/html/info/index.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-22",
+     "t": "マイナポータル関連システムへの不正アクセスについてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "o": "エスエスボディガード",
+   "oe": "",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-22",
+     "t": "防犯グッズの通販サイトに不正アクセス - 顧客情報流出の可能性",
+     "u": "https://www.security-next.com/194418"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "ココスジャパン お知らせ一覧",
+     "u": "https://www.cocos-jpn.co.jp/news"
+    }
+   ],
+   "o": "ココスジャパン",
+   "oe": "coco's japan Co., Ltd.",
+   "on": "https://www.cocos-jpn.co.jp/news",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-22",
+     "t": "ココスジャパンのテイクアウトサイトで不正アクセス 顧客情報114万件が閲覧された可能性",
+     "u": "https://cybersecurity-jp.com/news/121338"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-21",
+     "t": "三井住友信託ライフガイド等への不正アクセスに伴う情報漏えいの可能性について",
+     "u": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf"
+    }
+   ],
+   "o": "三井住友信託銀行",
+   "oe": "Sumitomo Mitsui Trust Bank, Limited",
+   "on": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-22",
+     "t": "三井住友信託銀行のライフガイドに不正アクセス、顧客情報最大約377万件が漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/121272"
+    },
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-22",
+     "t": "三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-07",
+     "t": "損害保険ジャパン 外部委託先システムへの不正アクセスによるお客さま情報漏えいの可能性について（第１報）",
+     "u": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf"
+    },
+    {
+     "d": "2026-12-21",
+     "t": "損害保険ジャパン 外部委託先システムへの不正アクセスによるお客さま情報の漏えいについて（第２報）",
+     "u": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+    }
+   ],
+   "o": "損害保険ジャパン",
+   "oe": "Sompo Japan Insurance Inc.",
+   "on": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-22",
+     "t": "損保ジャパンが委託先の不正アクセスで顧客情報など最大約2757万件漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/121273"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-22",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-21",
+     "t": "株式会社ファンケル「ファンケルオンライン」への不正アクセスに関するお詫びとお知らせ（PDF）",
+     "u": "https://www.fancl.jp/news/pdf/20261221_1.pdf"
+    }
+   ],
+   "o": "ファンケルオンライン",
+   "oe": "",
+   "on": "https://www.fancl.jp/news/pdf/20261221_1.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-22",
+     "t": "ファンケルオンラインが再び不正アクセスを受け会員67万712人の個人情報が閲覧される",
+     "u": "https://cybersecurity-jp.com/news/121274"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-22",
    "ls": "none_found",
@@ -36,8 +412,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-22",
@@ -93,7 +469,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "vendor_cloud",
    "x": "unknown"
   },
   {
@@ -117,9 +493,22 @@
   {
    "d": "2026-12-21",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "株式会社エイシス「Ci-enにおける個人情報漏えいの可能性に関するお詫びとお知らせ」",
+     "u": "https://www.eisys.co.jp/news/1795"
+    },
+    {
+     "d": "",
+     "t": "株式会社エイシス Ci-en サービスインフォメーション「個人情報漏えいに関するお詫びとお知らせ（続報）」",
+     "u": "https://info.eisys.co.jp/cien/ff087431ecc6cd50?locale=default"
+    }
+   ],
    "o": "エイシス",
    "oe": "Eisys Inc.",
-   "os": "candidate",
+   "on": "https://www.eisys.co.jp/news/1795",
+   "os": "found",
    "s": [
     {
      "h": "cybersecurity-jp.com",
@@ -129,8 +518,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-21",
@@ -152,6 +541,12 @@
      "p": "2026-12-21",
      "t": "トーハンのe-honが不正アクセスを受け会員約300万人の情報漏えいのおそれ",
      "u": "https://cybersecurity-jp.com/news/121191"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-22",
+     "t": "「全国書店ネットワークe-hon」、会員情報流出の可能性",
+     "u": "https://www.security-next.com/194548"
     }
    ],
    "t": "unauthorized_access",
@@ -161,9 +556,22 @@
   {
    "d": "2026-12-21",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "t": "港区「バースデーサポート事業」の委託先への不正アクセスについて",
+     "u": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202612/20261218.html"
+    },
+    {
+     "d": "",
+     "t": "株式会社ベネフィット・ワン お知らせ一覧",
+     "u": "https://corp.benefit-one.co.jp/company/news/news"
+    }
+   ],
    "o": "港区",
    "oe": "Minato City",
-   "os": "candidate",
+   "on": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202612/20261218.html",
+   "os": "found",
    "s": [
     {
      "h": "cybersecurity-jp.com",
@@ -181,6 +589,11 @@
    "ls": "none_found",
    "nn": [
     {
+     "d": "2026-12-18",
+     "t": "majica 不正アクセスに関する個人情報漏えいのお詫びとお知らせ",
+     "u": "https://ppih.co.jp/pdf/20261218_release.pdf"
+    },
+    {
      "d": "",
      "t": "PPIHの電子マネーmajicaで74.9万名の個人情報が漏えい（ビジネス+IT）",
      "u": "https://www.sbbit.jp/article/cont1/189463"
@@ -196,6 +609,12 @@
      "p": "2026-12-21",
      "t": "PPIHの電子マネーmajicaで不正アクセス 顧客74万8,515件の情報が漏えい",
      "u": "https://cybersecurity-jp.com/news/121192"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "ドンキの電子マネー「majica」の問い合わせ記録74万8,515件が漏えい 不正アクセス受け複数DBに侵入",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57140.html"
     }
    ],
    "t": "unauthorized_access",
@@ -222,6 +641,12 @@
      "p": "2026-12-21",
      "t": "ノジマ、社内分析システムへの不正アクセスでモバイル会員最大約1,848万件が漏えいと発表",
      "u": "https://cybersecurity-jp.com/news/121190"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "ノジマ、最大約1,848万件の会員情報漏えいを公表 氏名やカード情報、パスワードは含まず",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57139.html"
     }
    ],
    "t": "unauthorized_access",
@@ -231,9 +656,22 @@
   {
    "d": "2026-12-21",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "SonicWall：SNWLID-2026-0023",
+     "u": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0023"
+    },
+    {
+     "d": "",
+     "t": "ソニックウォール・ジャパン",
+     "u": "https://www.sonicwall.com/ja-jp"
+    }
+   ],
    "o": "SonicWall",
    "oe": "SonicWall",
-   "os": "candidate",
+   "on": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0023",
+   "os": "found",
    "s": [
     {
      "h": "security-next.com",
@@ -543,6 +981,12 @@
      "p": "2026-12-19",
      "t": "BANDAI SPIRITSの委託先が不正アクセス被害、最大4万1,807人の情報漏えい",
      "u": "https://cybersecurity-jp.com/news/121090"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "プレミアムバンダイ委託先への不正アクセスで最大4万1,807人分の情報漏えい、氏名やカード番号は対象外",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57136.html"
     }
    ],
    "t": "unauthorized_access",
@@ -553,6 +997,11 @@
    "d": "2026-12-18",
    "ls": "none_found",
    "nn": [
+    {
+     "d": "2026-12-17",
+     "t": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ | 株式会社コナミデジタルエンタテインメント",
+     "u": "https://www.konami.com/games/corporate/ja/news/notice/20261217"
+    },
     {
      "d": "",
      "t": "コナミデジタルエンタテインメント",
@@ -569,9 +1018,15 @@
      "p": "2026-12-18",
      "t": "「コナミスタイル」、登録者や配送先が流出した可能性",
      "u": "https://www.security-next.com/194414"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "コナミスタイルに不正アクセス、約23年分の登録情報が最大約224万件流出のおそれ",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57138.html"
     }
    ],
-   "t": "leak",
+   "t": "unauthorized_access",
    "v": "webapp",
    "x": "yes"
   },
@@ -1351,6 +1806,11 @@
      "d": "",
      "t": "カインズ 第三者による不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ（第二報）",
      "u": "https://www.cainz.co.jp/news/19318"
+    },
+    {
+     "d": "",
+     "t": "第三者による不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ（第三報） | ホームセンターのCAINZ 公式企業サイト",
+     "u": "https://www.cainz.co.jp/news/19400"
     }
    ],
    "o": "カインズ",
@@ -1369,6 +1829,12 @@
      "p": "2026-12-21",
      "t": "カインズが不正アクセス第三報を公表、会員情報最大175万8,036件に漏えいの可能性",
      "u": "https://cybersecurity-jp.com/news/121245"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "カインズ会員情報、最大175万件が漏えいの恐れ 退会者13万件と非会員EC利用者も対象",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57141.html"
     }
    ],
    "t": "unauthorized_access",
@@ -1905,24 +2371,44 @@
      "p": "2026-12-11",
      "t": "業務システムで情報流出か、放送への影響は確認されず - テレ朝",
      "u": "https://www.security-next.com/194064"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "テレビ朝日の社内業務システムに不正アクセス、個人情報が漏えいした可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57133.html"
     }
    ],
-   "t": "leak",
+   "t": "unauthorized_access",
    "v": "unknown",
    "x": "unknown"
   },
   {
    "d": "2026-12-11",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "全国銀行協会 公式発表",
+     "u": "https://www.zenginkyo.or.jp/news/2026/n121001"
+    }
+   ],
    "o": "全国銀行個人信用情報センター",
    "oe": "All Banks Personal Credit Information Center",
-   "os": "candidate",
+   "on": "https://www.zenginkyo.or.jp/news/2026/n121001",
+   "os": "found",
    "s": [
     {
      "h": "cybersecurity-jp.com",
      "p": "2026-12-11",
      "t": "全国銀行協会が個人信用情報センターの不正アクセスを発表 約12万4千人分流出の恐れ",
      "u": "https://cybersecurity-jp.com/news/120705"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-23",
+     "t": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57142.html"
     }
    ],
    "t": "unauthorized_access",
