@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-22. https://ba-cybersecurity.com/radar/cve/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-23. https://ba-cybersecurity.com/radar/cve/ .",
   "data": "https://ba-cybersecurity.com/radar/cve/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Vulnerability Radar"
  },
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "categories": [
   {
    "cloud": 0,
@@ -233,10 +233,74 @@
  "cve_notable": [
   {
    "category": "webapp",
+   "cvss": 7.7,
+   "cvss_disp": "7.7",
+   "epss": 0.00457,
+   "epss_disp": "0%",
+   "id": "CVE-2026-156442",
+   "kev": 1,
+   "kev_date": "2026-12-23",
+   "kev_disp": "あり",
+   "pdisp": "CatDV",
+   "product": "CatDV",
+   "published": "2026-12-21",
+   "title": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality…",
+   "vendor": "Quantum"
+  },
+  {
+   "category": "webapp",
+   "cvss": 9.1,
+   "cvss_disp": "9.1",
+   "epss": 0.00817,
+   "epss_disp": "1%",
+   "id": "CVE-2026-156441",
+   "kev": 1,
+   "kev_date": "2026-12-23",
+   "kev_disp": "あり",
+   "pdisp": "CatDV",
+   "product": "CatDV",
+   "published": "2026-12-21",
+   "title": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts.…",
+   "vendor": "Quantum"
+  },
+  {
+   "category": "webapp",
+   "cvss": 9.3,
+   "cvss_disp": "9.3",
+   "epss": 0.26413,
+   "epss_disp": "26%",
+   "id": "CVE-2026-125615",
+   "kev": 1,
+   "kev_date": "2026-12-23",
+   "kev_disp": "あり",
+   "pdisp": "Movable Type",
+   "product": "Movable Type",
+   "published": "2026-12-01",
+   "title": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote…",
+   "vendor": "Six Apart"
+  },
+  {
+   "category": "webapp",
+   "cvss": 8.7,
+   "cvss_disp": "8.7",
+   "epss": 0.00759,
+   "epss_disp": "1%",
+   "id": "CVE-2026-144980",
+   "kev": 1,
+   "kev_date": "2026-12-23",
+   "kev_disp": "あり",
+   "pdisp": "Movable Type",
+   "product": "Movable Type",
+   "published": "2026-12-23",
+   "title": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote…",
+   "vendor": "Six Apart"
+  },
+  {
+   "category": "webapp",
    "cvss": 10.0,
    "cvss_disp": "10.0",
-   "epss": 0.01582,
-   "epss_disp": "2%",
+   "epss": 0.02836,
+   "epss_disp": "3%",
    "id": "CVE-2026-138442",
    "kev": 1,
    "kev_date": "2026-12-22",
@@ -251,8 +315,8 @@
    "category": "os",
    "cvss": 7.0,
    "cvss_disp": "7.0",
-   "epss": 0.00355,
-   "epss_disp": "0%",
+   "epss": 0.00574,
+   "epss_disp": "1%",
    "id": "CVE-2026-145459",
    "kev": 1,
    "kev_date": "2026-12-22",
@@ -325,70 +389,6 @@
    "product": "MiCollab",
    "published": "2026-12-18",
    "title": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing…",
-   "vendor": "Mitel"
-  },
-  {
-   "category": "webapp",
-   "cvss": 9.9,
-   "cvss_disp": "9.9",
-   "epss": 0.02451,
-   "epss_disp": "2%",
-   "id": "CVE-2026-146868",
-   "kev": 1,
-   "kev_date": "2026-12-18",
-   "kev_disp": "あり",
-   "pdisp": "MiCollab and MiVoice",
-   "product": "MiCollab and MiVoice",
-   "published": "2026-12-18",
-   "title": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel…",
-   "vendor": "Mitel"
-  },
-  {
-   "category": "webapp",
-   "cvss": 7.2,
-   "cvss_disp": "7.2",
-   "epss": 0.03163,
-   "epss_disp": "3%",
-   "id": "CVE-2026-146859",
-   "kev": 1,
-   "kev_date": "2026-12-18",
-   "kev_disp": "あり",
-   "pdisp": "MiCollab",
-   "product": "MiCollab",
-   "published": "2026-12-18",
-   "title": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV)…",
-   "vendor": "Mitel"
-  },
-  {
-   "category": "webapp",
-   "cvss": 7.2,
-   "cvss_disp": "7.2",
-   "epss": 0.01488,
-   "epss_disp": "1%",
-   "id": "CVE-2026-146857",
-   "kev": 1,
-   "kev_date": "2026-12-18",
-   "kev_disp": "あり",
-   "pdisp": "MiCollab",
-   "product": "MiCollab",
-   "published": "2026-12-18",
-   "title": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel…",
-   "vendor": "Mitel"
-  },
-  {
-   "category": "library",
-   "cvss": 7.8,
-   "cvss_disp": "7.8",
-   "epss": 0.0057,
-   "epss_disp": "1%",
-   "id": "CVE-2026-155117",
-   "kev": 1,
-   "kev_date": "2026-12-18",
-   "kev_disp": "あり",
-   "pdisp": "MiCollab",
-   "product": "MiCollab",
-   "published": "2026-12-18",
-   "title": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab…",
    "vendor": "Mitel"
   },
   {
@@ -520,7 +520,7 @@
    "vendor": "F5"
   }
  ],
- "generated": "2026-12-23T04:30:44Z",
+ "generated": "2026-12-24T04:32:02Z",
  "monthly": [
   {
    "kev": 16,
@@ -640,15 +640,15 @@
   {
    "kev": 44,
    "month": "2026-11",
-   "total": 17228
+   "total": 17226
   }
  ],
  "stats": [
   {
-   "epss50_disp": "3,531",
+   "epss50_disp": "3,532",
    "epss90_disp": "348",
-   "kev30_disp": "73",
-   "kev7_disp": "39"
+   "kev30_disp": "77",
+   "kev7_disp": "41"
   }
  ],
  "vendors": [
