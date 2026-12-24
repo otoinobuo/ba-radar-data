@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-22. https://ba-cybersecurity.com/radar/us/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-23. https://ba-cybersecurity.com/radar/us/ .",
   "data": "https://ba-cybersecurity.com/radar/us/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "US Breach Radar"
  },
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -21,8 +21,72 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-23T00:54:32Z",
+ "generated": "2026-12-24T00:57:59Z",
  "incidents": [
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-23",
+   "dd": "",
+   "id": 4071,
+   "nd": "",
+   "nn": [],
+   "o": "Voya Financial",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-23",
+     "t": "Voya Financial Discloses Data Breach Impacting Thousands",
+     "u": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-23",
+     "t": "Financial services giant Voya discloses data breach affecting advisors",
+     "u": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+    }
+   ],
+   "sec": "finance",
+   "st": "",
+   "t": "ransomware",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-23",
+   "dd": "",
+   "id": 4070,
+   "nd": "",
+   "nn": [],
+   "o": "Kansas Department of Labor",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-23",
+     "t": "Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
+     "u": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/"
+    }
+   ],
+   "sec": "government",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
   {
    "a": null,
    "bd": "",
@@ -78,8 +142,94 @@
    "st": "",
    "t": "data_breach",
    "v": "webapp_vuln",
-   "vl": [],
+   "vl": [
+    {
+     "b": "report",
+     "c": "",
+     "p": "legacy server",
+     "s": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+     "v": ""
+    }
+   ],
    "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "2026-08-22",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-21",
+   "dd": "",
+   "id": 4069,
+   "nd": "2026-12-21",
+   "nn": [
+    {
+     "d": "2026-12-21",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634788"
+    }
+   ],
+   "o": "Aldrich Services LLP",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634788",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-21",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634788"
+    }
+   ],
+   "sec": "professional_services",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-06-15",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-21",
+   "dd": "",
+   "id": 4068,
+   "nd": "2026-12-21",
+   "nn": [
+    {
+     "d": "2026-12-21",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634792"
+    },
+    {
+     "d": "2026-12-21",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/Sample%20Notice%20Letters_1.pdf"
+    }
+   ],
+   "o": "Benefitfocus, Inc.",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634792",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-21",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634792"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
   },
   {
    "a": null,
@@ -141,6 +291,48 @@
   },
   {
    "a": null,
+   "bd": "2026-11-13",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-19",
+   "dd": "",
+   "id": 4067,
+   "nd": "2026-12-19",
+   "nn": [
+    {
+     "d": "2026-12-19",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634770"
+    },
+    {
+     "d": "2026-12-19",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/Sample_Notification_Letter.pdf"
+    }
+   ],
+   "o": "Payway, Inc.",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634770",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-19",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634770"
+    }
+   ],
+   "sec": "finance",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
    "bd": "",
    "ch": [
     "press"
@@ -159,6 +351,48 @@
      "p": "2026-12-19",
      "t": "Oxnard Union confirms data breach two weeks after cyberattack",
      "u": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/"
+    }
+   ],
+   "sec": "education",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "2026-12-06",
+   "ch": [
+    "ca"
+   ],
+   "cl": "no",
+   "d": "2026-12-18",
+   "dd": "2026-12-07",
+   "id": 4066,
+   "nd": "2026-12-18",
+   "nn": [
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634762"
+    },
+    {
+     "d": "2026-12-18",
+     "k": "ca",
+     "t": "Notice of data breach (CA AG submission)",
+     "u": "https://oag.ca.gov/system/files/Notice%20of%20Data%20Breach_9.pdf"
+    }
+   ],
+   "o": "WeDevote Bible Fellowship",
+   "on": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634762",
+   "s": [
+    {
+     "h": "oag.ca.gov",
+     "p": "2026-12-18",
+     "t": "California Attorney General breach list entry",
+     "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634762"
     }
    ],
    "sec": "education",
@@ -1081,10 +1315,10 @@
    ],
    "sec": "healthcare",
    "st": "",
-   "t": "ransomware",
-   "v": "webapp_vuln",
+   "t": "data_breach",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": null,
@@ -1106,6 +1340,12 @@
      "p": "2026-12-16",
      "t": "Allstate blames service disruptions on AI-driven cyberattacks",
      "u": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-23",
+     "t": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began",
+     "u": "https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/"
     }
    ],
    "sec": "finance",
@@ -1135,11 +1375,17 @@
      "p": "2026-12-16",
      "t": "City of Omaha and surrounding county government offices closed after cyberattack",
      "u": "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
+    },
+    {
+     "h": "therecord.media",
+     "p": "2026-12-23",
+     "t": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+     "u": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
     }
    ],
    "sec": "government",
    "st": "",
-   "t": "data_breach",
+   "t": "ransomware",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -2833,7 +3079,7 @@
    "ch": [
     "press"
    ],
-   "cl": "no",
+   "cl": "yes",
    "d": "2026-12-04",
    "dd": "",
    "id": 3932,
@@ -5495,6 +5741,12 @@
      "p": "2026-11-17",
      "t": "Fandango Warns Ticket Buyers of Payment Card Data Exposure",
      "u": "https://www.securityweek.com/fandango-warns-ticket-buyers-of-payment-card-data-exposure/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-23",
+     "t": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+     "u": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
     }
    ],
    "sec": "retail",
@@ -121038,17 +121290,17 @@
   {
    "hhs": 0,
    "m": "2026-12",
-   "n": 86,
+   "n": 92,
    "pc": {
     "hhs": 0,
-    "press": 32,
+    "press": 34,
     "sec8k": 2,
-    "stateag": 52
+    "stateag": 56
    },
-   "press": 38,
-   "ransomware": 14,
+   "press": 40,
+   "ransomware": 15,
    "sec8k": 2,
-   "stateag": 52
+   "stateag": 56
   }
  ],
  "playbooks": {
@@ -121151,70 +121403,70 @@
    },
    "both": 9,
    "ch": {
-    "ca": 65,
+    "ca": 68,
     "hhs": 0,
     "me": 0,
-    "press": 47,
+    "press": 49,
     "sec8k": 2,
-    "stateag": 65
+    "stateag": 68
    },
-   "claim": 7,
-   "claim_checked": 105,
+   "claim": 8,
+   "claim_checked": 110,
    "ext_no": 2,
-   "ext_unknown": 82,
+   "ext_unknown": 87,
    "ext_yes": 21,
    "lag": {
     "by_ch": {
      "ca": {
       "known": 40,
-      "median": 50,
-      "p90": 244
+      "median": 48,
+      "p90": 164
      }
     },
     "hist": {
      "31_60": 12,
      "61_90": 3,
-     "8_30": 11,
+     "8_30": 12,
      "91_180": 9,
-     "gt180": 5,
+     "gt180": 4,
      "lt8": 0
     },
     "known": 40,
-    "median": 50,
-    "p90": 244
+    "median": 48,
+    "p90": 164
    },
-   "n": 105,
-   "official_only": 58,
-   "press_only": 38,
+   "n": 110,
+   "official_only": 61,
+   "press_only": 40,
    "prev": 149,
-   "route_unknown": 66,
+   "route_unknown": 71,
    "routes": {
     "credential": 3,
     "email_phishing": 9,
     "insider": 1,
     "misdirected": 1,
     "third_party": 7,
-    "unknown": 66,
+    "unknown": 71,
     "webapp_vuln": 18
    },
    "sectors": {
-    "education": 6,
-    "finance": 17,
-    "government": 15,
-    "healthcare": 22,
+    "education": 7,
+    "finance": 19,
+    "government": 16,
+    "healthcare": 21,
     "manufacturing": 5,
     "other": 7,
-    "professional_services": 8,
+    "professional_services": 9,
     "retail": 7,
-    "technology": 18
+    "technology": 19
    },
    "types": {
     "bec": 1,
-    "data_breach": 84,
+    "data_breach": 88,
     "intrusion": 2,
-    "ransomware": 18
+    "ransomware": 19
    },
-   "vuln": 4,
+   "vuln": 5,
    "vulns_top": [
     {
      "c": "",
@@ -121263,38 +121515,44 @@
      "kev": false,
      "n": 1,
      "p": "eRAD"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "legacy server"
     }
    ],
-   "yoy": 83
+   "yoy": 86
   },
   "365": {
    "affected": {
     "buckets": {
      "100k": 45,
-     "10k": 136,
+     "10k": 135,
      "1k": 225,
      "1m": 24,
      "lt1k": 136
     },
-    "known": 566,
+    "known": 565,
     "max": 15000000,
-    "median": 4734,
-    "p90": 144532,
-    "sum": 103654622
+    "median": 4725,
+    "p90": 144669,
+    "sum": 103574101
    },
    "both": 19,
    "ch": {
-    "ca": 593,
-    "hhs": 566,
+    "ca": 595,
+    "hhs": 565,
     "me": 0,
-    "press": 92,
+    "press": 94,
     "sec8k": 21,
-    "stateag": 593
+    "stateag": 595
    },
-   "claim": 17,
-   "claim_checked": 524,
+   "claim": 18,
+   "claim_checked": 530,
    "ext_no": 41,
-   "ext_unknown": 1070,
+   "ext_unknown": 1073,
    "ext_yes": 69,
    "lag": {
     "by_ch": {
@@ -121326,11 +121584,11 @@
     "median": 98,
     "p90": 358
    },
-   "n": 1180,
-   "official_only": 1088,
-   "press_only": 73,
-   "prev": 825,
-   "route_unknown": 863,
+   "n": 1183,
+   "official_only": 1089,
+   "press_only": 75,
+   "prev": 822,
+   "route_unknown": 866,
    "routes": {
     "cloud_misconfig": 3,
     "credential": 24,
@@ -121340,27 +121598,27 @@
     "misdirected": 26,
     "physical": 4,
     "third_party": 50,
-    "unknown": 863,
+    "unknown": 866,
     "webapp_vuln": 42
    },
    "sectors": {
-    "education": 49,
-    "finance": 99,
-    "government": 41,
-    "healthcare": 702,
+    "education": 50,
+    "finance": 100,
+    "government": 42,
+    "healthcare": 700,
     "manufacturing": 25,
     "other": 50,
-    "professional_services": 78,
+    "professional_services": 79,
     "retail": 40,
-    "technology": 96
+    "technology": 97
    },
    "types": {
     "bec": 6,
-    "data_breach": 599,
-    "intrusion": 534,
-    "ransomware": 41
+    "data_breach": 602,
+    "intrusion": 533,
+    "ransomware": 42
    },
-   "vuln": 19,
+   "vuln": 20,
    "vulns_top": [
     {
      "c": "",
@@ -121423,7 +121681,7 @@
      "p": "Entra Connect Health"
     }
    ],
-   "yoy": 825
+   "yoy": 822
   },
   "7": {
    "affected": {
@@ -121442,17 +121700,17 @@
    },
    "both": 2,
    "ch": {
-    "ca": 17,
+    "ca": 20,
     "hhs": 0,
     "me": 0,
-    "press": 17,
+    "press": 15,
     "sec8k": 0,
-    "stateag": 17
+    "stateag": 20
    },
    "claim": 1,
-   "claim_checked": 32,
+   "claim_checked": 33,
    "ext_no": 0,
-   "ext_unknown": 24,
+   "ext_unknown": 25,
    "ext_yes": 8,
    "lag": {
     "by_ch": {
@@ -121474,33 +121732,34 @@
     "median": 58,
     "p90": 125
    },
-   "n": 32,
-   "official_only": 15,
-   "press_only": 15,
-   "prev": 28,
-   "route_unknown": 20,
+   "n": 33,
+   "official_only": 18,
+   "press_only": 13,
+   "prev": 30,
+   "route_unknown": 21,
    "routes": {
     "credential": 2,
     "email_phishing": 2,
     "third_party": 2,
-    "unknown": 20,
+    "unknown": 21,
     "webapp_vuln": 6
    },
    "sectors": {
     "education": 4,
-    "finance": 4,
+    "finance": 5,
     "government": 5,
     "healthcare": 10,
     "manufacturing": 2,
+    "professional_services": 1,
     "retail": 1,
-    "technology": 6
+    "technology": 5
    },
    "types": {
     "bec": 1,
-    "data_breach": 26,
-    "ransomware": 5
+    "data_breach": 28,
+    "ransomware": 4
    },
-   "vuln": 2,
+   "vuln": 3,
    "vulns_top": [
     {
      "c": "",
@@ -121513,9 +121772,15 @@
      "kev": false,
      "n": 1,
      "p": "NemesIIS"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "legacy server"
     }
    ],
-   "yoy": 22
+   "yoy": 23
   },
   "90": {
    "affected": {
@@ -121534,23 +121799,23 @@
    },
    "both": 18,
    "ch": {
-    "ca": 194,
+    "ca": 193,
     "hhs": 149,
     "me": 0,
-    "press": 91,
+    "press": 93,
     "sec8k": 2,
-    "stateag": 194
+    "stateag": 193
    },
-   "claim": 16,
-   "claim_checked": 394,
+   "claim": 17,
+   "claim_checked": 395,
    "ext_no": 18,
-   "ext_unknown": 334,
+   "ext_unknown": 335,
    "ext_yes": 42,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 108,
-      "median": 69,
+      "known": 107,
+      "median": 65,
       "p90": 302
      },
      "hhs": {
@@ -121562,20 +121827,20 @@
     "hist": {
      "31_60": 29,
      "61_90": 12,
-     "8_30": 21,
-     "91_180": 19,
-     "gt180": 27,
+     "8_30": 22,
+     "91_180": 18,
+     "gt180": 26,
      "lt8": 0
     },
-    "known": 108,
-    "median": 69,
+    "known": 107,
+    "median": 65,
     "p90": 302
    },
-   "n": 394,
-   "official_only": 303,
-   "press_only": 73,
-   "prev": 288,
-   "route_unknown": 268,
+   "n": 395,
+   "official_only": 302,
+   "press_only": 75,
+   "prev": 286,
+   "route_unknown": 269,
    "routes": {
     "cloud_misconfig": 1,
     "credential": 10,
@@ -121585,27 +121850,27 @@
     "misdirected": 13,
     "physical": 2,
     "third_party": 18,
-    "unknown": 268,
+    "unknown": 269,
     "webapp_vuln": 31
    },
    "sectors": {
     "education": 28,
     "finance": 34,
-    "government": 27,
+    "government": 28,
     "healthcare": 194,
     "manufacturing": 9,
-    "other": 15,
+    "other": 14,
     "professional_services": 26,
     "retail": 16,
-    "technology": 45
+    "technology": 46
    },
    "types": {
     "bec": 6,
     "data_breach": 232,
     "intrusion": 125,
-    "ransomware": 31
+    "ransomware": 32
    },
-   "vuln": 13,
+   "vuln": 14,
    "vulns_top": [
     {
      "c": "",
@@ -121668,7 +121933,7 @@
      "p": "GL.iNet"
     }
    ],
-   "yoy": 217
+   "yoy": 219
   },
   "all": {
    "affected": {
@@ -121687,24 +121952,24 @@
    },
    "both": 19,
    "ch": {
-    "ca": 1785,
+    "ca": 1789,
     "hhs": 922,
     "me": 0,
-    "press": 92,
+    "press": 94,
     "sec8k": 65,
-    "stateag": 1785
+    "stateag": 1789
    },
-   "claim": 17,
-   "claim_checked": 524,
+   "claim": 18,
+   "claim_checked": 530,
    "ext_no": 95,
-   "ext_unknown": 2470,
+   "ext_unknown": 2476,
    "ext_yes": 181,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 965,
+      "known": 966,
       "median": 122,
-      "p90": 349
+      "p90": 348
      },
      "hhs": {
       "known": 63,
@@ -121720,20 +121985,20 @@
     "hist": {
      "31_60": 171,
      "61_90": 107,
-     "8_30": 87,
+     "8_30": 88,
      "91_180": 255,
      "gt180": 336,
      "lt8": 9
     },
-    "known": 965,
+    "known": 966,
     "median": 122,
-    "p90": 349
+    "p90": 348
    },
-   "n": 2746,
-   "official_only": 2654,
-   "press_only": 73,
+   "n": 2752,
+   "official_only": 2658,
+   "press_only": 75,
    "prev": null,
-   "route_unknown": 2030,
+   "route_unknown": 2036,
    "routes": {
     "cloud_misconfig": 9,
     "credential": 74,
@@ -121743,27 +122008,27 @@
     "misdirected": 57,
     "physical": 8,
     "third_party": 128,
-    "unknown": 2030,
+    "unknown": 2036,
     "webapp_vuln": 98
    },
    "sectors": {
-    "education": 143,
-    "finance": 307,
-    "government": 87,
+    "education": 144,
+    "finance": 309,
+    "government": 88,
     "healthcare": 1344,
     "manufacturing": 68,
     "other": 211,
-    "professional_services": 215,
+    "professional_services": 216,
     "retail": 112,
-    "technology": 259
+    "technology": 260
    },
    "types": {
     "bec": 6,
-    "data_breach": 1729,
+    "data_breach": 1734,
     "intrusion": 890,
-    "ransomware": 121
+    "ransomware": 122
    },
-   "vuln": 69,
+   "vuln": 70,
    "vulns_top": [
     {
      "c": "",

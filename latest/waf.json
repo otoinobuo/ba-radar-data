@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-23. https://ba-cybersecurity.com/radar/waf/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-24. https://ba-cybersecurity.com/radar/waf/ .",
   "data": "https://ba-cybersecurity.com/radar/waf/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,16 +11,16 @@
   "publisher": "ba-cybersecurity.com",
   "title": "WAF Rule Watch"
  },
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "coverage": {
-  "any": 26,
-  "kev90": 142,
+  "any": 25,
+  "kev90": 143,
   "per_vendor": {
    "akamai": 0,
    "aws": 5,
    "azure": 0,
-   "cloudflare": 17,
-   "crowdsec": 15,
+   "cloudflare": 16,
+   "crowdsec": 14,
    "crs": 2,
    "gcp": 1,
    "imperva": 6,
@@ -29,6 +29,78 @@
   "radar_obs": 23,
   "radar_only": 14,
   "rows": [
+   {
+    "added": "2026-12-23",
+    "c": "CVE-2026-156442",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Quantum CatDV",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-23",
+    "c": "CVE-2026-156441",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Quantum CatDV",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-23",
+    "c": "CVE-2026-144980",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Six Apart Movable Type",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-23",
+    "c": "CVE-2026-125615",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Six Apart Movable Type",
+    "src": "kev"
+   },
    {
     "added": "2026-12-22",
     "c": "CVE-2026-145459",
@@ -2718,68 +2790,6 @@
     "src": "kev"
    },
    {
-    "added": "2026-09-25",
-    "c": "CVE-2026-87902",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": {
-      "d": "2026-09-25",
-      "t": "WAF - WAF Release - 2026-09-25 - Emergency",
-      "u": "https://developers.cloudflare.com/changelog/post/2026-09-25-emergency-waf-release/"
-     },
-     "crowdsec": {
-      "d": "2026-09-23",
-      "t": "CVE-2026-87902 (#1904)",
-      "u": "https://github.com/crowdsecurity/hub/commit/bc436a0970c672b2d6707be43a8566d1364ce7d4"
-     },
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "WordPress Core",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-25",
-    "c": "CVE-2026-67279",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "MikroTik RouterOS",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-25",
-    "c": "CVE-2026-65660",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Microsoft SharePoint",
-    "src": "kev"
-   },
-   {
     "added": "",
     "c": "CVE-2026-72898",
     "cov": {
@@ -3096,12 +3106,12 @@
     "src": "radar"
    }
   ],
-  "targets": 156
+  "targets": 157
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-23T01:30:41Z",
+ "generated": "2026-12-24T01:30:40Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -3246,8 +3256,8 @@
  ],
  "totals": {
   "items_all": 468,
-  "n30": 42,
-  "n90": 142,
+  "n30": 39,
+  "n90": 140,
   "since": "2022-02-01",
   "vendors30": 6
  },
@@ -4777,31 +4787,6 @@
    "u": "https://www.imperva.com/blog/new-remote-dos-attacks-against-graphql-java/",
    "v": "imperva",
    "ver": ""
-  },
-  {
-   "cve": [
-    "CVE-2025-66414",
-    "CVE-2025-53967"
-   ],
-   "d": "2026-09-25",
-   "k": "cve_coverage",
-   "t": "From Debugging to Code Execution: RCE in Microsoft DevLabs’ DebugMCP?",
-   "u": "https://www.imperva.com/blog/from-debugging-to-code-execution-rce-in-microsoft-devlabs-debugmcp/",
-   "v": "imperva",
-   "ver": ""
-  },
-  {
-   "cve": [
-    "CVE-2026-87902",
-    "CVE-2026-42018",
-    "CVE-2026-82329"
-   ],
-   "d": "2026-09-25",
-   "k": "rules_update",
-   "t": "WAF - WAF Release - 2026-09-25 - Emergency",
-   "u": "https://developers.cloudflare.com/changelog/post/2026-09-25-emergency-waf-release/",
-   "v": "cloudflare",
-   "ver": "2026-09-25 Emergency"
   }
  ],
  "vendor_table": [
@@ -4815,8 +4800,8 @@
    "last": "2026-12-22",
    "lt": "Rules, WAF - Add response headers to block responses and custom errors",
    "lu": "https://developers.cloudflare.com/changelog/post/2026-12-22-custom-response-headers/",
-   "n30": 14,
-   "n90": 48,
+   "n30": 12,
+   "n90": 47,
    "name": "Cloudflare",
    "v": "cloudflare",
    "ver": ""
@@ -4900,7 +4885,7 @@
    "lt": "Imperva Protects Against CVE-2026-151070 and CVE-2026-151113 PHP Vulnerabilities",
    "lu": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-151070-and-cve-2026-151113-php-vulnerabilities/",
    "n30": 5,
-   "n90": 19,
+   "n90": 18,
    "name": "Imperva",
    "v": "imperva",
    "ver": ""
@@ -4927,7 +4912,7 @@
    "last": "2026-12-21",
    "lt": "Add vpatch for CVE-2026-58115 (Node-RED unauthenticated RCE via POST /flows) (#2069)",
    "lu": "https://github.com/crowdsecurity/hub/commit/51b27faca2f2081135c04868600f615e04d7f76b",
-   "n30": 11,
+   "n30": 10,
    "n90": 26,
    "name": "CrowdSec",
    "v": "crowdsec",
