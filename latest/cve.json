@@ -235,8 +235,8 @@
    "category": "webapp",
    "cvss": 7.7,
    "cvss_disp": "7.7",
-   "epss": 0.00457,
-   "epss_disp": "0%",
+   "epss": 0.00868,
+   "epss_disp": "1%",
    "id": "CVE-2026-156442",
    "kev": 1,
    "kev_date": "2026-12-23",
@@ -251,7 +251,7 @@
    "category": "webapp",
    "cvss": 9.1,
    "cvss_disp": "9.1",
-   "epss": 0.00817,
+   "epss": 0.01404,
    "epss_disp": "1%",
    "id": "CVE-2026-156441",
    "kev": 1,
@@ -267,8 +267,8 @@
    "category": "webapp",
    "cvss": 9.3,
    "cvss_disp": "9.3",
-   "epss": 0.26413,
-   "epss_disp": "26%",
+   "epss": 0.74634,
+   "epss_disp": "75%",
    "id": "CVE-2026-125615",
    "kev": 1,
    "kev_date": "2026-12-23",
@@ -283,7 +283,7 @@
    "category": "webapp",
    "cvss": 8.7,
    "cvss_disp": "8.7",
-   "epss": 0.00759,
+   "epss": 0.01172,
    "epss_disp": "1%",
    "id": "CVE-2026-144980",
    "kev": 1,
@@ -491,8 +491,8 @@
    "category": "webapp",
    "cvss": 10.0,
    "cvss_disp": "10.0",
-   "epss": 0.93641,
-   "epss_disp": "94%",
+   "epss": 0.91756,
+   "epss_disp": "92%",
    "id": "CVE-2025-59528",
    "kev": 0,
    "kev_date": "",
@@ -520,7 +520,7 @@
    "vendor": "F5"
   }
  ],
- "generated": "2026-12-24T04:32:02Z",
+ "generated": "2026-12-25T04:30:24Z",
  "monthly": [
   {
    "kev": 16,
@@ -630,7 +630,7 @@
   {
    "kev": 43,
    "month": "2026-09",
-   "total": 14923
+   "total": 14920
   },
   {
    "kev": 36,

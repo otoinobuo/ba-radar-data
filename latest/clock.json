@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). 悪用された脆弱性の何割に、何日で日本の注意喚起が出ているか, data as of 2026-12-23. https://ba-cybersecurity.com/radar/clock/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). 悪用された脆弱性の何割に、何日で日本の注意喚起が出ているか, data as of 2026-12-24. https://ba-cybersecurity.com/radar/clock/ .",
   "data": "https://ba-cybersecurity.com/radar/clock/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,17 +11,17 @@
   "publisher": "ba-cybersecurity.com",
   "title": "悪用された脆弱性の何割に、何日で日本の注意喚起が出ているか"
  },
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "definitions": "悪用確認クロックの集計 (定義 v1、2026-11-28)。collect.py の出力から計算し、結果に定義と元データの版を書く。\n\n定義 (v1)\n- 悪用確認日 = CISA KEV の dateAdded (米国東部の日付)。攻撃開始日ではない。実際の攻撃はこれより前のことがある。\n- 公開日     = CVE.org の datePublished (UTC 時刻) を米国東部の日付にしたもの。\n- 攻撃側 (公開 -> 悪用確認) = 悪用確認日 - 公開日 [日]。0 以下は「公開日かそれ以前に悪用が確認された」。\n- 日本の注意喚起日 = その CVE に言及した JPCERT/CC 注意喚起の初出 (公開) 日 (日本の日付)。\n    文書の更新で後から CVE が足された場合も初出日を使う (速く見える側に偏る。限界として明記)。\n    CVE 番号を書いていない注意喚起は、本文と CVE 記録で同じ脆弱性と確かめたものだけ jp_manual.json で対応させる。\n- 防御側 (悪用確認 -> 日本の注意喚起) = 注意喚起日(JST) - 悪用確認日(ET) [日]。日付どうしの差なので ±1 日の誤差がある。\n    負 = 先回り (日本が KEV より先に警告)。0〜30 = 30 日以内。31 以上 = 遅れて。なし = 未。\n- 主指標 = 月ごと (悪用確認月) の「30 日以内到達率」= (先回り + 0〜30 日) / その月の KEV 追加件数。未も分母に入る。\n    悪用確認から 30 日たっていない件が残る月は暫定。",
- "generated": "2026-12-24T04:32:08Z",
+ "generated": "2026-12-25T04:30:26Z",
  "headline": {
   "alerted": 81,
   "by_next_day": 65,
   "reach30": 77,
   "reach30_pct": 13,
-  "recent30": 77,
+  "recent30": 75,
   "recent30_alerted": 7,
-  "settled": 589,
+  "settled": 591,
   "spark_months": [
    "2025-11",
    "2025-12",
@@ -53,12 +53,12 @@
  },
  "license": "CC BY 4.0",
  "meta": {
-  "computed": "2026-12-23",
+  "computed": "2026-12-24",
   "definition": "v1 (2026-11-28)",
   "jpcert_alerts": 124,
   "kev_catalog_version": "2026.12.23",
   "kev_sha256": "9be6e746cb8eaa5c",
-  "kev_snapshot": "kev-20261224.json",
+  "kev_snapshot": "kev-20261225.json",
   "manual_map": 3
  },
  "monthly": [
@@ -1641,7 +1641,7 @@
    "product": "MONAI Label",
    "published": "2026-11-20",
    "ransomware": "Unknown",
-   "settled": false,
+   "settled": true,
    "vendor": "Project MONAI"
   },
   {
@@ -1657,7 +1657,7 @@
    "product": "MailAssure",
    "published": "2026-11-22",
    "ransomware": "Unknown",
-   "settled": false,
+   "settled": true,
    "vendor": "N-able"
   },
   {
