@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-25",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-23. https://ba-cybersecurity.com/radar/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-25. https://ba-cybersecurity.com/radar/ .",
   "data": "https://ba-cybersecurity.com/radar/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,8 +11,423 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-23T23:56:27Z",
+ "generated": "2026-12-25T00:10:31Z",
  "incidents": [
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-11",
+     "t": "不正アクセスによるお客様情報の漏洩に関するお詫びとお知らせ",
+     "u": "https://aqlife.co.jp/post20261211"
+    },
+    {
+     "d": "2026-12-13",
+     "t": "【第二報】不正アクセスによるお客様情報の漏洩に関するお詫びとご報告",
+     "u": "https://aqlife.co.jp/post20261213-2"
+    }
+   ],
+   "o": "株式会社AQライフ",
+   "oe": "AQ Life",
+   "on": "https://aqlife.co.jp/post20261211",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-25",
+     "t": "Web請求サービス「EGG-NAVI」に不正アクセス、NemesIISを悪用",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "【お詫び】ブランドサイトへの不正アクセスによる取引先様個人情報の漏えいについて",
+     "u": "https://www.finetrack.com/news/post-107292"
+    }
+   ],
+   "o": "株式会社finetrack",
+   "oe": "finetrack",
+   "on": "https://www.finetrack.com/news/post-107292",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-25",
+     "t": "2016年当時のメディア関係者メーリングリストの情報が漏えい ～ finetrackブランドサイトに不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/25/57164.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-11-16",
+     "t": "当社システムへの不正アクセスおよび個人情報漏えいの可能性に関するお詫びとお知らせ（初報）",
+     "u": "https://www.hankoya.org/contents/press/20261116.html"
+    },
+    {
+     "d": "2026-12-07",
+     "t": "当社システムへの不正アクセスおよび個人情報漏えいの可能性に関するお詫びとお知らせ（第3報）",
+     "u": "https://www.hankoya.org/contents/press/20261207.html"
+    },
+    {
+     "d": "2026-12-14",
+     "t": "当社システムへの不正アクセスおよび個人情報漏えいの可能性に関するお詫びとお知らせ（第4報）",
+     "u": "https://www.hankoya.org/contents/press/20261214.html"
+    }
+   ],
+   "o": "ハンコヤドットコム",
+   "oe": "Hankoya Dot Com",
+   "on": "https://www.hankoya.org/contents/press/20261116.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-25",
+     "t": "印影データ漏えいの事実は確認されず ～「ハンコヤドットコム」に不正アクセス 8,220件のカード情報が漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/25/57162.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "「WADAX byGMO」の「あんしんWPサーバー」への不正アクセスによるお客さま情報の漏えいにつきまして",
+     "u": "https://www.gmogshd.com/news/news-17676"
+    }
+   ],
+   "o": "GMOグローバルサイン・ホールディングス株式会社",
+   "oe": "GMO GlobalSign Holdings K.K.",
+   "on": "https://www.gmogshd.com/news/news-17676",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-25",
+     "t": "レンタルサーバサービス「WADAX byGMO」の「あんしんWPサーバー」に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/25/57160.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "o": "シヤチハタ",
+   "oe": "Shachihata Inc.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-24",
+     "t": "通販サイトで個人情報流出の可能性、調査を実施 - シヤチハタ",
+     "u": "https://www.security-next.com/194651"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "o": "ファンケル",
+   "oe": "Fancl Corporation",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-24",
+     "t": "ファンケルの通販サイト、個人情報が流出",
+     "u": "https://www.security-next.com/194539"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "o": "アイリスオーヤマ",
+   "oe": "Iris Ohyama Inc.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-24",
+     "t": "アイリスオーヤマ通販サイト、侵害原因はレビュー機能の脆弱性",
+     "u": "https://www.security-next.com/194687"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-24",
+     "t": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第二報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261224503078.pdf"
+    }
+   ],
+   "o": "ベーシック",
+   "oe": "Basic Inc.",
+   "on": "https://www.release.tdnet.info/inbs/140120261224503078.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-24",
+     "t": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第二報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261224503078.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-24",
+     "t": "cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第1報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261224502901.pdf"
+    }
+   ],
+   "o": "FIXER",
+   "oe": "FIXER",
+   "on": "https://www.release.tdnet.info/inbs/140120261224502901.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-24",
+     "t": "cloud.configの運用レポート作成ツールおよび クラウド版GaiXerへの不正アクセスに関するお知らせ（第1報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261224502901.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "o": "サードウェーブ",
+   "oe": "THIRDWAVE Corporation",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-24",
+     "t": "ドスパラ運営のサードウェーブが不正アクセスを受け727万5,328人分の情報漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/121549"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "LivePocket株式会社 お知らせ",
+     "u": "https://www.livepocket.co.jp/news/88"
+    }
+   ],
+   "o": "LivePocket",
+   "oe": "LivePocket",
+   "on": "https://www.livepocket.co.jp/news/88",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-24",
+     "t": "LivePocketがメール配信委託先経由の不正アクセスでメールアドレス1,039万件余の漏えいを発表",
+     "u": "https://cybersecurity-jp.com/news/121546"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "no"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-24",
+     "t": "松屋公式アプリの管理システムに対する第三者からの不正アクセスによる個人情報漏えいに関するお知らせ（第２報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261224502492.pdf"
+    }
+   ],
+   "o": "松屋フーズHD",
+   "oe": "Matsuya Foods Holdings Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261224502492.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-24",
+     "t": "松屋公式アプリの管理システムに対する第三者からの不正アクセスによる個人情報漏えいに関するお知らせ（第２報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261224502492.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-24",
+     "t": "不正アクセスによるシステム障害に関する最終調査結果のご報告とお詫び（確報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261222500557.pdf"
+    }
+   ],
+   "o": "Joshin",
+   "oe": "Joshin",
+   "on": "https://www.release.tdnet.info/inbs/140120261222500557.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-24",
+     "t": "不正アクセスによるシステム障害に関する最終調査結果のご報告とお詫び（確報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261222500557.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-24",
+     "t": "EQCS-Netへの不正アクセスに関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261224502681.pdf"
+    }
+   ],
+   "o": "栄研化",
+   "oe": "Eiken Chemical Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261224502681.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-24",
+     "t": "EQCS-Netへの不正アクセスに関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261224502681.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "o": "きらやか銀行",
+   "oe": "Kirayaka Bank",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-24",
+     "t": "きらやか銀行と仙台銀行がTOPPAN管理システムへの不正アクセスで特設ページに切替",
+     "u": "https://cybersecurity-jp.com/news/121475"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-23",
+     "t": "サントリーグループ、不正アクセスで13万人超の個人情報漏えいの恐れ　従業員と家族（ビジネス+IT）",
+     "u": "https://www.sbbit.jp/article/cont1/189608"
+    }
+   ],
+   "o": "サントリーHD",
+   "oe": "Suntory Holdings Limited",
+   "on": "https://www.sbbit.jp/article/cont1/189608",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-24",
+     "t": "サントリーHDが出荷管理サーバーへの不正アクセスで従業員や家族ら13万人超の情報漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/121494"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-24",
+     "t": "サントリーでシステム侵害 - 個人情報が流出、出荷にも一時影響",
+     "u": "https://www.security-next.com/194656"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-24",
+   "ls": "none_found",
+   "o": "じゃんぱら",
+   "oe": "Janpara",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-24",
+     "t": "じゃんぱらが委託先経由の不正アクセスで78万673件の個人情報漏えいを発表",
+     "u": "https://cybersecurity-jp.com/news/121493"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "no"
+  },
   {
    "d": "2026-12-24",
    "ls": "unchecked",
@@ -28,8 +443,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-24",
@@ -178,7 +593,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "credential",
    "x": "unknown"
   },
   {
@@ -810,6 +1225,12 @@
      "p": "2026-12-23",
      "t": "ドンキの電子マネー「majica」の問い合わせ記録74万8,515件が漏えい 不正アクセス受け複数DBに侵入",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/23/57140.html"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-24",
+     "t": "電子マネー「majica」関連サーバに不正アクセス - ドンキ親会社",
+     "u": "https://www.security-next.com/194602"
     }
    ],
    "t": "unauthorized_access",
@@ -1072,6 +1493,12 @@
      "p": "2026-12-20",
      "t": "マイナポイント第2弾事務局で不正アクセス、問い合わせ記録など6万5,139件が漏えい",
      "u": "https://cybersecurity-jp.com/news/121155"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-25",
+     "t": "マイナポイント第2弾事務局に不正アクセス、個人情報漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/25/57166.html"
     }
    ],
    "t": "unauthorized_access",
@@ -1272,18 +1699,37 @@
   {
    "d": "2026-12-17",
    "ls": "unchecked",
+   "nn": [
+    {
+     "d": "2026-12-14",
+     "t": "不正アクセスによるお客様情報の閲覧可能性について",
+     "u": "https://www.justmyshop.com/top/info/info_2026121401.html"
+    },
+    {
+     "d": "",
+     "t": "ジャストシステム",
+     "u": "https://www.justsystems.com/jp"
+    }
+   ],
    "o": "Just MyShop",
    "oe": "Just MyShop",
-   "os": "candidate",
+   "on": "https://www.justmyshop.com/top/info/info_2026121401.html",
+   "os": "found",
    "s": [
     {
      "h": "security-next.com",
      "p": "2026-12-17",
      "t": "ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム",
      "u": "https://www.security-next.com/194213"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-25",
+     "t": "「Just MyShop」に不正アクセス、最大148万5,216件の会員情報が閲覧可能な状態に",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/25/57161.html"
     }
    ],
-   "t": "leak",
+   "t": "unauthorized_access",
    "v": "webapp",
    "x": "yes"
   },
@@ -1578,10 +2024,25 @@
      "p": "2026-12-16",
      "t": "当社クラウドサービス「アタボー５」における不正アクセスおよびランサムウェア侵入の発生報告",
      "u": "https://www.release.tdnet.info/inbs/140120261216597855.pdf"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-25",
+     "t": "法人向け集計サービス「アタボー5 on Azure」顧客2社でIISの脆弱性を突いた不正アクセスとランサムウェア侵入を確認",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/25/57169.html"
     }
    ],
    "t": "ransomware",
    "v": "credential",
+   "vl": [
+    {
+     "b": "report",
+     "c": "",
+     "p": "IIS",
+     "s": "https://scan.netsecurity.ne.jp/article/2026/12/25/57169.html",
+     "v": ""
+    }
+   ],
    "x": "yes"
   },
   {
@@ -1607,6 +2068,11 @@
      "d": "2026-12-08",
      "t": "Josysサービスの段階的な再開のお知らせ",
      "u": "https://www.josys.com/jp/news/news-20261208-service-resumption"
+    },
+    {
+     "d": "2026-12-15",
+     "t": "一部の業務用端末への不正アクセスについて",
+     "u": "https://colopl.co.jp/news/other/2026121502.php"
     }
    ],
    "o": "コロプラ",
@@ -1619,6 +2085,12 @@
      "p": "2026-12-16",
      "t": "ジョーシスへの不正アクセスとコロプラへの波及についてまとめてみた",
      "u": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-25",
+     "t": "コロプラの業務用端末に不正アクセス、「ジョーシス」で窃取された認証情報が用いられる",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html"
     }
    ],
    "t": "unauthorized_access",
@@ -2057,9 +2529,14 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "",
+     "d": "2026-12-19",
      "t": "ヨドバシカメラ 公式お知らせ",
      "u": "https://global.yodobashi/announcement/2382"
+    },
+    {
+     "d": "2026-12-19",
+     "t": "【重要】不正アクセスに関するご案内を装ったフィッシングメールにご注意ください",
+     "u": "https://global.yodobashi/announcement/2387"
     }
    ],
    "o": "ヨドバシカメラ",
@@ -2072,6 +2549,12 @@
      "p": "2026-12-14",
      "t": "ヨドバシカメラが外部連携システムへの不正アクセスでメールアドレス1,043万件の流出を発表",
      "u": "https://cybersecurity-jp.com/news/120846"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-25",
+     "t": "案内メールを模倣したフィッシングメールを多数確認 ～ ヨドバシカメラに不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/25/57163.html"
     }
    ],
    "t": "unauthorized_access",
@@ -2874,6 +3357,12 @@
      "p": "2026-12-10",
      "t": "学研HDのGakken IDに不正アクセス 最大262万5,279件の個人情報漏えい",
      "u": "https://cybersecurity-jp.com/news/120645"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-24",
+     "t": "グループ共通のIDサービスに不正アクセス - 学研HD",
+     "u": "https://www.security-next.com/194699"
     }
    ],
    "t": "unauthorized_access",
@@ -3212,7 +3701,7 @@
    ],
    "o": "日本サッカー協会",
    "oe": "Japan Football Association",
-   "on": "https://www.jfa.jp/news/00036942",
+   "on": "https://www.jfa.jp/about_jfa/news/00036934",
    "os": "found",
    "s": [
     {
@@ -3359,6 +3848,12 @@
      "p": "2026-12-09",
      "t": "（経過開示）外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ（第二報）",
      "u": "https://www.release.tdnet.info/inbs/140120261209593628.pdf"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-24",
+     "t": "（経過開示）外部委託先システムへの不正アクセスの発生及び情報漏洩に関するお知らせ（第三報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261224502419.pdf"
     }
    ],
    "t": "unauthorized_access",
@@ -3861,6 +4356,12 @@
      "p": "2026-12-07",
      "t": "当社が提供するシステムへの不正アクセス及びお客様情報の漏えいの可能性に関するお知らせ",
      "u": "https://www.release.tdnet.info/inbs/140120261207592730.pdf"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-24",
+     "t": "当社が提供する「教育研修事業総合サイト」向けシステムへの不正アクセスに関するお詫びとお知らせ（速報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261224502838.pdf"
     }
    ],
    "t": "unauthorized_access",
@@ -5837,6 +6338,18 @@
      "p": "2026-12-08",
      "t": "株式会社パルコデジタルマーケティングのシステムへの不正アクセスによるサービスの一時停止および個人情報等の漏えいの可能性に関するお詫びとお知らせ",
      "u": "https://www.release.tdnet.info/inbs/140120261208593210.pdf"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-24",
+     "t": "株式会社大丸松坂屋百貨店のシステムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261224502754.pdf"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-24",
+     "t": "株式会社パルコデジタルマーケティングのシステムへの不正アクセスによるサービスの一時停止および個人情報等の漏えいの可能性に関するお詫びとお知らせ(第二報)",
+     "u": "https://www.release.tdnet.info/inbs/140120261224502760.pdf"
     }
    ],
    "t": "unauthorized_access",
@@ -17096,18 +17609,13 @@
    "nn": [
     {
      "d": "",
-     "t": "当社サーバーへの不正アクセスによるお知らせ",
-     "u": "https://www.sklg.co.jp/news/%e5%bd%93%e7%a4%be%e3%82%b5%e3%83%bc%e3%83%90%e3%83%bc%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b"
-    },
-    {
-     "d": "",
      "t": "当社サーバーへの不正アクセスによるお知らせとお詫び（第２報）",
      "u": "https://www.sklg.co.jp/news/%e5%bd%93%e7%a4%be%e3%82%b5%e3%83%bc%e3%83%90%e3%83%bc%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%81%a8"
     }
    ],
    "o": "エスケーロジ",
    "oe": "SK Logic",
-   "on": "https://www.sklg.co.jp/news/%e5%bd%93%e7%a4%be%e3%82%b5%e3%83%bc%e3%83%90%e3%83%bc%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
+   "on": "https://www.sklg.co.jp/news/%e5%bd%93%e7%a4%be%e3%82%b5%e3%83%bc%e3%83%90%e3%83%bc%e3%81%b8%e3%81%ae%e4%b8%8d%e6%ad%a3%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9%e3%81%ab%e3%82%88%e3%82%8b%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%81%a8",
    "os": "found",
    "s": [
     {

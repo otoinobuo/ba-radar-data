@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-24. https://ba-cybersecurity.com/radar/waf/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-25. https://ba-cybersecurity.com/radar/waf/ .",
   "data": "https://ba-cybersecurity.com/radar/waf/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "WAF Rule Watch"
  },
- "asof": "2026-12-24",
+ "asof": "2026-12-25",
  "coverage": {
   "any": 25,
   "kev90": 143,
@@ -26,8 +26,8 @@
    "imperva": 6,
    "wafcharm": 7
   },
-  "radar_obs": 23,
-  "radar_only": 14,
+  "radar_obs": 24,
+  "radar_only": 15,
   "rows": [
    {
     "added": "2026-12-23",
@@ -451,7 +451,7 @@
      "aws": {
       "d": "2026-12-11",
       "t": "Windows operating system managed rule group : Released static version 2.8 of this rule group.",
-      "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-11-e8326676fa"
+      "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-11-bde59bab72"
      },
      "azure": null,
      "cloudflare": {
@@ -895,7 +895,7 @@
      "aws": {
       "d": "2026-12-11",
       "t": "Windows operating system managed rule group : Released static version 2.8 of this rule group.",
-      "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-11-e8326676fa"
+      "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-11-bde59bab72"
      },
      "azure": null,
      "cloudflare": {
@@ -1017,7 +1017,7 @@
      "aws": {
       "d": "2026-12-08",
       "t": "Windows operating system managed rule group : Released static version 2.7 of this rule group.",
-      "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-08-ba09d4bf9c"
+      "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-08-851e6f0e92"
      },
      "azure": null,
      "cloudflare": {
@@ -2975,6 +2975,26 @@
    },
    {
     "added": "",
+    "c": "CVE-2026-126983",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [
+     "us"
+    ],
+    "p": "SMB",
+    "src": "radar"
+   },
+   {
+    "added": "",
     "c": "CVE-2026-118737",
     "cov": {
      "akamai": null,
@@ -3106,12 +3126,12 @@
     "src": "radar"
    }
   ],
-  "targets": 157
+  "targets": 158
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-24T01:30:40Z",
+ "generated": "2026-12-25T01:30:19Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -3255,13 +3275,24 @@
   }
  ],
  "totals": {
-  "items_all": 468,
-  "n30": 39,
-  "n90": 140,
+  "items_all": 472,
+  "n30": 43,
+  "n90": 144,
   "since": "2022-02-01",
   "vendors30": 6
  },
  "updates": [
+  {
+   "cve": [
+    "CVE-2026-142748"
+   ],
+   "d": "2026-12-23",
+   "k": "rules_update",
+   "t": "Windows operating system managed rule group : Released static version 2.9 of this rule group.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-23-d6846d6980",
+   "v": "aws",
+   "ver": "2.9"
+  },
   {
    "cve": [],
    "d": "2026-12-22",
@@ -3287,6 +3318,17 @@
    "t": "Rules, WAF - Add response headers to block responses and custom errors",
    "u": "https://developers.cloudflare.com/changelog/post/2026-12-22-custom-response-headers/",
    "v": "cloudflare",
+   "ver": ""
+  },
+  {
+   "cve": [
+    "CVE-2026-42271"
+   ],
+   "d": "2026-12-21",
+   "k": "rules_update",
+   "t": "Add vpatch for CVE-2026-42271 (LiteLLM unauthenticated RCE via MCP stdio server test) (#2075)",
+   "u": "https://github.com/crowdsecurity/hub/commit/2d3399dde5a8ca4f7b4a027331a47ede4235c7ac",
+   "v": "crowdsec",
    "ver": ""
   },
   {
@@ -3466,6 +3508,19 @@
   },
   {
    "cve": [
+    "CVE-2026-105519",
+    "CVE-2026-145705",
+    "CVE-2026-142748"
+   ],
+   "d": "2026-12-11",
+   "k": "rules_update",
+   "t": "Windows operating system managed rule group : Released static version 2.8 of this rule group.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-11-bde59bab72",
+   "v": "aws",
+   "ver": "2.8"
+  },
+  {
+   "cve": [
     "CVE-2026-142748"
    ],
    "d": "2026-12-11",
@@ -3599,6 +3654,17 @@
    "u": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/",
    "v": "cloudflare",
    "ver": "scheduled 2026-12-15"
+  },
+  {
+   "cve": [
+    "CVE-2026-142748"
+   ],
+   "d": "2026-12-08",
+   "k": "rules_update",
+   "t": "Windows operating system managed rule group : Released static version 2.7 of this rule group.",
+   "u": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-08-851e6f0e92",
+   "v": "aws",
+   "ver": "2.7"
   },
   {
    "cve": [
@@ -4811,14 +4877,14 @@
    "k": [
     "rules_update"
    ],
-   "last": "2026-12-21",
-   "lt": "POSIX operating system managed rule group : Released static version 3.4 of this rule group.",
-   "lu": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-21-ba429de1fc",
-   "n30": 9,
-   "n90": 24,
+   "last": "2026-12-23",
+   "lt": "Windows operating system managed rule group : Released static version 2.9 of this rule group.",
+   "lu": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-changelog.html#2026-12-23-d6846d6980",
+   "n30": 12,
+   "n90": 27,
    "name": "AWS WAF",
    "v": "aws",
-   "ver": "3.4"
+   "ver": "2.9"
   },
   {
    "gap": 46,
@@ -4910,10 +4976,10 @@
     "rules_update"
    ],
    "last": "2026-12-21",
-   "lt": "Add vpatch for CVE-2026-58115 (Node-RED unauthenticated RCE via POST /flows) (#2069)",
-   "lu": "https://github.com/crowdsecurity/hub/commit/51b27faca2f2081135c04868600f615e04d7f76b",
-   "n30": 10,
-   "n90": 26,
+   "lt": "Add vpatch for CVE-2026-42271 (LiteLLM unauthenticated RCE via MCP stdio server test) (#2075)",
+   "lu": "https://github.com/crowdsecurity/hub/commit/2d3399dde5a8ca4f7b4a027331a47ede4235c7ac",
+   "n30": 11,
+   "n90": 27,
    "name": "CrowdSec",
    "v": "crowdsec",
    "ver": ""
