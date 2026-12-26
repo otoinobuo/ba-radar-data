@@ -21,7 +21,7 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-26T03:43:50Z",
+ "generated": "2026-12-26T04:12:09Z",
  "incidents": [
   {
    "a": null,
@@ -175,6 +175,76 @@
    ],
    "sec": "retail",
    "st": "",
+   "t": "data_breach",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-21",
+   "dd": "",
+   "id": 4108,
+   "nd": "",
+   "nn": [],
+   "o": "Ivanti",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-22",
+     "t": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+     "u": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-22",
+     "t": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+     "u": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-23",
+     "t": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+     "u": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/"
+    }
+   ],
+   "sec": "technology",
+   "st": "UT",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-21",
+   "dd": "",
+   "id": 4107,
+   "nd": "",
+   "nn": [],
+   "o": "W3C",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-23",
+     "t": "W3C resets all account passwords after hackers breach its systems",
+     "u": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    }
+   ],
+   "sec": "technology",
+   "st": "MA",
    "t": "data_breach",
    "v": "webapp_vuln",
    "vl": [],
@@ -392,6 +462,35 @@
    "v": "unknown",
    "vl": [],
    "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-18",
+   "dd": "",
+   "id": 4106,
+   "nd": "",
+   "nn": [],
+   "o": "ScyllaDB",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-24",
+     "t": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+     "u": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+    }
+   ],
+   "sec": "technology",
+   "st": "CA",
+   "t": "data_breach",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "yes"
   },
   {
    "a": null,
@@ -1353,6 +1452,70 @@
    "ch": [
     "press"
    ],
+   "cl": "unchecked",
+   "d": "2026-12-16",
+   "dd": "",
+   "id": 4105,
+   "nd": "",
+   "nn": [],
+   "o": "Redis",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-17",
+     "t": "Redis Development Systems Hacked, Customer Data Exposed",
+     "u": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-17",
+     "t": "Redis suffers security breach exposing customer database backups",
+     "u": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    }
+   ],
+   "sec": "technology",
+   "st": "CA",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-16",
+   "dd": "",
+   "id": 4104,
+   "nd": "",
+   "nn": [],
+   "o": "City of Moraine",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-17",
+     "t": "OH: City of Moraine investigating claimed cyberattack",
+     "u": "https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/"
+    }
+   ],
+   "sec": "government",
+   "st": "OH",
+   "t": "intrusion",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
    "cl": "no",
    "d": "2026-12-16",
    "dd": "",
@@ -1759,6 +1922,76 @@
    "st": "",
    "t": "data_breach",
    "v": "email_phishing",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-14",
+   "dd": "",
+   "id": 4103,
+   "nd": "",
+   "nn": [],
+   "o": "Yotpo",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-23",
+     "t": "Casio says Yotpo breach exposed 1.35 million customer records",
+     "u": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    }
+   ],
+   "sec": "technology",
+   "st": "NY",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-14",
+   "dd": "",
+   "id": 4102,
+   "nd": "",
+   "nn": [],
+   "o": "Barnes & Noble",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-15",
+     "t": "Barnes & Noble warns customers of data breach",
+     "u": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-15",
+     "t": "Barnes & Noble discloses data breach exposing customer info",
+     "u": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-23",
+     "t": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+     "u": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    }
+   ],
+   "sec": "retail",
+   "st": "",
+   "t": "data_breach",
+   "v": "third_party",
    "vl": [],
    "x": "unknown"
   },
@@ -2751,6 +2984,35 @@
    "cl": "unchecked",
    "d": "2026-12-07",
    "dd": "",
+   "id": 4101,
+   "nd": "",
+   "nn": [],
+   "o": "Fortra",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-08",
+     "t": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+     "u": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+    }
+   ],
+   "sec": "technology",
+   "st": "MN",
+   "t": "intrusion",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-07",
+   "dd": "",
    "id": 4073,
    "nd": "",
    "nn": [],
@@ -3027,6 +3289,41 @@
    "v": "third_party",
    "vl": [],
    "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-05",
+   "dd": "",
+   "id": 4100,
+   "nd": "",
+   "nn": [],
+   "o": "Mixpanel",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-05",
+     "t": "Mixpanel discloses new security breach impacting customers",
+     "u": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-07",
+     "t": "Mixpanel Resets Credentials in Response to Cyberattack",
+     "u": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/"
+    }
+   ],
+   "sec": "technology",
+   "st": "CA",
+   "t": "data_breach",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "yes"
   },
   {
    "a": null,
@@ -3392,6 +3689,35 @@
   },
   {
    "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-02",
+   "dd": "",
+   "id": 4099,
+   "nd": "",
+   "nn": [],
+   "o": "American Bar Association",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-03",
+     "t": "American Bar Association battles AI-powered cyberattack",
+     "u": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+    }
+   ],
+   "sec": "professional_services",
+   "st": "",
+   "t": "intrusion",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
    "bd": "2026-04-08",
    "ch": [
     "ca"
@@ -3578,6 +3904,35 @@
    "sec": "technology",
    "st": "",
    "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-01",
+   "dd": "",
+   "id": 4098,
+   "nd": "",
+   "nn": [],
+   "o": "Town of East Greenwich",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-02",
+     "t": "Cyberattack disrupts payments and permits in East Greenwich, Rhode Island",
+     "u": "https://databreaches.net/2026/12/02/cyberattack-disrupts-payments-and-permits-in-east-greenwich-rhode-island/"
+    }
+   ],
+   "sec": "government",
+   "st": "RI",
+   "t": "ransomware",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -4534,6 +4889,53 @@
   },
   {
    "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-11-23",
+   "dd": "",
+   "id": 4097,
+   "nd": "",
+   "nn": [],
+   "o": "Turnitin",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-24",
+     "t": "Turnitin discloses cyberattack affecting customer-facing systems",
+     "u": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-11-25",
+     "t": "Plagiarism Checker Turnitin Investigating Cyberattack",
+     "u": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-30",
+     "t": "Turnitin confirms student data exposed in education platform breach",
+     "u": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-01",
+     "t": "Hackers Exploit Turnitin Flaws, Access Systems for 54 Days",
+     "u": "https://databreaches.net/2026/12/01/hackers-exploit-turnitin-flaws-access-systems-for-54-days/"
+    }
+   ],
+   "sec": "education",
+   "st": "CA",
+   "t": "data_breach",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
    "bd": "2026-01-19",
    "ch": [
     "ca"
@@ -4573,6 +4975,70 @@
    "v": "unknown",
    "vl": [],
    "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-11-22",
+   "dd": "",
+   "id": 4096,
+   "nd": "",
+   "nn": [],
+   "o": "Acquia",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-04",
+     "t": "Acquia Data Breach Puts Customer Credentials at Risk",
+     "u": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+    }
+   ],
+   "sec": "technology",
+   "st": "MA",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-11-21",
+   "dd": "",
+   "id": 4095,
+   "nd": "",
+   "nn": [],
+   "o": "Rackspace",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-21",
+     "t": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+     "u": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-24",
+     "t": "Rackspace shuts down Spot cloud platform after security breach",
+     "u": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/"
+    }
+   ],
+   "sec": "technology",
+   "st": "TX",
+   "t": "data_breach",
+   "v": "credential",
+   "vl": [],
+   "x": "yes"
   },
   {
    "a": null,
@@ -4669,6 +5135,64 @@
     }
    ],
    "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-11-20",
+   "dd": "",
+   "id": 4094,
+   "nd": "",
+   "nn": [],
+   "o": "GlobeTopper",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-23",
+     "t": "GlobeTopper loses $2.5 million after hackers steal $70k in gift cards",
+     "u": "https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "intrusion",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-11-20",
+   "dd": "",
+   "id": 4093,
+   "nd": "",
+   "nn": [],
+   "o": "Carnegie Endowment for International Peace",
+   "on": "",
+   "s": [
+    {
+     "h": "therecord.media",
+     "p": "2026-11-24",
+     "t": "Carnegie Endowment for International Peace says third-party breach leaked donation info",
+     "u": "https://therecord.media/carnegie-endowment-data-breach"
+    }
+   ],
+   "sec": "professional_services",
+   "st": "",
+   "t": "data_breach",
+   "v": "third_party",
+   "vl": [],
+   "x": "unknown"
   },
   {
    "a": null,
@@ -5117,6 +5641,76 @@
    "sec": "government",
    "st": "",
    "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-11-17",
+   "dd": "",
+   "id": 4092,
+   "nd": "",
+   "nn": [],
+   "o": "Optimizely",
+   "on": "",
+   "s": [
+    {
+     "h": "therecord.media",
+     "p": "2026-11-17",
+     "t": "Website management platform Optimizely confirms hackers put malicious code into customer sites",
+     "u": "https://therecord.media/optimizely-malicious-code-customer-sites"
+    }
+   ],
+   "sec": "technology",
+   "st": "NY",
+   "t": "intrusion",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-11-17",
+   "dd": "",
+   "id": 4091,
+   "nd": "",
+   "nn": [],
+   "o": "N-able",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-11-20",
+     "t": "N-able Blames Service Disruption on Cyberattack",
+     "u": "https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-20",
+     "t": "N-able says recent security breach led to major service outage",
+     "u": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-11-23",
+     "t": "N-able Patches Critical Flaw Disclosed After Mail Assure Cyberattack",
+     "u": "https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/"
+    }
+   ],
+   "sec": "technology",
+   "st": "MA",
+   "t": "intrusion",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -6737,6 +7331,41 @@
    "v": "email_phishing",
    "vl": [],
    "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-11-10",
+   "dd": "",
+   "id": 4090,
+   "nd": "",
+   "nn": [],
+   "o": "Barracuda Networks",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-11-16",
+     "t": "Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks",
+     "u": "https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-16",
+     "t": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
+     "u": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
+    }
+   ],
+   "sec": "technology",
+   "st": "CA",
+   "t": "intrusion",
+   "v": "credential",
+   "vl": [],
+   "x": "yes"
   },
   {
    "a": 500,
@@ -8441,6 +9070,35 @@
    "x": "yes"
   },
   {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-11-03",
+   "dd": "",
+   "id": 4089,
+   "nd": "",
+   "nn": [],
+   "o": "mSecure",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-04",
+     "t": "mSecure password manager hack prompts password reset warnings",
+     "u": "https://www.bleepingcomputer.com/news/security/msecure-password-manager-hack-prompts-password-reset-warnings/"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
    "a": 501,
    "bd": "",
    "ch": [
@@ -8678,6 +9336,41 @@
    "v": "unknown",
    "vl": [],
    "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-11-02",
+   "dd": "",
+   "id": 4088,
+   "nd": "",
+   "nn": [],
+   "o": "WorkOS",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-03",
+     "t": "WorkOS says attacker used ARTEX AI to breach internal sales app",
+     "u": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-06",
+     "t": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox",
+     "u": "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/"
+    }
+   ],
+   "sec": "technology",
+   "st": "CA",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
   },
   {
    "a": 1114,
@@ -8974,76 +9667,6 @@
    "cl": "no",
    "d": "2026-11-02",
    "dd": "",
-   "id": 3784,
-   "nd": "",
-   "nn": [],
-   "o": "Revolve",
-   "on": "",
-   "s": [
-    {
-     "h": "securityweek.com",
-     "p": "2026-11-02",
-     "t": "Revolve Data Breach Impacts at Least 180,000 People",
-     "u": "https://www.securityweek.com/revolve-data-breach-impacts-at-least-180000-people/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-11-09",
-     "t": "Revolve Puts Data Breach Victim Count at 1.5 Million",
-     "u": "https://www.securityweek.com/revolve-puts-data-breach-victim-count-at-1-5-million/"
-    }
-   ],
-   "sec": "retail",
-   "st": "",
-   "t": "data_breach",
-   "v": "unknown",
-   "vl": [],
-   "x": "unknown"
-  },
-  {
-   "a": null,
-   "bd": "",
-   "ch": [
-    "press"
-   ],
-   "cl": "no",
-   "d": "2026-11-02",
-   "dd": "",
-   "id": 3783,
-   "nd": "",
-   "nn": [],
-   "o": "Polymarket",
-   "on": "",
-   "s": [
-    {
-     "h": "securityweek.com",
-     "p": "2026-11-02",
-     "t": "Polymarket Returns $3.9 Million to Traders as DebugBear Cites DNS Hijack",
-     "u": "https://www.securityweek.com/polymarket-returns-3-9-million-to-traders-as-debugbear-cites-dns-hijack/"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-11-02",
-     "t": "Polymarket pledges to give $3.9 million back to victims after site compromise",
-     "u": "https://therecord.media/polymarket-returning-funds-to-customers-after-site-compromise"
-    }
-   ],
-   "sec": "technology",
-   "st": "",
-   "t": "data_breach",
-   "v": "third_party",
-   "vl": [],
-   "x": "unknown"
-  },
-  {
-   "a": null,
-   "bd": "",
-   "ch": [
-    "press"
-   ],
-   "cl": "no",
-   "d": "2026-11-02",
-   "dd": "",
    "id": 3782,
    "nd": "",
    "nn": [],
@@ -9094,6 +9717,76 @@
    ],
    "sec": "healthcare",
    "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-30",
+   "dd": "",
+   "id": 4087,
+   "nd": "",
+   "nn": [],
+   "o": "Chainalysis",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-10-31",
+     "t": "Chainalysis discloses data breach from \"offensive agentic techniques\"",
+     "u": "https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-11-02",
+     "t": "Chainalysis Discloses Data Breach Following AI-Driven Cyberattack",
+     "u": "https://www.securityweek.com/chainalysis-discloses-data-breach-following-ai-driven-cyberattack/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-06",
+     "t": "Chainalysis says breach exposed credentials for all customers",
+     "u": "https://www.bleepingcomputer.com/news/security/chainalysis-says-breach-exposed-credentials-for-all-customers/"
+    }
+   ],
+   "sec": "technology",
+   "st": "NY",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-30",
+   "dd": "",
+   "id": 4086,
+   "nd": "",
+   "nn": [],
+   "o": "Abrigo",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-02",
+     "t": "Fintech platform Sageworks taken offline after suspected cyberattack",
+     "u": "https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/"
+    }
+   ],
+   "sec": "technology",
+   "st": "TX",
    "t": "data_breach",
    "v": "unknown",
    "vl": [],
@@ -9769,9 +10462,51 @@
   },
   {
    "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-10-29",
+   "dd": "",
+   "id": 3783,
+   "nd": "",
+   "nn": [],
+   "o": "Polymarket",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-10-29",
+     "t": "Polymarket halts trading after crypto-draining script breach, $2.5M traced",
+     "u": "https://www.bleepingcomputer.com/news/security/polymarket-halts-trading-after-crypto-draining-script-breach-25m-traced/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-11-02",
+     "t": "Polymarket Returns $3.9 Million to Traders as DebugBear Cites DNS Hijack",
+     "u": "https://www.securityweek.com/polymarket-returns-3-9-million-to-traders-as-debugbear-cites-dns-hijack/"
+    },
+    {
+     "h": "therecord.media",
+     "p": "2026-11-02",
+     "t": "Polymarket pledges to give $3.9 million back to victims after site compromise",
+     "u": "https://therecord.media/polymarket-returning-funds-to-customers-after-site-compromise"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "third_party",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
    "bd": "2026-09-11",
    "ch": [
-    "ca"
+    "ca",
+    "press"
    ],
    "cl": "no",
    "d": "2026-10-29",
@@ -9800,6 +10535,24 @@
      "p": "2026-10-29",
      "t": "California Attorney General breach list entry",
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-632070"
+    },
+    {
+     "h": "therecord.media",
+     "p": "2026-10-30",
+     "t": "Fashion retailer Resolve says hackers stole payment card information",
+     "u": "https://therecord.media/resolve-fashion-retailer-data-breach-payment-cards"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-11-02",
+     "t": "Revolve Data Breach Impacts at Least 180,000 People",
+     "u": "https://www.securityweek.com/revolve-data-breach-impacts-at-least-180000-people/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-11-09",
+     "t": "Revolve Puts Data Breach Victim Count at 1.5 Million",
+     "u": "https://www.securityweek.com/revolve-puts-data-breach-victim-count-at-1-5-million/"
     }
    ],
    "sec": "retail",
@@ -10178,6 +10931,35 @@
    "v": "credential",
    "vl": [],
    "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-27",
+   "dd": "",
+   "id": 4085,
+   "nd": "",
+   "nn": [],
+   "o": "Warp",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-10-27",
+     "t": "Warp discloses breach exposing AI agent logs, user telemetry data",
+     "u": "https://www.bleepingcomputer.com/news/security/warp-discloses-breach-exposing-ai-agent-logs-user-telemetry-data/"
+    }
+   ],
+   "sec": "technology",
+   "st": "NY",
+   "t": "data_breach",
+   "v": "third_party",
+   "vl": [],
+   "x": "unknown"
   },
   {
    "a": 3703,
@@ -11738,6 +12520,105 @@
    "x": "unknown"
   },
   {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-21",
+   "dd": "",
+   "id": 4084,
+   "nd": "",
+   "nn": [],
+   "o": "Richmond Public Schools",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-11-18",
+     "t": "A month after Richmond Public School cyberattack, schools are far from normal",
+     "u": "https://databreaches.net/2026/11/18/a-month-after-richmond-public-school-cyberattack-schools-are-far-from-normal/"
+    }
+   ],
+   "sec": "education",
+   "st": "VA",
+   "t": "ransomware",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-21",
+   "dd": "",
+   "id": 4083,
+   "nd": "",
+   "nn": [],
+   "o": "Railway",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-10-22",
+     "t": "Railway warns devs to rotate secrets after potential breach",
+     "u": "https://www.bleepingcomputer.com/news/security/railway-warns-devs-to-rotate-secrets-after-potential-breach/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-10",
+     "t": "Railway breach leads to $740,000 in fraudulent AI charges",
+     "u": "https://www.bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges/"
+    }
+   ],
+   "sec": "technology",
+   "st": "CA",
+   "t": "data_breach",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-21",
+   "dd": "",
+   "id": 4082,
+   "nd": "",
+   "nn": [],
+   "o": "LiteLLM",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-10-22",
+     "t": "LiteLLM release pipeline hacked to distribute info-stealer malware",
+     "u": "https://www.bleepingcomputer.com/news/security/litellm-release-pipeline-hacked-to-distribute-info-stealer-malware/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-10-23",
+     "t": "LiteLLM Compromised in Fresh Supply Chain Attack",
+     "u": "https://www.securityweek.com/litellm-compromised-in-fresh-supply-chain-attack/"
+    }
+   ],
+   "sec": "technology",
+   "st": "CA",
+   "t": "intrusion",
+   "v": "credential",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
    "a": 832,
    "bd": "",
    "ch": [
@@ -11778,6 +12659,53 @@
    "v": "email_phishing",
    "vl": [],
    "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-20",
+   "dd": "",
+   "id": 4081,
+   "nd": "",
+   "nn": [],
+   "o": "DigiCert",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-05",
+     "t": "DigiCert data breach exposes customer information, identity documents",
+     "u": "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-11-06",
+     "t": "DigiCert data breach exposes customer information, identity documents",
+     "u": "https://databreaches.net/2026/11/06/digicert-data-breach-exposes-customer-information-identity-documents/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-11-06",
+     "t": "DigiCert Data Breach Impacts Business Customer Information",
+     "u": "https://www.securityweek.com/digicert-data-breach-impacts-business-customer-information/"
+    },
+    {
+     "h": "therecord.media",
+     "p": "2026-11-06",
+     "t": "Certificate authority DigiCert reports data breach involving business customer info",
+     "u": "https://therecord.media/digicert-certificate-authority-reports-data-breach"
+    }
+   ],
+   "sec": "technology",
+   "st": "UT",
+   "t": "data_breach",
+   "v": "cloud_misconfig",
+   "vl": [],
+   "x": "yes"
   },
   {
    "a": 3000,
@@ -12174,6 +13102,35 @@
    "x": "unknown"
   },
   {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-17",
+   "dd": "",
+   "id": 4080,
+   "nd": "",
+   "nn": [],
+   "o": "OpenCode",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-10-19",
+     "t": "OpenCode hack exposes API keys amid AI distillation attacks",
+     "u": "https://www.bleepingcomputer.com/news/security/opencode-hack-exposes-api-keys-amid-ai-distillation-attacks/"
+    }
+   ],
+   "sec": "technology",
+   "st": "CA",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
    "a": 1822,
    "bd": "",
    "ch": [
@@ -12270,6 +13227,47 @@
    "st": "",
    "t": "data_breach",
    "v": "third_party",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-16",
+   "dd": "",
+   "id": 4079,
+   "nd": "",
+   "nn": [],
+   "o": "ConnectWise",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-10-17",
+     "t": "Hackers breach Microsoft 365 tenants via ConnectWise supply-chain attack",
+     "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-365-tenants-via-connectwise-supply-chain-attack/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-10-19",
+     "t": "ConnectWise Suspends Cloud Services in Response to Cyberattack",
+     "u": "https://www.securityweek.com/connectwise-suspends-cloud-services-in-response-to-cyberattack/"
+    },
+    {
+     "h": "therecord.media",
+     "p": "2026-10-22",
+     "t": "Microsoft blames ConnectWise attacks on Chinese state hacker using ARTEX AI agents",
+     "u": "https://therecord.media/china-cyber-connectwise-ai"
+    }
+   ],
+   "sec": "technology",
+   "st": "FL",
+   "t": "intrusion",
+   "v": "credential",
    "vl": [],
    "x": "unknown"
   },
@@ -14437,6 +15435,64 @@
    "x": "yes"
   },
   {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-08",
+   "dd": "",
+   "id": 4078,
+   "nd": "",
+   "nn": [],
+   "o": "Green Clinic",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-02",
+     "t": "LA: Green Clinic issues public notice on cyberattack; historical patient records remain unavailable",
+     "u": "https://databreaches.net/2026/12/02/la-green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "LA",
+   "t": "ransomware",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-10-08",
+   "dd": "",
+   "id": 4077,
+   "nd": "",
+   "nn": [],
+   "o": "Ginkgo Bioworks",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-11-24",
+     "t": "Gingko Bioworks Holdings issued a statement on October 8 about a data breach. Getting an update from them has been difficult.",
+     "u": "https://databreaches.net/2026/11/24/gingko-bioworks-holdings-issued-a-statement-on-october-8-about-a-data-breach-getting-an-update-from-them-has-been-difficult/"
+    }
+   ],
+   "sec": "technology",
+   "st": "MA",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
    "a": 1052,
    "bd": "",
    "ch": [
@@ -15647,6 +16703,35 @@
    "st": "",
    "t": "data_breach",
    "v": "email_phishing",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-09-30",
+   "dd": "",
+   "id": 4076,
+   "nd": "",
+   "nn": [],
+   "o": "MetaMask",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-06",
+     "t": "MetaMask says recent attack didn't affect wallet infrastructure",
+     "u": "https://www.bleepingcomputer.com/news/security/metamask-says-recent-attack-didnt-affect-wallet-infrastructure/"
+    }
+   ],
+   "sec": "technology",
+   "st": "TX",
+   "t": "intrusion",
+   "v": "unknown",
    "vl": [],
    "x": "unknown"
   },
@@ -20564,6 +21649,35 @@
    "sec": "healthcare",
    "st": "PA",
    "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-08-30",
+   "dd": "",
+   "id": 4075,
+   "nd": "",
+   "nn": [],
+   "o": "Town of Andover",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-11-17",
+     "t": "MA: Andover Withholds Cyberattack Alerts, Four Internal Reviews",
+     "u": "https://databreaches.net/2026/11/17/ma-andover-withholds-cyberattack-alerts-four-internal-reviews/"
+    }
+   ],
+   "sec": "government",
+   "st": "MA",
+   "t": "intrusion",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -120627,14 +121741,14 @@
   {
    "hhs": 44,
    "m": "2026-08",
-   "n": 86,
+   "n": 87,
    "pc": {
     "hhs": 44,
-    "press": 0,
+    "press": 1,
     "sec8k": 1,
     "stateag": 41
    },
-   "press": 0,
+   "press": 1,
    "ransomware": 1,
    "sec8k": 1,
    "stateag": 47
@@ -120642,14 +121756,14 @@
   {
    "hhs": 58,
    "m": "2026-09",
-   "n": 108,
+   "n": 109,
    "pc": {
     "hhs": 58,
-    "press": 0,
+    "press": 1,
     "sec8k": 3,
     "stateag": 47
    },
-   "press": 1,
+   "press": 2,
    "ransomware": 1,
    "sec8k": 3,
    "stateag": 52
@@ -120657,29 +121771,29 @@
   {
    "hhs": 87,
    "m": "2026-10",
-   "n": 150,
+   "n": 162,
    "pc": {
     "hhs": 87,
-    "press": 14,
+    "press": 26,
     "sec8k": 0,
     "stateag": 49
    },
-   "press": 17,
-   "ransomware": 2,
+   "press": 30,
+   "ransomware": 4,
    "sec8k": 0,
    "stateag": 61
   },
   {
    "hhs": 46,
    "m": "2026-11",
-   "n": 123,
+   "n": 131,
    "pc": {
     "hhs": 46,
-    "press": 26,
+    "press": 34,
     "sec8k": 0,
     "stateag": 51
    },
-   "press": 35,
+   "press": 43,
    "ransomware": 6,
    "sec8k": 0,
    "stateag": 62
@@ -120687,15 +121801,15 @@
   {
    "hhs": 0,
    "m": "2026-12",
-   "n": 94,
+   "n": 105,
    "pc": {
     "hhs": 0,
-    "press": 36,
+    "press": 47,
     "sec8k": 2,
     "stateag": 56
    },
-   "press": 42,
-   "ransomware": 3,
+   "press": 53,
+   "ransomware": 4,
    "sec8k": 2,
    "stateag": 56
   }
@@ -120803,15 +121917,15 @@
     "ca": 60,
     "hhs": 0,
     "me": 0,
-    "press": 47,
+    "press": 58,
     "sec8k": 2,
     "stateag": 60
    },
    "claim": 7,
    "claim_checked": 100,
    "ext_no": 2,
-   "ext_unknown": 84,
-   "ext_yes": 15,
+   "ext_unknown": 92,
+   "ext_yes": 18,
    "lag": {
     "by_ch": {
      "ca": {
@@ -120832,35 +121946,35 @@
     "median": 52,
     "p90": 150
    },
-   "n": 101,
+   "n": 112,
    "official_only": 54,
-   "press_only": 39,
-   "prev": 154,
-   "route_unknown": 68,
+   "press_only": 50,
+   "prev": 166,
+   "route_unknown": 75,
    "routes": {
     "credential": 3,
     "email_phishing": 11,
     "insider": 1,
     "misdirected": 1,
-    "third_party": 8,
-    "unknown": 68,
-    "webapp_vuln": 9
+    "third_party": 9,
+    "unknown": 75,
+    "webapp_vuln": 12
    },
    "sectors": {
     "education": 6,
     "finance": 16,
-    "government": 14,
+    "government": 16,
     "healthcare": 22,
     "manufacturing": 5,
     "other": 6,
-    "professional_services": 6,
-    "retail": 6,
-    "technology": 20
+    "professional_services": 7,
+    "retail": 7,
+    "technology": 27
    },
    "types": {
-    "data_breach": 93,
-    "intrusion": 4,
-    "ransomware": 4
+    "data_breach": 100,
+    "intrusion": 7,
+    "ransomware": 5
    },
    "vuln": 3,
    "vulns_top": [
@@ -120900,20 +122014,20 @@
     "p90": 144807,
     "sum": 103542283
    },
-   "both": 19,
+   "both": 20,
    "ch": {
     "ca": 594,
     "hhs": 564,
     "me": 0,
-    "press": 96,
+    "press": 130,
     "sec8k": 21,
     "stateag": 594
    },
    "claim": 18,
-   "claim_checked": 530,
+   "claim_checked": 529,
    "ext_no": 41,
-   "ext_unknown": 1082,
-   "ext_yes": 60,
+   "ext_unknown": 1107,
+   "ext_yes": 68,
    "lag": {
     "by_ch": {
      "ca": {
@@ -120944,38 +122058,38 @@
     "median": 98,
     "p90": 358
    },
-   "n": 1183,
-   "official_only": 1087,
-   "press_only": 77,
+   "n": 1216,
+   "official_only": 1086,
+   "press_only": 110,
    "prev": 823,
-   "route_unknown": 881,
+   "route_unknown": 900,
    "routes": {
-    "cloud_misconfig": 3,
-    "credential": 25,
+    "cloud_misconfig": 4,
+    "credential": 29,
     "device": 3,
     "email_phishing": 154,
     "insider": 8,
     "misdirected": 26,
     "physical": 4,
-    "third_party": 52,
-    "unknown": 881,
-    "webapp_vuln": 27
+    "third_party": 55,
+    "unknown": 900,
+    "webapp_vuln": 33
    },
    "sectors": {
-    "education": 50,
+    "education": 52,
     "finance": 100,
-    "government": 42,
-    "healthcare": 699,
+    "government": 45,
+    "healthcare": 700,
     "manufacturing": 25,
     "other": 50,
-    "professional_services": 78,
+    "professional_services": 80,
     "retail": 40,
-    "technology": 99
+    "technology": 124
    },
    "types": {
-    "data_breach": 628,
-    "intrusion": 535,
-    "ransomware": 20
+    "data_breach": 647,
+    "intrusion": 546,
+    "ransomware": 23
    },
    "vuln": 14,
    "vulns_top": [
@@ -121062,15 +122176,15 @@
     "ca": 3,
     "hhs": 0,
     "me": 0,
-    "press": 8,
+    "press": 10,
     "sec8k": 0,
     "stateag": 3
    },
    "claim": 0,
    "claim_checked": 11,
    "ext_no": 0,
-   "ext_unknown": 9,
-   "ext_yes": 2,
+   "ext_unknown": 10,
+   "ext_yes": 3,
    "lag": {
     "by_ch": {},
     "hist": {
@@ -121085,16 +122199,16 @@
     "median": 0,
     "p90": 0
    },
-   "n": 11,
+   "n": 13,
    "official_only": 3,
-   "press_only": 8,
-   "prev": 38,
-   "route_unknown": 8,
+   "press_only": 10,
+   "prev": 43,
+   "route_unknown": 9,
    "routes": {
     "email_phishing": 1,
     "third_party": 1,
-    "unknown": 8,
-    "webapp_vuln": 1
+    "unknown": 9,
+    "webapp_vuln": 2
    },
    "sectors": {
     "education": 1,
@@ -121103,10 +122217,10 @@
     "healthcare": 1,
     "professional_services": 1,
     "retail": 1,
-    "technology": 2
+    "technology": 4
    },
    "types": {
-    "data_breach": 11
+    "data_breach": 13
    },
    "vuln": 0,
    "vulns_top": [],
@@ -121127,20 +122241,20 @@
     "p90": 184190,
     "sum": 30404265
    },
-   "both": 18,
+   "both": 19,
    "ch": {
     "ca": 188,
     "hhs": 140,
     "me": 0,
-    "press": 94,
+    "press": 127,
     "sec8k": 2,
     "stateag": 188
    },
    "claim": 17,
-   "claim_checked": 381,
+   "claim_checked": 380,
    "ext_no": 15,
-   "ext_unknown": 333,
-   "ext_yes": 34,
+   "ext_unknown": 357,
+   "ext_yes": 42,
    "lag": {
     "by_ch": {
      "ca": {
@@ -121166,38 +122280,38 @@
     "median": 64,
     "p90": 289
    },
-   "n": 382,
-   "official_only": 288,
-   "press_only": 76,
-   "prev": 300,
-   "route_unknown": 275,
+   "n": 414,
+   "official_only": 287,
+   "press_only": 108,
+   "prev": 301,
+   "route_unknown": 293,
    "routes": {
-    "cloud_misconfig": 1,
-    "credential": 11,
+    "cloud_misconfig": 2,
+    "credential": 15,
     "device": 2,
     "email_phishing": 43,
     "insider": 1,
     "misdirected": 10,
     "physical": 2,
-    "third_party": 20,
-    "unknown": 275,
-    "webapp_vuln": 17
+    "third_party": 23,
+    "unknown": 293,
+    "webapp_vuln": 23
    },
    "sectors": {
-    "education": 28,
+    "education": 30,
     "finance": 32,
-    "government": 28,
-    "healthcare": 184,
+    "government": 30,
+    "healthcare": 185,
     "manufacturing": 9,
     "other": 12,
-    "professional_services": 26,
+    "professional_services": 28,
     "retail": 16,
-    "technology": 47
+    "technology": 72
    },
    "types": {
-    "data_breach": 250,
-    "intrusion": 121,
-    "ransomware": 11
+    "data_breach": 269,
+    "intrusion": 131,
+    "ransomware": 14
    },
    "vuln": 8,
    "vulns_top": [
@@ -121249,20 +122363,20 @@
     "p90": 149429,
     "sum": 220708546
    },
-   "both": 19,
+   "both": 20,
    "ch": {
     "ca": 1789,
     "hhs": 922,
     "me": 0,
-    "press": 96,
+    "press": 130,
     "sec8k": 65,
     "stateag": 1789
    },
    "claim": 18,
-   "claim_checked": 530,
+   "claim_checked": 529,
    "ext_no": 95,
-   "ext_unknown": 2487,
-   "ext_yes": 172,
+   "ext_unknown": 2512,
+   "ext_yes": 180,
    "lag": {
     "by_ch": {
      "ca": {
@@ -121293,38 +122407,38 @@
     "median": 122,
     "p90": 348
    },
-   "n": 2754,
-   "official_only": 2658,
-   "press_only": 77,
+   "n": 2787,
+   "official_only": 2657,
+   "press_only": 110,
    "prev": null,
-   "route_unknown": 2053,
+   "route_unknown": 2072,
    "routes": {
-    "cloud_misconfig": 9,
-    "credential": 75,
+    "cloud_misconfig": 10,
+    "credential": 79,
     "device": 10,
     "email_phishing": 309,
     "insider": 20,
     "misdirected": 57,
     "physical": 8,
-    "third_party": 130,
-    "unknown": 2053,
-    "webapp_vuln": 83
+    "third_party": 133,
+    "unknown": 2072,
+    "webapp_vuln": 89
    },
    "sectors": {
-    "education": 144,
+    "education": 146,
     "finance": 309,
-    "government": 88,
-    "healthcare": 1344,
+    "government": 91,
+    "healthcare": 1345,
     "manufacturing": 68,
     "other": 211,
-    "professional_services": 216,
+    "professional_services": 218,
     "retail": 112,
-    "technology": 262
+    "technology": 287
    },
    "types": {
-    "data_breach": 1767,
-    "intrusion": 893,
-    "ransomware": 94
+    "data_breach": 1786,
+    "intrusion": 904,
+    "ransomware": 97
    },
    "vuln": 64,
    "vulns_top": [
