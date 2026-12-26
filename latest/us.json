@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-24. https://ba-cybersecurity.com/radar/us/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-25. https://ba-cybersecurity.com/radar/us/ .",
   "data": "https://ba-cybersecurity.com/radar/us/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,17 +11,17 @@
   "publisher": "ba-cybersecurity.com",
   "title": "US Breach Radar"
  },
- "asof": "2026-12-24",
+ "asof": "2026-12-25",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
   "hhs": "2023-10-12",
   "me": null,
-  "press": "2026-09-14",
+  "press": "2026-05-20",
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-25T01:02:23Z",
+ "generated": "2026-12-26T03:43:50Z",
  "incidents": [
   {
    "a": null,
@@ -141,7 +141,7 @@
    "sec": "government",
    "st": "",
    "t": "data_breach",
-   "v": "webapp_vuln",
+   "v": "unknown",
    "vl": [],
    "x": "yes"
   },
@@ -161,6 +161,12 @@
    "on": "",
    "s": [
     {
+     "h": "securityweek.com",
+     "p": "2026-12-21",
+     "t": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+     "u": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+    },
+    {
      "h": "therecord.media",
      "p": "2026-12-22",
      "t": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
@@ -171,15 +177,7 @@
    "st": "",
    "t": "data_breach",
    "v": "webapp_vuln",
-   "vl": [
-    {
-     "b": "report",
-     "c": "",
-     "p": "legacy server",
-     "s": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-     "v": ""
-    }
-   ],
+   "vl": [],
    "x": "yes"
   },
   {
@@ -220,7 +218,7 @@
    "sec": "professional_services",
    "st": "",
    "t": "data_breach",
-   "v": "unknown",
+   "v": "email_phishing",
    "vl": [],
    "x": "unknown"
   },
@@ -521,11 +519,17 @@
      "p": "2026-12-18",
      "t": "US State Department takes some systems offline following ‘potential security incident,’ internal memo shows",
      "u": "https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-25",
+     "t": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+     "u": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
     }
    ],
    "sec": "government",
    "st": "",
-   "t": "data_breach",
+   "t": "intrusion",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -556,20 +560,14 @@
      "p": "2026-12-18",
      "t": "Fake Job Interview Led to 1Password Data Breach",
      "u": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-21",
-     "t": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-     "u": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
     }
    ],
    "sec": "technology",
    "st": "",
-   "t": "ransomware",
-   "v": "webapp_vuln",
+   "t": "data_breach",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": null,
@@ -1072,7 +1070,7 @@
    ],
    "sec": "healthcare",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "email_phishing",
    "vl": [],
    "x": "unknown"
@@ -1093,27 +1091,21 @@
    "on": "",
    "s": [
     {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-17",
+     "t": "US Justice Department confirms cyberattack amid AI hacking wave",
+     "u": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
      "h": "securityweek.com",
      "p": "2026-12-17",
      "t": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
      "u": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-19",
-     "t": "Russian Jailed in US for Role in ICS Hacking Spree",
-     "u": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-22",
-     "t": "US charges ShinyHunters members with operating BreachForums hacker forum",
-     "u": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
     }
    ],
    "sec": "government",
    "st": "",
-   "t": "bec",
+   "t": "data_breach",
    "v": "webapp_vuln",
    "vl": [
     {
@@ -1385,7 +1377,7 @@
    ],
    "sec": "finance",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -1632,8 +1624,8 @@
    ],
    "sec": "finance",
    "st": "",
-   "t": "ransomware",
-   "v": "webapp_vuln",
+   "t": "data_breach",
+   "v": "unknown",
    "vl": [],
    "x": "yes"
   },
@@ -1891,7 +1883,7 @@
    ],
    "sec": "healthcare",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "webapp_vuln",
    "vl": [
     {
@@ -2400,10 +2392,10 @@
    ],
    "sec": "professional_services",
    "st": "",
-   "t": "ransomware",
-   "v": "webapp_vuln",
+   "t": "data_breach",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": null,
@@ -2745,10 +2737,51 @@
    ],
    "sec": "manufacturing",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-12-07",
+   "dd": "",
+   "id": 4073,
+   "nd": "",
+   "nn": [],
+   "o": "HashiCorp",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-07",
+     "t": "HashiCorp GitHub breach exposes keys used to publish software",
+     "u": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-08",
+     "t": "HashiCorp Restricts Software Releases Following Cyberattack",
+     "u": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-09",
+     "t": "HashiCorp confirms Terraform cloud breach, suspends services",
+     "u": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "yes"
   },
   {
    "a": null,
@@ -2961,10 +2994,10 @@
    ],
    "sec": "other",
    "st": "",
-   "t": "ransomware",
-   "v": "webapp_vuln",
+   "t": "intrusion",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": null,
@@ -3158,12 +3191,6 @@
      "p": "2026-12-07",
      "t": "DoorDash hack allegedly exposed 274 million email addresses",
      "u": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-08",
-     "t": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-     "u": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
     }
    ],
    "sec": "technology",
@@ -3277,20 +3304,14 @@
      "p": "2026-12-03",
      "t": "LifeStance Health Confirms Security Incident, Investigating Scope (1)",
      "u": "https://databreaches.net/2026/12/02/lifestance-health-confirms-security-incident-investigating-scope/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-22",
-     "t": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-     "u": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"
     }
    ],
    "sec": "healthcare",
    "st": "",
-   "t": "ransomware",
-   "v": "webapp_vuln",
+   "t": "data_breach",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": null,
@@ -3753,7 +3774,7 @@
    ],
    "sec": "government",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -3845,9 +3866,9 @@
    "sec": "healthcare",
    "st": "",
    "t": "ransomware",
-   "v": "webapp_vuln",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": null,
@@ -3885,6 +3906,12 @@
      "u": "https://oag.ca.gov/ecrime/databreach/reports/sb24-633513"
     },
     {
+     "h": "securityweek.com",
+     "p": "2026-12-02",
+     "t": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+     "u": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+    },
+    {
      "h": "bleepingcomputer.com",
      "p": "2026-12-02",
      "t": "Osaic Wealth data breach impacts personal info of 3.3 million people",
@@ -3920,16 +3947,10 @@
      "u": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
     },
     {
-     "h": "therecord.media",
-     "p": "2026-12-11",
-     "t": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
-     "u": "https://therecord.media/nasem-report-rejects-idea-cyber-force"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-12-24",
-     "t": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-     "u": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
+     "h": "databreaches.net",
+     "p": "2026-12-25",
+     "t": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+     "u": "https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/"
     }
    ],
    "sec": "government",
@@ -3977,56 +3998,14 @@
      "p": "2026-11-30",
      "t": "SAT Administrator College Board Breached in AI-Assisted Attack",
      "u": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-02",
-     "t": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-     "u": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
     }
    ],
    "sec": "education",
    "st": "",
    "t": "data_breach",
-   "v": "webapp_vuln",
-   "vl": [
-    {
-     "b": "report",
-     "c": "",
-     "p": "WordPress WP Rocket",
-     "s": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-     "v": ""
-    },
-    {
-     "b": "report",
-     "c": "",
-     "p": "React2Shell",
-     "s": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-     "v": ""
-    },
-    {
-     "b": "analysis",
-     "c": "",
-     "p": "MiCollab",
-     "s": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-     "v": ""
-    },
-    {
-     "b": "analysis",
-     "c": "",
-     "p": "Drupal Installer",
-     "s": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-     "v": ""
-    },
-    {
-     "b": "analysis",
-     "c": "",
-     "p": "Cacti",
-     "s": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-     "v": ""
-    }
-   ],
-   "x": "yes"
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
   },
   {
    "a": null,
@@ -4162,12 +4141,6 @@
    "o": "Financial Crimes Enforcement Network",
    "on": "",
    "s": [
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-11-25",
-     "t": "Hackers reportedly breached CIA intelligence analysis system",
-     "u": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/"
-    },
     {
      "h": "databreaches.net",
      "p": "2026-11-25",
@@ -4464,12 +4437,6 @@
     },
     {
      "h": "securityweek.com",
-     "p": "2026-11-25",
-     "t": "Plagiarism Checker Turnitin Investigating Cyberattack",
-     "u": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/"
-    },
-    {
-     "h": "securityweek.com",
      "p": "2026-11-27",
      "t": "100,000 Potentially Impacted by Colorado Data Breach",
      "u": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
@@ -4477,7 +4444,7 @@
    ],
    "sec": "government",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -4508,6 +4475,12 @@
      "p": "2026-11-25",
      "t": "CIA system breached in latest cyberattack targeting US intelligence agencies",
      "u": "https://databreaches.net/2026/11/24/cia-system-breached-in-latest-cyberattack-targeting-us-intelligence-agencies/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-11-25",
+     "t": "Hackers reportedly breached CIA intelligence analysis system",
+     "u": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/"
     }
    ],
    "sec": "government",
@@ -4642,12 +4615,6 @@
     },
     {
      "h": "bleepingcomputer.com",
-     "p": "2026-12-02",
-     "t": "FBI warns of scammers impersonating European venture capitalists",
-     "u": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
-    },
-    {
-     "h": "bleepingcomputer.com",
      "p": "2026-12-10",
      "t": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
      "u": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
@@ -4657,34 +4624,13 @@
      "p": "2026-12-11",
      "t": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
      "u": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-12-18",
-     "t": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-     "u": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
     }
    ],
    "sec": "government",
    "st": "",
-   "t": "ransomware",
-   "v": "webapp_vuln",
-   "vl": [
-    {
-     "b": "report",
-     "c": "",
-     "p": "Oracle PeopleSoft",
-     "s": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-     "v": ""
-    },
-    {
-     "b": "report",
-     "c": "",
-     "p": "PHP Patches Seven",
-     "s": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-     "v": ""
-    }
-   ],
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
    "x": "yes"
   },
   {
@@ -4707,527 +4653,11 @@
      "p": "2026-11-21",
      "t": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
      "u": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-11-22",
-     "t": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-     "u": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-11-23",
-     "t": "Microsoft confirms Windows printing issues affecting Forcepoint users",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-11-23",
-     "t": "Microsoft testing fix for Windows 11 Bluetooth audio quality drops",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-fix-for-windows-11-bluetooth-audio-quality-drops/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-11-23",
-     "t": "AI Agents Are Creating a Shared Responsibility Gap",
-     "u": "https://www.bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap/"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-11-23",
-     "t": "Norway says hackers exploited Microsoft security flaw to attack energy firms Equinor, Skagerak Energi",
-     "u": "https://therecord.media/norway-microsoft-cyberattack-equinor"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-11-23",
-     "t": "Azure Flaw Exploited to Target Secrets at Norwegian Energy Firms",
-     "u": "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-11-23",
-     "t": "Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents",
-     "u": "https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-11-23",
-     "t": "Microsoft Azure flaw exploited to steal customers' API credentials",
-     "u": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-11-24",
-     "t": "Hackers breach Austrian Foreign Ministry website, access diplomats' contact details",
-     "u": "https://therecord.media/austrian-foreign-ministry-says-website-hacked"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-11-25",
-     "t": "Microsoft confirms authentication issues after November updates",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-11-25",
-     "t": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-11-25",
-     "t": "FIFA says hackers accessed ‘limited set of personal and business information’",
-     "u": "https://therecord.media/fifa-data-breach-limited"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-11-25",
-     "t": "Microsoft: China’s Salt Typhoon hackers are using Artex",
-     "u": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-11-27",
-     "t": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-11-27",
-     "t": "Microsoft removes WSUS server role in Windows Server 2028",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-01",
-     "t": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-01",
-     "t": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-     "u": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-02",
-     "t": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-     "u": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-03",
-     "t": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-03",
-     "t": "Microsoft: November Windows updates break Autodesk cloud sync",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-03",
-     "t": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-     "u": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-03",
-     "t": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-     "u": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-03",
-     "t": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-     "u": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-03",
-     "t": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-     "u": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-04",
-     "t": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-     "u": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-07",
-     "t": "Microsoft Warns of Exploited Exchange Zero-Day",
-     "u": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-07",
-     "t": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-     "u": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-07",
-     "t": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-     "u": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-07",
-     "t": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-     "u": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-08",
-     "t": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-     "u": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-08",
-     "t": "HashiCorp Restricts Software Releases Following Cyberattack",
-     "u": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-08",
-     "t": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-     "u": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-08",
-     "t": "Nestlé investigates cyberattack claimed by two hacking groups",
-     "u": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-08",
-     "t": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-08",
-     "t": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-     "u": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-08",
-     "t": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-08",
-     "t": "Microsoft releases Windows 10 KB5134642 extended security update",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-09",
-     "t": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-     "u": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-09",
-     "t": "Microsoft fixes boot issues caused by recent Windows updates",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-09",
-     "t": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-     "u": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-09",
-     "t": "Microsoft resolves SQL Server issues caused by Windows updates",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-09",
-     "t": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-     "u": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-12-09",
-     "t": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-     "u": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-09",
-     "t": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-     "u": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-10",
-     "t": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-     "u": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-10",
-     "t": "Microsoft confirms Bluetooth issues after December Windows updates",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-10",
-     "t": "Microsoft fixes printing issues triggered by security updates",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
-    },
-    {
-     "h": "databreaches.net",
-     "p": "2026-12-10",
-     "t": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-     "u": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-10",
-     "t": "Nestlé confirms cyberattack impacting customer, partner data",
-     "u": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-10",
-     "t": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-     "u": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-10",
-     "t": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-     "u": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-11",
-     "t": "Microsoft confirms Windows Hello issues after December updates",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-11",
-     "t": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-     "u": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-11",
-     "t": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-     "u": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-14",
-     "t": "Microsoft releases emergency fix for Windows Bluetooth issues",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-14",
-     "t": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-     "u": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-14",
-     "t": "Microsoft says December security updates may fail on some PCs",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-14",
-     "t": "Microsoft: Windows Server 2016 reaches end of support next month",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-14",
-     "t": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-     "u": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
-    },
-    {
-     "h": "databreaches.net",
-     "p": "2026-12-14",
-     "t": "U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows",
-     "u": "https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/"
-    },
-    {
-     "h": "databreaches.net",
-     "p": "2026-12-14",
-     "t": "Microsoft’s NemesIIS nightmare deepens as ransomware crews pile on",
-     "u": "https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-14",
-     "t": "Official Windows Mailbird installer compromised to push malware",
-     "u": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-15",
-     "t": "Microsoft pushes emergency hotpatch for Windows startup issues",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-15",
-     "t": "Hackers automate NemesIIS exploitation with self-spreading malware",
-     "u": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-15",
-     "t": "Microsoft warns of freezes, performance issues on PCs without TPM",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-15",
-     "t": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-     "u": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-15",
-     "t": "Trend Micro discloses data breach after NemesIIS attacks",
-     "u": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-15",
-     "t": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-     "u": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-15",
-     "t": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-     "u": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-16",
-     "t": "Microsoft fixes Windows Hello issues caused by December updates",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
-    },
-    {
-     "h": "databreaches.net",
-     "p": "2026-12-16",
-     "t": "Japanese cybersecurity giant Trend Micro breached through NemesIIS vulnerability",
-     "u": "https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-12-16",
-     "t": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-     "u": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-17",
-     "t": "US Justice Department confirms cyberattack amid AI hacking wave",
-     "u": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-17",
-     "t": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-17",
-     "t": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-     "u": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-17",
-     "t": "Microsoft: Users may need to reinstall Windows to fix update failures",
-     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-17",
-     "t": "NemesIIS exploitation: From reconnaissance to ransomware",
-     "u": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-18",
-     "t": "Microsoft Security Scan Triggered Major Azure Outage",
-     "u": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-21",
-     "t": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-     "u": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-21",
-     "t": "Nestlé data breach exposed information of 1 million accounts",
-     "u": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-21",
-     "t": "Why Infostealer-Stolen Passwords Outlive the Infection",
-     "u": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-21",
-     "t": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-     "u": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-22",
-     "t": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-     "u": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
-    },
-    {
-     "h": "securityweek.com",
-     "p": "2026-12-22",
-     "t": "Game Over: Continue?",
-     "u": "https://www.securityweek.com/game-over-continue/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-22",
-     "t": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-     "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-24",
-     "t": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-     "u": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
     }
    ],
    "sec": "technology",
    "st": "",
-   "t": "bec",
+   "t": "data_breach",
    "v": "webapp_vuln",
    "vl": [
     {
@@ -5235,41 +4665,6 @@
      "c": "",
      "p": "Microsoft Entra Connect Health",
      "s": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-     "v": ""
-    },
-    {
-     "b": "report",
-     "c": "",
-     "p": "Entra Connect Health",
-     "s": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-     "v": ""
-    },
-    {
-     "b": "report",
-     "c": "",
-     "p": "Outlook",
-     "s": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-     "v": ""
-    },
-    {
-     "b": "report",
-     "c": "",
-     "p": "Azure API Management",
-     "s": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-     "v": ""
-    },
-    {
-     "b": "report",
-     "c": "CVE-2026-118737",
-     "p": "",
-     "s": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-     "v": ""
-    },
-    {
-     "b": "report",
-     "c": "",
-     "p": "GL.iNet",
-     "s": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
      "v": ""
     }
    ],
@@ -5788,18 +5183,12 @@
      "p": "2026-11-17",
      "t": "Fandango Warns Ticket Buyers of Payment Card Data Exposure",
      "u": "https://www.securityweek.com/fandango-warns-ticket-buyers-of-payment-card-data-exposure/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-12-23",
-     "t": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-     "u": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
     }
    ],
    "sec": "retail",
    "st": "",
    "t": "data_breach",
-   "v": "email_phishing",
+   "v": "unknown",
    "vl": [],
    "x": "unknown"
   },
@@ -6314,10 +5703,10 @@
    ],
    "sec": "technology",
    "st": "",
-   "t": "bec",
-   "v": "email_phishing",
+   "t": "data_breach",
+   "v": "credential",
    "vl": [],
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "a": null,
@@ -6518,10 +5907,10 @@
    ],
    "sec": "healthcare",
    "st": "PA",
-   "t": "ransomware",
-   "v": "webapp_vuln",
+   "t": "intrusion",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": 501,
@@ -6642,29 +6031,7 @@
    "st": "MA",
    "t": "intrusion",
    "v": "email_phishing",
-   "vl": [
-    {
-     "b": "report",
-     "c": "",
-     "p": "Juniper Session Smart Conductor",
-     "s": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-     "v": ""
-    },
-    {
-     "b": "report",
-     "c": "",
-     "p": "Defunct Idunno AntiCsrf Library",
-     "s": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-     "v": ""
-    },
-    {
-     "b": "report",
-     "c": "",
-     "p": "Cacti",
-     "s": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-     "v": ""
-    }
-   ],
+   "vl": [],
    "x": "unknown"
   },
   {
@@ -6843,8 +6210,8 @@
    ],
    "sec": "technology",
    "st": "",
-   "t": "bec",
-   "v": "email_phishing",
+   "t": "data_breach",
+   "v": "unknown",
    "vl": [],
    "x": "unknown"
   },
@@ -7366,7 +6733,7 @@
    ],
    "sec": "finance",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "email_phishing",
    "vl": [],
    "x": "unknown"
@@ -7599,17 +6966,9 @@
    ],
    "sec": "technology",
    "st": "",
-   "t": "bec",
-   "v": "email_phishing",
-   "vl": [
-    {
-     "b": "report",
-     "c": "",
-     "p": "Patches",
-     "s": "https://www.securityweek.com/notion-customer-data-compromised-in-fireworks-ai-hack/",
-     "v": ""
-    }
-   ],
+   "t": "data_breach",
+   "v": "third_party",
+   "vl": [],
    "x": "unknown"
   },
   {
@@ -9315,10 +8674,10 @@
    ],
    "sec": "education",
    "st": "",
-   "t": "bec",
-   "v": "email_phishing",
+   "t": "data_breach",
+   "v": "unknown",
    "vl": [],
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "a": 1114,
@@ -9637,9 +8996,9 @@
    "sec": "retail",
    "st": "",
    "t": "data_breach",
-   "v": "webapp_vuln",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": null,
@@ -9673,22 +9032,7 @@
    "st": "",
    "t": "data_breach",
    "v": "third_party",
-   "vl": [
-    {
-     "b": "report",
-     "c": "",
-     "p": "Drupal Commerce Core",
-     "s": "https://www.securityweek.com/polymarket-returns-3-9-million-to-traders-as-debugbear-cites-dns-hijack/",
-     "v": ""
-    },
-    {
-     "b": "report",
-     "c": "",
-     "p": "Cisco SD-WAN",
-     "s": "https://www.securityweek.com/polymarket-returns-3-9-million-to-traders-as-debugbear-cites-dns-hijack/",
-     "v": ""
-    }
-   ],
+   "vl": [],
    "x": "unknown"
   },
   {
@@ -10552,26 +9896,14 @@
      "p": "2026-10-29",
      "t": "DHS personnel leak exposes contact details and sensitive job information",
      "u": "https://databreaches.net/2026/10/29/dhs-personnel-leak-exposes-contact-details-and-sensitive-job-information/"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-11-19",
-     "t": "DOJ, DHS partner on new unit tackling scams and cybercrime",
-     "u": "https://therecord.media/doj-dhs-partner-on-new-unit-tackling-scams-cybercrime"
-    },
-    {
-     "h": "therecord.media",
-     "p": "2026-12-11",
-     "t": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-     "u": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies"
     }
    ],
    "sec": "government",
    "st": "",
-   "t": "ransomware",
-   "v": "webapp_vuln",
+   "t": "data_breach",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": null,
@@ -11287,6 +10619,24 @@
      "p": "2026-10-27",
      "t": "University of New Mexico hospital diverts ambulances after cyberattack",
      "u": "https://therecord.media/university-of-new-mexico-hospital-diverts-cyber-incident"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-10-27",
+     "t": "Cyberattack forces University of New Mexico Health to divert ambulances, cancel appointments",
+     "u": "https://databreaches.net/2026/10/27/cyberattack-forces-university-of-new-mexico-health-to-divert-ambulances-cancel-appointments/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-10-27",
+     "t": "UNM Health ransomware attack disrupts patient care, surgeries",
+     "u": "https://www.bleepingcomputer.com/news/security/unm-health-ransomware-attack-disrupts-patient-care-surgeries/"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-10-29",
+     "t": "UNM Health addresses cyberattack in New Mexico after ransomware group claims responsibility",
+     "u": "https://databreaches.net/2026/10/29/unm-health-addresses-cyberattack-in-new-mexico-after-ransomware-group-claims-responsibility/"
     }
    ],
    "sec": "healthcare",
@@ -11350,47 +10700,6 @@
    "sec": "government",
    "st": "",
    "t": "data_breach",
-   "v": "unknown",
-   "vl": [],
-   "x": "unknown"
-  },
-  {
-   "a": null,
-   "bd": "",
-   "ch": [
-    "press"
-   ],
-   "cl": "no",
-   "d": "2026-10-27",
-   "dd": "",
-   "id": 3733,
-   "nd": "",
-   "nn": [],
-   "o": "UNM Health",
-   "on": "",
-   "s": [
-    {
-     "h": "databreaches.net",
-     "p": "2026-10-27",
-     "t": "Cyberattack forces University of New Mexico Health to divert ambulances, cancel appointments",
-     "u": "https://databreaches.net/2026/10/27/cyberattack-forces-university-of-new-mexico-health-to-divert-ambulances-cancel-appointments/"
-    },
-    {
-     "h": "bleepingcomputer.com",
-     "p": "2026-10-27",
-     "t": "UNM Health ransomware attack disrupts patient care, surgeries",
-     "u": "https://www.bleepingcomputer.com/news/security/unm-health-ransomware-attack-disrupts-patient-care-surgeries/"
-    },
-    {
-     "h": "databreaches.net",
-     "p": "2026-10-29",
-     "t": "UNM Health addresses cyberattack in New Mexico after ransomware group claims responsibility",
-     "u": "https://databreaches.net/2026/10/29/unm-health-addresses-cyberattack-in-new-mexico-after-ransomware-group-claims-responsibility/"
-    }
-   ],
-   "sec": "healthcare",
-   "st": "",
-   "t": "ransomware",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -11625,7 +10934,7 @@
    ],
    "sec": "technology",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "third_party",
    "vl": [],
    "x": "unknown"
@@ -12165,7 +11474,7 @@
    ],
    "sec": "healthcare",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -12278,7 +11587,7 @@
    ],
    "sec": "government",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -16127,9 +15436,9 @@
    "sec": "healthcare",
    "st": "CO",
    "t": "intrusion",
-   "v": "webapp_vuln",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": 5679,
@@ -19380,9 +18689,9 @@
    "sec": "healthcare",
    "st": "CA",
    "t": "intrusion",
-   "v": "webapp_vuln",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": 1274,
@@ -35242,6 +34551,47 @@
   },
   {
    "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "unchecked",
+   "d": "2026-05-20",
+   "dd": "",
+   "id": 4074,
+   "nd": "",
+   "nn": [],
+   "o": "GitHub",
+   "on": "",
+   "s": [
+    {
+     "h": "techcrunch.com",
+     "p": "2026-05-20",
+     "t": "GitHub says hackers stole data from thousands of internal repositories",
+     "u": "https://techcrunch.com/2026/05/20/github-says-hackers-stole-data-from-thousands-of-internal-repositories/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-11",
+     "t": "GitHub says hackers breached 4,300 internal repos in May incident",
+     "u": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-11",
+     "t": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+     "u": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
    "bd": "2025-12-06",
    "ch": [
     "ca"
@@ -48462,7 +47812,7 @@
    ],
    "sec": "technology",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "email_phishing",
    "vl": [],
    "x": "unknown"
@@ -109210,7 +108560,7 @@
    ],
    "sec": "healthcare",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "webapp_vuln",
    "vl": [
     {
@@ -112177,7 +111527,7 @@
    ],
    "sec": "other",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "webapp_vuln",
    "vl": [
     {
@@ -112863,7 +112213,7 @@
    ],
    "sec": "finance",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "webapp_vuln",
    "vl": [
     {
@@ -114093,7 +113443,7 @@
    ],
    "sec": "technology",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "third_party",
    "vl": [],
    "x": "unknown"
@@ -116409,7 +115759,7 @@
    ],
    "sec": "healthcare",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "webapp_vuln",
    "vl": [
     {
@@ -118706,7 +118056,7 @@
    ],
    "sec": "technology",
    "st": "",
-   "t": "ransomware",
+   "t": "data_breach",
    "v": "unknown",
    "vl": [],
    "x": "unknown"
@@ -121180,7 +120530,7 @@
     "stateag": 50
    },
    "press": 0,
-   "ransomware": 1,
+   "ransomware": 0,
    "sec8k": 0,
    "stateag": 52
   },
@@ -121232,14 +120582,14 @@
   {
    "hhs": 49,
    "m": "2026-05",
-   "n": 91,
+   "n": 92,
    "pc": {
     "hhs": 49,
-    "press": 0,
+    "press": 1,
     "sec8k": 3,
     "stateag": 39
    },
-   "press": 0,
+   "press": 1,
    "ransomware": 3,
    "sec8k": 3,
    "stateag": 43
@@ -121307,15 +120657,15 @@
   {
    "hhs": 87,
    "m": "2026-10",
-   "n": 151,
+   "n": 150,
    "pc": {
     "hhs": 87,
-    "press": 15,
+    "press": 14,
     "sec8k": 0,
     "stateag": 49
    },
-   "press": 18,
-   "ransomware": 7,
+   "press": 17,
+   "ransomware": 2,
    "sec8k": 0,
    "stateag": 61
   },
@@ -121330,22 +120680,22 @@
     "stateag": 51
    },
    "press": 35,
-   "ransomware": 10,
+   "ransomware": 6,
    "sec8k": 0,
    "stateag": 62
   },
   {
    "hhs": 0,
    "m": "2026-12",
-   "n": 93,
+   "n": 94,
    "pc": {
     "hhs": 0,
-    "press": 35,
+    "press": 36,
     "sec8k": 2,
     "stateag": 56
    },
-   "press": 41,
-   "ransomware": 13,
+   "press": 42,
+   "ransomware": 3,
    "sec8k": 2,
    "stateag": 56
   }
@@ -121450,94 +120800,75 @@
    },
    "both": 8,
    "ch": {
-    "ca": 64,
+    "ca": 60,
     "hhs": 0,
     "me": 0,
     "press": 47,
     "sec8k": 2,
-    "stateag": 64
+    "stateag": 60
    },
-   "claim": 8,
-   "claim_checked": 105,
+   "claim": 7,
+   "claim_checked": 100,
    "ext_no": 2,
-   "ext_unknown": 83,
-   "ext_yes": 20,
+   "ext_unknown": 84,
+   "ext_yes": 15,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 37,
-      "median": 48,
-      "p90": 146
+      "known": 35,
+      "median": 52,
+      "p90": 150
      }
     },
     "hist": {
-     "31_60": 12,
+     "31_60": 11,
      "61_90": 3,
-     "8_30": 10,
+     "8_30": 9,
      "91_180": 9,
      "gt180": 3,
      "lt8": 0
     },
-    "known": 37,
-    "median": 48,
-    "p90": 146
+    "known": 35,
+    "median": 52,
+    "p90": 150
    },
-   "n": 105,
-   "official_only": 58,
+   "n": 101,
+   "official_only": 54,
    "press_only": 39,
-   "prev": 155,
-   "route_unknown": 65,
+   "prev": 154,
+   "route_unknown": 68,
    "routes": {
     "credential": 3,
-    "email_phishing": 10,
+    "email_phishing": 11,
     "insider": 1,
     "misdirected": 1,
     "third_party": 8,
-    "unknown": 65,
-    "webapp_vuln": 17
+    "unknown": 68,
+    "webapp_vuln": 9
    },
    "sectors": {
     "education": 6,
-    "finance": 17,
+    "finance": 16,
     "government": 14,
     "healthcare": 22,
     "manufacturing": 5,
-    "other": 7,
-    "professional_services": 8,
-    "retail": 7,
-    "technology": 19
+    "other": 6,
+    "professional_services": 6,
+    "retail": 6,
+    "technology": 20
    },
    "types": {
-    "bec": 1,
-    "data_breach": 87,
-    "intrusion": 2,
-    "ransomware": 15
+    "data_breach": 93,
+    "intrusion": 4,
+    "ransomware": 4
    },
-   "vuln": 5,
+   "vuln": 3,
    "vulns_top": [
     {
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Cacti"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Drupal Installer"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
      "p": "Metabase"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "MiCollab"
     },
     {
      "c": "",
@@ -121549,28 +120880,10 @@
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "React2Shell"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "WordPress WP Rocket"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
      "p": "eRAD"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "legacy server"
     }
    ],
-   "yoy": 81
+   "yoy": 80
   },
   "365": {
    "affected": {
@@ -121589,22 +120902,22 @@
    },
    "both": 19,
    "ch": {
-    "ca": 595,
+    "ca": 594,
     "hhs": 564,
     "me": 0,
-    "press": 95,
+    "press": 96,
     "sec8k": 21,
-    "stateag": 595
+    "stateag": 594
    },
    "claim": 18,
-   "claim_checked": 531,
+   "claim_checked": 530,
    "ext_no": 41,
-   "ext_unknown": 1074,
-   "ext_yes": 68,
+   "ext_unknown": 1082,
+   "ext_yes": 60,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 306,
+      "known": 305,
       "median": 98,
       "p90": 358
      },
@@ -121621,51 +120934,50 @@
     },
     "hist": {
      "31_60": 67,
-     "61_90": 40,
+     "61_90": 39,
      "8_30": 36,
      "91_180": 70,
      "gt180": 90,
      "lt8": 3
     },
-    "known": 306,
+    "known": 305,
     "median": 98,
     "p90": 358
    },
    "n": 1183,
-   "official_only": 1088,
-   "press_only": 76,
-   "prev": 822,
-   "route_unknown": 865,
+   "official_only": 1087,
+   "press_only": 77,
+   "prev": 823,
+   "route_unknown": 881,
    "routes": {
     "cloud_misconfig": 3,
-    "credential": 24,
+    "credential": 25,
     "device": 3,
-    "email_phishing": 158,
+    "email_phishing": 154,
     "insider": 8,
     "misdirected": 26,
     "physical": 4,
-    "third_party": 51,
-    "unknown": 865,
-    "webapp_vuln": 41
+    "third_party": 52,
+    "unknown": 881,
+    "webapp_vuln": 27
    },
    "sectors": {
     "education": 50,
     "finance": 100,
     "government": 42,
-    "healthcare": 700,
+    "healthcare": 699,
     "manufacturing": 25,
     "other": 50,
-    "professional_services": 79,
+    "professional_services": 78,
     "retail": 40,
-    "technology": 97
+    "technology": 99
    },
    "types": {
-    "bec": 6,
-    "data_breach": 605,
-    "intrusion": 532,
-    "ransomware": 40
+    "data_breach": 628,
+    "intrusion": 535,
+    "ransomware": 20
    },
-   "vuln": 20,
+   "vuln": 14,
    "vulns_top": [
     {
      "c": "",
@@ -121682,53 +120994,53 @@
     {
      "c": "",
      "kev": false,
-     "n": 2,
-     "p": "Cacti"
+     "n": 1,
+     "p": "File Manager"
     },
     {
      "c": "",
      "kev": false,
-     "n": 2,
+     "n": 1,
+     "p": "GoAnywhere"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "Microsoft Entra Connect Health"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "NemesIIS"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "Oracle E- Business Suite"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "Oracle E-Business Suite (EBS)"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
      "p": "Oracle PeopleSoft"
     },
     {
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Azure API Management"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Cisco SD-WAN"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Defunct Idunno AntiCsrf Library"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Drupal Commerce Core"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Drupal Installer"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Entra Connect Health"
+     "p": "eRAD"
     }
    ],
-   "yoy": 822
+   "yoy": 823
   },
   "7": {
    "affected": {
@@ -121745,75 +121057,60 @@
     "p90": 0,
     "sum": 0
    },
-   "both": 1,
+   "both": 0,
    "ch": {
-    "ca": 13,
+    "ca": 3,
     "hhs": 0,
     "me": 0,
-    "press": 13,
+    "press": 8,
     "sec8k": 0,
-    "stateag": 13
+    "stateag": 3
    },
-   "claim": 1,
-   "claim_checked": 25,
+   "claim": 0,
+   "claim_checked": 11,
    "ext_no": 0,
-   "ext_unknown": 22,
-   "ext_yes": 3,
+   "ext_unknown": 9,
+   "ext_yes": 2,
    "lag": {
-    "by_ch": {
-     "ca": {
-      "known": 7,
-      "median": 52,
-      "p90": 106
-     }
-    },
+    "by_ch": {},
     "hist": {
-     "31_60": 2,
+     "31_60": 0,
      "61_90": 0,
-     "8_30": 3,
-     "91_180": 2,
+     "8_30": 0,
+     "91_180": 0,
      "gt180": 0,
      "lt8": 0
     },
-    "known": 7,
-    "median": 52,
-    "p90": 106
+    "known": 0,
+    "median": 0,
+    "p90": 0
    },
-   "n": 25,
-   "official_only": 12,
-   "press_only": 12,
-   "prev": 35,
-   "route_unknown": 17,
+   "n": 11,
+   "official_only": 3,
+   "press_only": 8,
+   "prev": 38,
+   "route_unknown": 8,
    "routes": {
-    "email_phishing": 2,
-    "third_party": 3,
-    "unknown": 17,
-    "webapp_vuln": 3
+    "email_phishing": 1,
+    "third_party": 1,
+    "unknown": 8,
+    "webapp_vuln": 1
    },
    "sectors": {
-    "education": 3,
-    "finance": 4,
-    "government": 4,
-    "healthcare": 5,
-    "manufacturing": 2,
+    "education": 1,
+    "finance": 3,
+    "government": 2,
+    "healthcare": 1,
     "professional_services": 1,
     "retail": 1,
-    "technology": 5
+    "technology": 2
    },
    "types": {
-    "data_breach": 23,
-    "ransomware": 2
+    "data_breach": 11
    },
-   "vuln": 1,
-   "vulns_top": [
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "legacy server"
-    }
-   ],
-   "yoy": 19
+   "vuln": 0,
+   "vulns_top": [],
+   "yoy": 16
   },
   "90": {
    "affected": {
@@ -121840,10 +121137,10 @@
     "stateag": 188
    },
    "claim": 17,
-   "claim_checked": 382,
+   "claim_checked": 381,
    "ext_no": 15,
-   "ext_unknown": 326,
-   "ext_yes": 41,
+   "ext_unknown": 333,
+   "ext_yes": 34,
    "lag": {
     "by_ch": {
      "ca": {
@@ -121873,85 +121170,42 @@
    "official_only": 288,
    "press_only": 76,
    "prev": 300,
-   "route_unknown": 260,
+   "route_unknown": 275,
    "routes": {
     "cloud_misconfig": 1,
-    "credential": 10,
+    "credential": 11,
     "device": 2,
-    "email_phishing": 47,
+    "email_phishing": 43,
     "insider": 1,
     "misdirected": 10,
     "physical": 2,
-    "third_party": 19,
-    "unknown": 260,
-    "webapp_vuln": 30
+    "third_party": 20,
+    "unknown": 275,
+    "webapp_vuln": 17
    },
    "sectors": {
     "education": 28,
     "finance": 32,
     "government": 28,
-    "healthcare": 185,
+    "healthcare": 184,
     "manufacturing": 9,
     "other": 12,
     "professional_services": 26,
     "retail": 16,
-    "technology": 46
+    "technology": 47
    },
    "types": {
-    "bec": 6,
-    "data_breach": 228,
-    "intrusion": 118,
-    "ransomware": 30
+    "data_breach": 250,
+    "intrusion": 121,
+    "ransomware": 11
    },
-   "vuln": 14,
+   "vuln": 8,
    "vulns_top": [
     {
      "c": "",
      "kev": false,
      "n": 4,
      "p": "Metabase"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 2,
-     "p": "Cacti"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Azure API Management"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Cisco SD-WAN"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Defunct Idunno AntiCsrf Library"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Drupal Commerce Core"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Drupal Installer"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 1,
-     "p": "Entra Connect Health"
     },
     {
      "c": "",
@@ -121963,10 +121217,22 @@
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "GL.iNet"
+     "p": "Microsoft Entra Connect Health"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "NemesIIS"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "eRAD"
     }
    ],
-   "yoy": 216
+   "yoy": 215
   },
   "all": {
    "affected": {
@@ -121988,15 +121254,15 @@
     "ca": 1789,
     "hhs": 922,
     "me": 0,
-    "press": 95,
+    "press": 96,
     "sec8k": 65,
     "stateag": 1789
    },
    "claim": 18,
-   "claim_checked": 531,
+   "claim_checked": 530,
    "ext_no": 95,
-   "ext_unknown": 2478,
-   "ext_yes": 180,
+   "ext_unknown": 2487,
+   "ext_yes": 172,
    "lag": {
     "by_ch": {
      "ca": {
@@ -122027,41 +121293,40 @@
     "median": 122,
     "p90": 348
    },
-   "n": 2753,
+   "n": 2754,
    "official_only": 2658,
-   "press_only": 76,
+   "press_only": 77,
    "prev": null,
-   "route_unknown": 2036,
+   "route_unknown": 2053,
    "routes": {
     "cloud_misconfig": 9,
-    "credential": 74,
+    "credential": 75,
     "device": 10,
-    "email_phishing": 313,
+    "email_phishing": 309,
     "insider": 20,
     "misdirected": 57,
     "physical": 8,
-    "third_party": 129,
-    "unknown": 2036,
-    "webapp_vuln": 97
+    "third_party": 130,
+    "unknown": 2053,
+    "webapp_vuln": 83
    },
    "sectors": {
     "education": 144,
     "finance": 309,
     "government": 88,
-    "healthcare": 1345,
+    "healthcare": 1344,
     "manufacturing": 68,
     "other": 211,
     "professional_services": 216,
     "retail": 112,
-    "technology": 260
+    "technology": 262
    },
    "types": {
-    "bec": 6,
-    "data_breach": 1737,
-    "intrusion": 890,
-    "ransomware": 120
+    "data_breach": 1767,
+    "intrusion": 893,
+    "ransomware": 94
    },
-   "vuln": 70,
+   "vuln": 64,
    "vulns_top": [
     {
      "c": "",
@@ -122097,12 +121362,6 @@
      "c": "",
      "kev": false,
      "n": 2,
-     "p": "Cacti"
-    },
-    {
-     "c": "",
-     "kev": false,
-     "n": 2,
      "p": "Online Flow"
     },
     {
@@ -122114,14 +121373,20 @@
     {
      "c": "",
      "kev": false,
-     "n": 2,
-     "p": "Oracle PeopleSoft"
+     "n": 1,
+     "p": "Adobe Commerce"
     },
     {
      "c": "",
      "kev": false,
      "n": 1,
-     "p": "Adobe Commerce"
+     "p": "Bleed"
+    },
+    {
+     "c": "",
+     "kev": false,
+     "n": 1,
+     "p": "Citrix"
     }
    ],
    "yoy": null

@@ -235,7 +235,7 @@
    "category": "webapp",
    "cvss": 7.7,
    "cvss_disp": "7.7",
-   "epss": 0.00868,
+   "epss": 0.01143,
    "epss_disp": "1%",
    "id": "CVE-2026-156442",
    "kev": 1,
@@ -251,8 +251,8 @@
    "category": "webapp",
    "cvss": 9.1,
    "cvss_disp": "9.1",
-   "epss": 0.01404,
-   "epss_disp": "1%",
+   "epss": 0.01624,
+   "epss_disp": "2%",
    "id": "CVE-2026-156441",
    "kev": 1,
    "kev_date": "2026-12-23",
@@ -267,8 +267,8 @@
    "category": "webapp",
    "cvss": 9.3,
    "cvss_disp": "9.3",
-   "epss": 0.74634,
-   "epss_disp": "75%",
+   "epss": 0.8246,
+   "epss_disp": "82%",
    "id": "CVE-2026-125615",
    "kev": 1,
    "kev_date": "2026-12-23",
@@ -283,7 +283,7 @@
    "category": "webapp",
    "cvss": 8.7,
    "cvss_disp": "8.7",
-   "epss": 0.01172,
+   "epss": 0.01298,
    "epss_disp": "1%",
    "id": "CVE-2026-144980",
    "kev": 1,
@@ -299,7 +299,7 @@
    "category": "webapp",
    "cvss": 10.0,
    "cvss_disp": "10.0",
-   "epss": 0.02836,
+   "epss": 0.03128,
    "epss_disp": "3%",
    "id": "CVE-2026-138442",
    "kev": 1,
@@ -315,8 +315,8 @@
    "category": "os",
    "cvss": 7.0,
    "cvss_disp": "7.0",
-   "epss": 0.00574,
-   "epss_disp": "1%",
+   "epss": 0.01835,
+   "epss_disp": "2%",
    "id": "CVE-2026-145459",
    "kev": 1,
    "kev_date": "2026-12-22",
@@ -433,11 +433,11 @@
    "kev": 0,
    "kev_date": "",
    "kev_disp": "—",
-   "pdisp": "A security issue was…",
-   "product": "",
+   "pdisp": "ingress-nginx",
+   "product": "ingress-nginx",
    "published": "2025-03-25",
    "title": "A security issue was discovered in Kubernetes where under certain conditions, an…",
-   "vendor": ""
+   "vendor": "Kubernetes"
   },
   {
    "category": "network",
@@ -449,11 +449,11 @@
    "kev": 0,
    "kev_date": "",
    "kev_disp": "—",
-   "pdisp": "An OS command injection…",
-   "product": "",
+   "pdisp": "E4200 ほか",
+   "product": "E4200 ほか",
    "published": "2025-06-24",
    "title": "An OS command injection vulnerability exists in various models of E-Series…",
-   "vendor": ""
+   "vendor": "Linksys"
   },
   {
    "category": "library",
@@ -520,7 +520,7 @@
    "vendor": "F5"
   }
  ],
- "generated": "2026-12-25T04:30:24Z",
+ "generated": "2026-12-26T01:26:16Z",
  "monthly": [
   {
    "kev": 16,
@@ -645,8 +645,8 @@
  ],
  "stats": [
   {
-   "epss50_disp": "3,532",
-   "epss90_disp": "348",
+   "epss50_disp": "3,533",
+   "epss90_disp": "347",
    "kev30_disp": "77",
    "kev7_disp": "41"
   }

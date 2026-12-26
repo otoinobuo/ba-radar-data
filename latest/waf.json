@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-25. https://ba-cybersecurity.com/radar/waf/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-26. https://ba-cybersecurity.com/radar/waf/ .",
   "data": "https://ba-cybersecurity.com/radar/waf/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,23 +11,23 @@
   "publisher": "ba-cybersecurity.com",
   "title": "WAF Rule Watch"
  },
- "asof": "2026-12-25",
+ "asof": "2026-12-26",
  "coverage": {
-  "any": 25,
-  "kev90": 143,
+  "any": 23,
+  "kev90": 141,
   "per_vendor": {
    "akamai": 0,
    "aws": 5,
    "azure": 0,
-   "cloudflare": 16,
+   "cloudflare": 14,
    "crowdsec": 14,
    "crs": 2,
    "gcp": 1,
    "imperva": 6,
    "wafcharm": 7
   },
-  "radar_obs": 24,
-  "radar_only": 15,
+  "radar_obs": 13,
+  "radar_only": 9,
   "rows": [
    {
     "added": "2026-12-23",
@@ -465,9 +465,7 @@
      "imperva": null,
      "wafcharm": null
     },
-    "obs": [
-     "us"
-    ],
+    "obs": [],
     "p": "Microsoft Windows",
     "src": "kev"
    },
@@ -913,9 +911,7 @@
      },
      "wafcharm": null
     },
-    "obs": [
-     "us"
-    ],
+    "obs": [],
     "p": "Microsoft Windows",
     "src": "kev"
    },
@@ -1043,9 +1039,7 @@
       "u": "https://www.wafcharm.com/jp/news/20261211/"
      }
     },
-    "obs": [
-     "us"
-    ],
+    "obs": [],
     "p": "Microsoft .NET Framework",
     "src": "kev"
    },
@@ -1081,9 +1075,7 @@
      "imperva": null,
      "wafcharm": null
     },
-    "obs": [
-     "us"
-    ],
+    "obs": [],
     "p": "Microsoft Exchange Server",
     "src": "kev"
    },
@@ -1137,9 +1129,7 @@
      "imperva": null,
      "wafcharm": null
     },
-    "obs": [
-     "us"
-    ],
+    "obs": [],
     "p": "Microsoft Azure API Management (APIM)",
     "src": "kev"
    },
@@ -2746,50 +2736,6 @@
     "src": "kev"
    },
    {
-    "added": "2026-09-27",
-    "c": "CVE-2026-88772",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": {
-      "d": "2026-10-19",
-      "t": "Beyond the patch: Protecting your NetScaler gateway against future vulnerabilities",
-      "u": "https://blog.cloudflare.com/protect-your-netscaler-gateway/"
-     },
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Citrix NetScaler",
-    "src": "kev"
-   },
-   {
-    "added": "2026-09-27",
-    "c": "CVE-2026-88771",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": {
-      "d": "2026-10-01",
-      "t": "WAF - WAF Release - 2026-10-01 - Emergency",
-      "u": "https://developers.cloudflare.com/changelog/post/2026-10-01-emergency-waf-release/"
-     },
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Citrix NetScaler",
-    "src": "kev"
-   },
-   {
     "added": "",
     "c": "CVE-2026-72898",
     "cov": {
@@ -2889,126 +2835,6 @@
     },
     "obs": [
      "jp"
-    ],
-    "p": "",
-    "src": "radar"
-   },
-   {
-    "added": "",
-    "c": "CVE-2026-42897",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [
-     "us"
-    ],
-    "p": "",
-    "src": "radar"
-   },
-   {
-    "added": "",
-    "c": "CVE-2026-20961",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [
-     "us"
-    ],
-    "p": "Entra Connect",
-    "src": "radar"
-   },
-   {
-    "added": "",
-    "c": "CVE-2026-135312",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [
-     "us"
-    ],
-    "p": "Windows Narrator",
-    "src": "radar"
-   },
-   {
-    "added": "",
-    "c": "CVE-2026-127227",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [
-     "us"
-    ],
-    "p": "",
-    "src": "radar"
-   },
-   {
-    "added": "",
-    "c": "CVE-2026-126983",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [
-     "us"
-    ],
-    "p": "SMB",
-    "src": "radar"
-   },
-   {
-    "added": "",
-    "c": "CVE-2026-118737",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [
-     "us"
     ],
     "p": "",
     "src": "radar"
@@ -3126,12 +2952,12 @@
     "src": "radar"
    }
   ],
-  "targets": 158
+  "targets": 150
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-25T01:30:19Z",
+ "generated": "2026-12-26T01:30:33Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -4892,13 +4718,13 @@
     "rules_update"
    ],
    "last": "2026-12-22",
-   "lt": "v4.25.3 (LTS)",
-   "lu": "https://github.com/coreruleset/coreruleset/releases/tag/v4.25.3",
+   "lt": "v4.32.0",
+   "lu": "https://github.com/coreruleset/coreruleset/releases/tag/v4.32.0",
    "n30": 2,
    "n90": 5,
    "name": "OWASP CRS",
    "v": "crs",
-   "ver": "4.25.3"
+   "ver": "4.32.0"
   },
   {
    "gap": 20,

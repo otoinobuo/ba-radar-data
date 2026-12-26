@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). PHP2Shell Watch, data as of 2026-12-25. https://ba-cybersecurity.com/radar/php2shell/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). PHP2Shell Watch, data as of 2026-12-26. https://ba-cybersecurity.com/radar/php2shell/ .",
   "data": "https://ba-cybersecurity.com/radar/php2shell/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "PHP2Shell Watch"
  },
- "asof": "2026-12-25",
+ "asof": "2026-12-26",
  "cves": [
   "CVE-2026-109618",
   "CVE-2026-109619"
@@ -676,17 +676,27 @@
     "excluded": 0,
     "not_observed": 0
    }
+  },
+  {
+   "d": "2026-12-26",
+   "n": {
+    "attempts_observed": 0,
+    "compromise_confirmed": 0,
+    "compromise_reported": 0,
+    "excluded": 0,
+    "not_observed": 0
+   }
   }
  ],
  "disclosed": "2026-10-21",
  "edition": "php2shell",
  "feeds_n": 40,
  "feeds_ok": 40,
- "generated": "2026-12-25T02:30:57Z",
+ "generated": "2026-12-26T02:30:45Z",
  "headline": {
   "attempts": 29,
   "confirmed": 0,
-  "days": 65,
+  "days": 66,
   "excluded": 3,
   "investigating": 1,
   "latest_success": "2026-11-18",
@@ -701,7 +711,7 @@
   {
    "added": "2026-10-26",
    "c": "CVE-2026-109618",
-   "checked": "2026-12-25T02:30:56Z",
+   "checked": "2026-12-26T02:30:45Z",
    "due": "2026-10-29",
    "listed": true,
    "rw": "Unknown"
@@ -709,7 +719,7 @@
   {
    "added": "2026-10-26",
    "c": "CVE-2026-109619",
-   "checked": "2026-12-25T02:30:56Z",
+   "checked": "2026-12-26T02:30:45Z",
    "due": "2026-10-29",
    "listed": true,
    "rw": "Unknown"
@@ -976,7 +986,7 @@
    "ja": "PHP2Shell とは別の欠陥。設定で session.serialize_handler を php_binary か php_serialize にし、アプリが session_start() の前に ini_set() で php に切り替え、セッションのアップロード進捗が有効(既定)のまま、というまれな組み合わせでだけ起きる。PHP は次の定例の修正版で直すとし、それまでは session.upload_progress.enabled=0 にするよう勧めている。これは 10/21 に CVE-2026-109619 の回避策として挙がっていた設定で、適用済みならそのまま維持すればよいとしている。影響する版と深刻度は未公表。",
    "kev": {
     "added": "",
-    "checked": "2026-12-25T02:30:56Z",
+    "checked": "2026-12-26T02:30:45Z",
     "listed": false
    },
    "pub": "PHP",

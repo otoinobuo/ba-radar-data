@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-25. https://ba-cybersecurity.com/radar/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-26. https://ba-cybersecurity.com/radar/ .",
   "data": "https://ba-cybersecurity.com/radar/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,8 +11,191 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-25T00:10:31Z",
+ "generated": "2026-12-26T01:25:53Z",
  "incidents": [
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "o": "ココス",
+   "oe": "Cocos Japan Co., Ltd.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-25",
+     "t": "テイクアウトサイトの一時保管ファイルから情報流出か - ココス",
+     "u": "https://www.security-next.com/194597"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "o": "アニメイト",
+   "oe": "Animate Corporation",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-25",
+     "t": "通販システムで個人情報が流出 - アニメイト",
+     "u": "https://www.security-next.com/194060"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "o": "周南市",
+   "oe": "Shunan City",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-25",
+     "t": "生徒の個人情報含む私物USBメモリを紛失 - 周南市",
+     "u": "https://www.security-next.com/194287"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "no"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "o": "つくば市",
+   "oe": "Tsukuba City",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-25",
+     "t": "開示文書の墨塗り処理で不備、異なる手順で発生 - つくば市",
+     "u": "https://www.security-next.com/194724"
+    }
+   ],
+   "t": "leak",
+   "v": "insider",
+   "x": "no"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "o": "ジャパン・プロフェッショナル・バスケットボールリーグ",
+   "oe": "Japan Professional Basketball League",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-25",
+     "t": "業務システムから取引先の個人情報が流出 - B.LEAGUE",
+     "u": "https://www.security-next.com/194719"
+    }
+   ],
+   "t": "leak",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "アイリスオーヤマ （第2報）株式会社アイリスプラザECサイト一時停止のお知らせ",
+     "u": "https://www.irisohyama.co.jp/news/2026?date=1105"
+    },
+    {
+     "d": "",
+     "t": "アイリスオーヤマ （第3報）株式会社アイリスプラザECサイト 不正アクセスに関する調査結果と再発防止策のお知らせ",
+     "u": "https://www.irisohyama.co.jp/news/2026?date=1224"
+    }
+   ],
+   "o": "アイリスプラザ",
+   "oe": "Iris Plaza",
+   "on": "https://www.irisohyama.co.jp/news/2026?date=1105",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-25",
+     "t": "アイリスプラザが不正アクセスの調査結果を公表し漏えいの可能性が最大約875万人に拡大",
+     "u": "https://cybersecurity-jp.com/news/121625"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "o": "東北電力ネットワーク",
+   "oe": "Tohoku Electric Power Network",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-25",
+     "t": "東北電気保安協会で不正アクセス、顧客情報最大600万件が漏えいした可能性",
+     "u": "https://cybersecurity-jp.com/news/121560"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "o": "JKA",
+   "oe": "JKA",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-25",
+     "t": "JKAの競輪基幹システムに不正アクセス 全8開催順延と会員情報漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/121561"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-25",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "カシオ計算機 業務委託先Yotpo社への不正アクセスによる情報漏えいに関するお知らせ",
+     "u": "https://www.casio.co.jp/release/2026/1222-yotpo"
+    }
+   ],
+   "o": "カシオ計算機",
+   "oe": "Casio Computer Co., Ltd.",
+   "on": "https://www.casio.co.jp/release/2026/1222-yotpo",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-25",
+     "t": "カシオ計算機が委託先Yotpoの不正アクセスで顧客情報135万件漏えいの恐れ",
+     "u": "https://cybersecurity-jp.com/news/121562"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
   {
    "d": "2026-12-25",
    "ls": "none_found",
@@ -129,7 +312,7 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
+   "v": "vendor_cloud",
    "x": "unknown"
   },
   {
@@ -147,8 +330,8 @@
     }
    ],
    "t": "leak",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-24",
@@ -183,8 +366,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-24",
@@ -209,8 +392,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "credential",
+   "x": "yes"
   },
   {
    "d": "2026-12-24",
@@ -250,11 +433,17 @@
      "p": "2026-12-24",
      "t": "ドスパラ運営のサードウェーブが不正アクセスを受け727万5,328人分の情報漏えいのおそれ",
      "u": "https://cybersecurity-jp.com/news/121549"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-25",
+     "t": "PCショップの顧客情報が流出した可能性 - サードウェーブ",
+     "u": "https://www.security-next.com/194653"
     }
    ],
    "t": "unauthorized_access",
    "v": "unknown",
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "d": "2026-12-24",
@@ -305,8 +494,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "webapp",
+   "x": "yes"
   },
   {
    "d": "2026-12-24",
@@ -833,6 +1022,16 @@
    "ls": "none_found",
    "nn": [
     {
+     "d": "2026-12-25",
+     "t": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
+     "u": "https://www.digital.go.jp/press/20261225_01"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "「マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について」に関するFAQ",
+     "u": "https://www.digital.go.jp/press/20261225_01/FAQ"
+    },
+    {
      "d": "",
      "t": "障害・メンテナンス",
      "u": "https://myna.go.jp/html/info/index.html"
@@ -840,7 +1039,7 @@
    ],
    "o": "デジタル庁",
    "oe": "Digital Agency",
-   "on": "https://myna.go.jp/html/info/index.html",
+   "on": "https://www.digital.go.jp/press/20261225_01",
    "os": "found",
    "s": [
     {
@@ -854,6 +1053,18 @@
      "p": "2026-12-23",
      "t": "デジタル庁のマイナポータル関連システムで不正アクセス、電子申請など停止",
      "u": "https://cybersecurity-jp.com/news/121414"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-25",
+     "t": "マイナポータル電子申請システム等へ不正アクセス 約30万人分の個人情報漏えいの可能性",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/25/57172.html"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-25",
+     "t": "デジタル庁がマイナポータル電子申請への不正アクセスで約30万人の個人情報漏えいの可能性を発表",
+     "u": "https://cybersecurity-jp.com/news/121630"
     }
    ],
    "t": "unauthorized_access",
@@ -1887,6 +2098,12 @@
      "p": "2026-12-17",
      "t": "名鉄観光サービスがWebへの不正アクセスで最大約400万件の情報流出の可能性を公表",
      "u": "https://cybersecurity-jp.com/news/120943"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-25",
+     "t": "顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス",
+     "u": "https://www.security-next.com/194269"
     }
    ],
    "t": "unauthorized_access",
@@ -2847,6 +3064,11 @@
      "d": "2026-12-11",
      "t": "はてなの告知",
      "u": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000"
+    },
+    {
+     "d": "2026-12-22",
+     "t": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（第二報）",
+     "u": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000"
     }
    ],
    "o": "はてなブログ",
@@ -19020,11 +19242,6 @@
      "d": "",
      "t": "利用履歴照会サービス再開のお知らせ",
      "u": "https://www.nimoca.jp/news/detail/109"
-    },
-    {
-     "d": "",
-     "t": "利用履歴照会の一時停止について",
-     "u": "https://www.nimoca.jp/news/detail/106"
     }
    ],
    "o": "ニモカ",
