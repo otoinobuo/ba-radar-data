@@ -11,8 +11,64 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-26T01:25:53Z",
+ "generated": "2026-12-26T23:51:20Z",
  "incidents": [
+  {
+   "d": "2026-12-27",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-24",
+     "t": "【重要】弊社デジタルサービスの安全確認のための停止について",
+     "u": "https://company.benesse.co.jp/notice/post.html"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "弊社デジタルサービス安全性確認のための停止について（GTEC・GELP）",
+     "u": "https://www.benesse.co.jp/gtec/fs/cuet/news/pdf/nedws1225.pdf"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "【重要】サービス停止期間中にご利用いただける学習コンテンツのご案内",
+     "u": "https://faq.benesse.co.jp/info_and_news/show/1859?site_domain=help"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "『こどもちゃれんじ講座』サービス停止期間中のご提供教材について",
+     "u": "https://faq.benesse.co.jp/info_and_news/show/1855?site_domain=kodomo"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "【重要】サービス停止期間中にご利用いただける学習コンテンツのご案内（進研ゼミ小学講座）",
+     "u": "https://faq.benesse.co.jp/info_and_news/show/1860?site_domain=sho"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "【重要】『中学講座』『中学準備講座』デジタル学習 サービス停止期間中のご提供教材について",
+     "u": "https://faq.benesse.co.jp/info_and_news/show/1856?site_domain=chu"
+    },
+    {
+     "d": "2026-12-26",
+     "t": "【重要】サービス停止期間中にご利用いただける学習コンテンツのご案内（進研ゼミ高校講座）",
+     "u": "https://faq.benesse.co.jp/info_and_news/show/1857?site_domain=kou"
+    }
+   ],
+   "o": "ベネッセ",
+   "oe": "Benesse Corporation",
+   "on": "https://company.benesse.co.jp/notice/post.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "piyolog.hatenadiary.jp",
+     "p": "2026-12-27",
+     "t": "ベネッセの会員サイトへの不正アクセスについてまとめてみた",
+     "u": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "yes"
+  },
   {
    "d": "2026-12-25",
    "ls": "none_found",
@@ -7089,11 +7145,6 @@
      "d": "",
      "t": "当社社内ネットワークへの不正アクセスに関する調査完了および対策実施について",
      "u": "https://www.enecom.co.jp/information/4121"
-    },
-    {
-     "d": "",
-     "t": "当社の社内ネットワークへの不正アクセスについて",
-     "u": "https://www.enecom.co.jp/information/3920"
     }
    ],
    "o": "株式会社エネコム",
