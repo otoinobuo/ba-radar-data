@@ -395,7 +395,7 @@
    "category": "middleware",
    "cvss": 6.5,
    "cvss_disp": "6.5",
-   "epss": 0.99831,
+   "epss": 0.99836,
    "epss_disp": "100%",
    "id": "CVE-2025-53771",
    "kev": 0,
@@ -520,7 +520,7 @@
    "vendor": "F5"
   }
  ],
- "generated": "2026-12-27T04:30:30Z",
+ "generated": "2026-12-28T04:30:27Z",
  "monthly": [
   {
    "kev": 16,
@@ -645,7 +645,7 @@
  ],
  "stats": [
   {
-   "epss50_disp": "3,534",
+   "epss50_disp": "3,533",
    "epss90_disp": "346",
    "kev30_disp": "77",
    "kev7_disp": "41"
