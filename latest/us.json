@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-26. https://ba-cybersecurity.com/radar/us/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-27. https://ba-cybersecurity.com/radar/us/ .",
   "data": "https://ba-cybersecurity.com/radar/us/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "US Breach Radar"
  },
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -21,7 +21,7 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-27T00:47:51Z",
+ "generated": "2026-12-28T00:46:04Z",
  "incidents": [
   {
    "a": null,
@@ -45,7 +45,7 @@
      "u": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/"
     }
    ],
-   "sec": "other",
+   "sec": "education",
    "st": "",
    "t": "data_breach",
    "v": "unknown",
@@ -72,14 +72,20 @@
      "p": "2026-12-26",
      "t": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
      "u": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-27",
+     "t": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "u": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/"
     }
    ],
    "sec": "healthcare",
    "st": "",
    "t": "data_breach",
-   "v": "webapp_vuln",
+   "v": "unknown",
    "vl": [],
-   "x": "yes"
+   "x": "unknown"
   },
   {
    "a": null,
@@ -122067,65 +122073,65 @@
    },
    "both": 8,
    "ch": {
-    "ca": 60,
+    "ca": 59,
     "hhs": 0,
     "me": 0,
-    "press": 62,
+    "press": 61,
     "sec8k": 2,
-    "stateag": 60
+    "stateag": 59
    },
    "claim": 10,
-   "claim_checked": 116,
+   "claim_checked": 114,
    "ext_no": 2,
-   "ext_unknown": 94,
-   "ext_yes": 20,
+   "ext_unknown": 93,
+   "ext_yes": 19,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 35,
+      "known": 34,
       "median": 52,
-      "p90": 150
+      "p90": 151
      }
     },
     "hist": {
      "31_60": 11,
      "61_90": 3,
-     "8_30": 9,
+     "8_30": 8,
      "91_180": 9,
      "gt180": 3,
      "lt8": 0
     },
-    "known": 35,
+    "known": 34,
     "median": 52,
-    "p90": 150
+    "p90": 151
    },
-   "n": 116,
-   "official_only": 54,
-   "press_only": 54,
-   "prev": 152,
-   "route_unknown": 77,
+   "n": 114,
+   "official_only": 53,
+   "press_only": 53,
+   "prev": 150,
+   "route_unknown": 76,
    "routes": {
     "credential": 4,
     "email_phishing": 11,
     "insider": 1,
     "misdirected": 1,
     "third_party": 9,
-    "unknown": 77,
-    "webapp_vuln": 13
+    "unknown": 76,
+    "webapp_vuln": 12
    },
    "sectors": {
-    "education": 7,
-    "finance": 16,
-    "government": 16,
+    "education": 8,
+    "finance": 15,
+    "government": 15,
     "healthcare": 24,
     "manufacturing": 5,
-    "other": 7,
+    "other": 6,
     "professional_services": 7,
     "retail": 7,
     "technology": 27
    },
    "types": {
-    "data_breach": 104,
+    "data_breach": 102,
     "intrusion": 7,
     "ransomware": 5
    },
@@ -122162,48 +122168,48 @@
      "p": "eRAD"
     }
    ],
-   "yoy": 75
+   "yoy": 76
   },
   "365": {
    "affected": {
     "buckets": {
      "100k": 45,
      "10k": 134,
-     "1k": 224,
+     "1k": 223,
      "1m": 24,
      "lt1k": 136
     },
-    "known": 563,
+    "known": 562,
     "max": 15000000,
-    "median": 4713,
-    "p90": 144945,
-    "sum": 103535295
+    "median": 4719,
+    "p90": 145083,
+    "sum": 103531260
    },
    "both": 20,
    "ch": {
-    "ca": 593,
-    "hhs": 563,
+    "ca": 592,
+    "hhs": 562,
     "me": 0,
     "press": 134,
     "sec8k": 21,
-    "stateag": 593
+    "stateag": 592
    },
    "claim": 24,
    "claim_checked": 568,
    "ext_no": 41,
    "ext_unknown": 1107,
-   "ext_yes": 70,
+   "ext_yes": 69,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 304,
+      "known": 303,
       "median": 98,
       "p90": 358
      },
      "hhs": {
-      "known": 50,
-      "median": 61,
-      "p90": 308
+      "known": 49,
+      "median": 60,
+      "p90": 311
      },
      "sec8k": {
       "known": 2,
@@ -122216,17 +122222,17 @@
      "61_90": 38,
      "8_30": 36,
      "91_180": 70,
-     "gt180": 90,
+     "gt180": 89,
      "lt8": 3
     },
-    "known": 304,
+    "known": 303,
     "median": 98,
     "p90": 358
    },
-   "n": 1218,
-   "official_only": 1084,
+   "n": 1217,
+   "official_only": 1083,
    "press_only": 114,
-   "prev": 824,
+   "prev": 821,
    "route_unknown": 898,
    "routes": {
     "cloud_misconfig": 4,
@@ -122238,22 +122244,22 @@
     "physical": 4,
     "third_party": 57,
     "unknown": 898,
-    "webapp_vuln": 34
+    "webapp_vuln": 33
    },
    "sectors": {
-    "education": 53,
+    "education": 54,
     "finance": 100,
     "government": 45,
-    "healthcare": 700,
+    "healthcare": 699,
     "manufacturing": 25,
-    "other": 51,
+    "other": 50,
     "professional_services": 80,
     "retail": 40,
     "technology": 124
    },
    "types": {
     "data_breach": 649,
-    "intrusion": 546,
+    "intrusion": 545,
     "ransomware": 23
    },
    "vuln": 17,
@@ -122319,7 +122325,7 @@
      "p": "Oracle E-Business Suite (EBS)"
     }
    ],
-   "yoy": 824
+   "yoy": 821
   },
   "7": {
    "affected": {
@@ -122341,15 +122347,15 @@
     "ca": 2,
     "hhs": 0,
     "me": 0,
-    "press": 13,
+    "press": 12,
     "sec8k": 0,
     "stateag": 2
    },
    "claim": 1,
-   "claim_checked": 15,
+   "claim_checked": 14,
    "ext_no": 0,
    "ext_unknown": 11,
-   "ext_yes": 4,
+   "ext_yes": 3,
    "lag": {
     "by_ch": {},
     "hist": {
@@ -122364,29 +122370,28 @@
     "median": 0,
     "p90": 0
    },
-   "n": 15,
+   "n": 14,
    "official_only": 2,
-   "press_only": 13,
-   "prev": 45,
+   "press_only": 12,
+   "prev": 46,
    "route_unknown": 10,
    "routes": {
     "email_phishing": 1,
     "third_party": 1,
     "unknown": 10,
-    "webapp_vuln": 3
+    "webapp_vuln": 2
    },
    "sectors": {
-    "education": 1,
-    "finance": 2,
+    "education": 2,
+    "finance": 1,
     "government": 2,
     "healthcare": 3,
-    "other": 1,
     "professional_services": 1,
     "retail": 1,
     "technology": 4
    },
    "types": {
-    "data_breach": 15
+    "data_breach": 14
    },
    "vuln": 1,
    "vulns_top": [
@@ -122397,66 +122402,66 @@
      "p": "ITSM"
     }
    ],
-   "yoy": 10
+   "yoy": 11
   },
   "90": {
    "affected": {
     "buckets": {
      "100k": 9,
      "10k": 22,
-     "1k": 57,
+     "1k": 56,
      "1m": 9,
      "lt1k": 43
     },
-    "known": 140,
+    "known": 139,
     "max": 8179772,
-    "median": 3053,
-    "p90": 184190,
-    "sum": 30404265
+    "median": 3047,
+    "p90": 190178,
+    "sum": 30401092
    },
    "both": 19,
    "ch": {
-    "ca": 187,
-    "hhs": 140,
+    "ca": 186,
+    "hhs": 139,
     "me": 0,
     "press": 131,
     "sec8k": 2,
-    "stateag": 187
+    "stateag": 186
    },
    "claim": 23,
-   "claim_checked": 417,
+   "claim_checked": 416,
    "ext_no": 15,
    "ext_unknown": 358,
-   "ext_yes": 44,
+   "ext_yes": 43,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 102,
-      "median": 62,
+      "known": 101,
+      "median": 64,
       "p90": 289
      },
      "hhs": {
-      "known": 14,
-      "median": 58,
-      "p90": 235
+      "known": 13,
+      "median": 59,
+      "p90": 242
      }
     },
     "hist": {
-     "31_60": 29,
+     "31_60": 28,
      "61_90": 11,
      "8_30": 21,
      "91_180": 18,
      "gt180": 23,
      "lt8": 0
     },
-    "known": 102,
-    "median": 62,
+    "known": 101,
+    "median": 64,
     "p90": 289
    },
-   "n": 417,
-   "official_only": 286,
+   "n": 416,
+   "official_only": 285,
    "press_only": 112,
-   "prev": 299,
+   "prev": 293,
    "route_unknown": 292,
    "routes": {
     "cloud_misconfig": 2,
@@ -122468,22 +122473,22 @@
     "physical": 2,
     "third_party": 25,
     "unknown": 292,
-    "webapp_vuln": 24
+    "webapp_vuln": 23
    },
    "sectors": {
-    "education": 31,
+    "education": 32,
     "finance": 32,
     "government": 30,
-    "healthcare": 187,
+    "healthcare": 186,
     "manufacturing": 9,
-    "other": 13,
+    "other": 12,
     "professional_services": 28,
     "retail": 16,
     "technology": 71
    },
    "types": {
     "data_breach": 272,
-    "intrusion": 131,
+    "intrusion": 130,
     "ransomware": 14
    },
    "vuln": 11,
@@ -122543,7 +122548,7 @@
      "p": "eRAD"
     }
    ],
-   "yoy": 217
+   "yoy": 218
   },
   "all": {
    "affected": {
@@ -122572,8 +122577,8 @@
    "claim": 24,
    "claim_checked": 568,
    "ext_no": 95,
-   "ext_unknown": 2514,
-   "ext_yes": 182,
+   "ext_unknown": 2515,
+   "ext_yes": 181,
    "lag": {
     "by_ch": {
      "ca": {
@@ -122608,7 +122613,7 @@
    "official_only": 2657,
    "press_only": 114,
    "prev": null,
-   "route_unknown": 2072,
+   "route_unknown": 2073,
    "routes": {
     "cloud_misconfig": 10,
     "credential": 80,
@@ -122618,16 +122623,16 @@
     "misdirected": 57,
     "physical": 8,
     "third_party": 135,
-    "unknown": 2072,
-    "webapp_vuln": 90
+    "unknown": 2073,
+    "webapp_vuln": 89
    },
    "sectors": {
-    "education": 147,
+    "education": 148,
     "finance": 309,
     "government": 91,
     "healthcare": 1347,
     "manufacturing": 68,
-    "other": 212,
+    "other": 211,
     "professional_services": 218,
     "retail": 112,
     "technology": 287

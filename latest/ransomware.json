@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Ransomware Radar, data as of 2026-12-26. https://ba-cybersecurity.com/radar/ransomware/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Ransomware Radar, data as of 2026-12-27. https://ba-cybersecurity.com/radar/ransomware/ .",
   "data": "https://ba-cybersecurity.com/radar/ransomware/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Ransomware Radar"
  },
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "coverage": {
   "chats_updated": "2026-09-21",
   "claims_from": "2020-01-12",
@@ -21,10 +21,6 @@
   "threat_from": "2020-01-12"
  },
  "daily": [
-  {
-   "d": "2026-09-28",
-   "n": 72
-  },
   {
    "d": "2026-09-29",
    "n": 56
@@ -380,9 +376,24 @@
   {
    "d": "2026-12-26",
    "n": 115
+  },
+  {
+   "d": "2026-12-27",
+   "n": 17
   }
  ],
  "disclosed": [
+  {
+   "dd": "2026-12-25",
+   "e": "japan",
+   "enc": "",
+   "k": "ransomware",
+   "ls": "none_found",
+   "o": "東京ガスファシリティサービス",
+   "out": "",
+   "u": "https://ba-cybersecurity.com/radar/#q=%E6%9D%B1%E4%BA%AC%E3%82%AC%E3%82%B9%E3%83%95%E3%82%A1%E3%82%B7%E3%83%AA%E3%83%86%E3%82%A3%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9",
+   "xt": ""
+  },
   {
    "dd": "2026-12-24",
    "e": "japan",
@@ -1617,7 +1628,7 @@
   }
  ],
  "edition": "ransomware",
- "generated": "2026-12-27T03:11:14Z",
+ "generated": "2026-12-28T03:01:15Z",
  "groups": [
   {
    "chats": 0,
@@ -1625,8 +1636,8 @@
    "described_share": 0.857,
    "first": "2025-09-09",
    "g": "the gentlemen",
-   "last": "2026-12-25",
-   "n30": 193,
+   "last": "2026-12-28",
+   "n30": 192,
    "n365": 1347,
    "released_share": 0.003
   },
@@ -1636,8 +1647,8 @@
    "described_share": 0.0,
    "first": "2022-10-08",
    "g": "qilin",
-   "last": "2026-12-26",
-   "n30": 109,
+   "last": "2026-12-27",
+   "n30": 110,
    "n365": 1333,
    "released_share": 0.0
   },
@@ -1647,7 +1658,7 @@
    "described_share": 0.024,
    "first": "2026-09-18",
    "g": "n0n",
-   "last": "2026-12-25",
+   "last": "2026-12-28",
    "n30": 300,
    "n365": 764,
    "released_share": 0.0
@@ -1658,8 +1669,8 @@
    "described_share": 0.202,
    "first": "2023-08-09",
    "g": "inc ransom",
-   "last": "2026-12-25",
-   "n30": 43,
+   "last": "2026-12-28",
+   "n30": 40,
    "n365": 505,
    "released_share": 0.015
   },
@@ -1693,7 +1704,7 @@
    "g": "dragonforce",
    "last": "2026-10-30",
    "n30": 0,
-   "n365": 340,
+   "n365": 337,
    "released_share": 0.003
   },
   {
@@ -1732,23 +1743,23 @@
   {
    "chats": 0,
    "deadline_median": null,
-   "described_share": 1.0,
-   "first": "2024-11-20",
-   "g": "safepay",
-   "last": "2026-12-26",
-   "n30": 19,
-   "n365": 250,
-   "released_share": 0.0
-  },
-  {
-   "chats": 0,
-   "deadline_median": null,
    "described_share": 0.343,
    "first": "2021-09-09",
    "g": "clop",
    "last": "2026-12-02",
    "n30": 1,
    "n365": 248,
+   "released_share": 0.0
+  },
+  {
+   "chats": 0,
+   "deadline_median": null,
+   "described_share": 1.0,
+   "first": "2024-11-20",
+   "g": "safepay",
+   "last": "2026-12-26",
+   "n30": 19,
+   "n365": 241,
    "released_share": 0.0
   },
   {
@@ -1820,12 +1831,12 @@
   {
    "chats": 0,
    "deadline_median": null,
-   "described_share": 0.984,
+   "described_share": 0.985,
    "first": "2023-06-09",
    "g": "rhysida",
-   "last": "2026-12-25",
-   "n30": 43,
-   "n365": 127,
+   "last": "2026-12-27",
+   "n30": 45,
+   "n365": 130,
    "released_share": 0.0
   },
   {
@@ -1846,7 +1857,7 @@
    "first": "2026-06-15",
    "g": "deadlock",
    "last": "2026-12-08",
-   "n30": 2,
+   "n30": 1,
    "n365": 120,
    "released_share": 0.008
   },
@@ -1923,7 +1934,7 @@
    "first": "2025-02-25",
    "g": "anubis",
    "last": "2026-12-24",
-   "n30": 8,
+   "n30": 7,
    "n365": 91,
    "released_share": 0.0
   },
@@ -2242,14 +2253,14 @@
    }
   },
   {
-   "groups": 108,
+   "groups": 109,
    "m": "2026-12",
-   "n": 2082,
+   "n": 2099,
    "top": {
     "2027 dataleaks": 146,
     "bavacai": 294,
     "n0n": 300,
-    "qilin": 95,
+    "qilin": 97,
     "the gentlemen": 190
    }
   }
@@ -4053,7 +4064,7 @@
   {
    "cc": "",
    "d": "2025-09-26",
-   "dd": "2025-10-31",
+   "dd": "2026-03-23",
    "e": "us",
    "o": "Expert MRI",
    "out": "",
@@ -4063,7 +4074,7 @@
   {
    "cc": "",
    "d": "2025-09-26",
-   "dd": "2026-03-23",
+   "dd": "2025-10-31",
    "e": "us",
    "o": "Expert MRI",
    "out": "",
@@ -4133,21 +4144,21 @@
   {
    "cc": "US",
    "d": "2025-09-16",
-   "dd": "2026-01-30",
-   "e": "us",
-   "o": "Wakefield & Associates, LLC",
-   "out": "",
-   "sec": "professional_services",
-   "u": "https://ba-cybersecurity.com/radar/us/#q=Wakefield%20%26%20Associates%2C%20LLC"
-  },
-  {
-   "cc": "US",
-   "d": "2025-09-16",
    "dd": "2025-11-07",
    "e": "us",
    "o": "Wakefield & Associates, LLC",
    "out": "",
    "sec": "healthcare",
+   "u": "https://ba-cybersecurity.com/radar/us/#q=Wakefield%20%26%20Associates%2C%20LLC"
+  },
+  {
+   "cc": "US",
+   "d": "2025-09-16",
+   "dd": "2026-01-30",
+   "e": "us",
+   "o": "Wakefield & Associates, LLC",
+   "out": "",
+   "sec": "professional_services",
    "u": "https://ba-cybersecurity.com/radar/us/#q=Wakefield%20%26%20Associates%2C%20LLC"
   },
   {
@@ -4893,22 +4904,22 @@
   {
    "cc": "",
    "d": "2024-03-21",
-   "dd": "2024-03-12",
-   "e": "us",
-   "o": "MARINEMAX INC",
-   "out": "",
-   "sec": "retail",
-   "u": "https://ba-cybersecurity.com/radar/us/#q=MARINEMAX%20INC"
-  },
-  {
-   "cc": "",
-   "d": "2024-03-21",
    "dd": "2024-07-16",
    "e": "us",
    "o": "MarineMax, Inc.",
    "out": "",
    "sec": "retail",
    "u": "https://ba-cybersecurity.com/radar/us/#q=MarineMax%2C%20Inc."
+  },
+  {
+   "cc": "",
+   "d": "2024-03-21",
+   "dd": "2024-03-12",
+   "e": "us",
+   "o": "MARINEMAX INC",
+   "out": "",
+   "sec": "retail",
+   "u": "https://ba-cybersecurity.com/radar/us/#q=MARINEMAX%20INC"
   },
   {
    "cc": "",
@@ -5237,20 +5248,20 @@
     "AE": 19,
     "AU": 34,
     "BR": 35,
-    "CA": 59,
-    "CH": 35,
-    "DE": 46,
+    "CA": 57,
+    "CH": 34,
+    "DE": 45,
     "ES": 28,
     "FR": 54,
     "GB": 117,
     "IN": 27,
-    "IT": 39,
+    "IT": 38,
     "JP": 19,
     "NL": 16,
     "RU": 25,
     "US": 494,
-    "other": 233,
-    "unknown": 902
+    "other": 232,
+    "unknown": 898
    },
    "groups_active": 112,
    "lag": {
@@ -5266,7 +5277,7 @@
      "median": -3
     }
    },
-   "n": 2182,
+   "n": 2172,
    "outcome": {
     "disclosed": 0,
     "mature": 0,
@@ -5276,18 +5287,18 @@
     "removed": 0,
     "restored": 0
    },
-   "prev": 1348,
+   "prev": 1343,
    "sectors": {
-    "education": 57,
-    "finance": 182,
+    "education": 58,
+    "finance": 180,
     "government": 76,
-    "healthcare": 244,
-    "manufacturing": 313,
+    "healthcare": 245,
+    "manufacturing": 312,
     "other": 43,
-    "professional_services": 199,
+    "professional_services": 198,
     "retail": 275,
-    "technology": 144,
-    "unknown": 649
+    "technology": 139,
+    "unknown": 646
    },
    "threat": {
     "deadline": {
@@ -5295,46 +5306,46 @@
       "4_7": 1,
       "8_14": 1,
       "gt14": 1,
-      "lt4": 66
+      "lt4": 65
      },
-     "known": 69,
-     "median": 2
+     "known": 68,
+     "median": 2.0
     },
-    "described": 1244,
+    "described": 1243,
     "kinds": {
-     "contracts": 215,
-     "credentials": 110,
+     "contracts": 214,
+     "credentials": 109,
      "customer": 88,
-     "financial": 395,
+     "financial": 390,
      "hr": 151,
-     "medical": 200,
+     "medical": 198,
      "other": 0,
-     "personal": 167,
-     "technical": 53
+     "personal": 166,
+     "technical": 52
     },
     "ransom": {
      "known": 53,
      "median_usd": 300000
     },
     "types": {
-     "data_theft": 634,
+     "data_theft": 631,
      "ddos": 0,
      "encryption": 20,
-     "publish": 291,
-     "regulator": 32,
-     "sale": 65,
+     "publish": 287,
+     "regulator": 33,
+     "sale": 64,
      "third_party": 0
     },
     "volume": {
      "buckets": {
-      "100_1000": 152,
-      "10_100": 125,
-      "gte1000": 49,
-      "lt10": 88
+      "100_1000": 153,
+      "10_100": 124,
+      "gte1000": 50,
+      "lt10": 89
      },
-     "known": 414,
-     "median_gb": 82.5,
-     "p90_gb": 1114.9
+     "known": 416,
+     "median_gb": 87.5,
+     "p90_gb": 1126.4
     }
    },
    "top_groups": [
@@ -5348,7 +5359,7 @@
     },
     {
      "g": "the gentlemen",
-     "n": 193
+     "n": 192
     },
     {
      "g": "2027 dataleaks",
@@ -5356,30 +5367,30 @@
     },
     {
      "g": "qilin",
-     "n": 109
+     "n": 110
     },
     {
      "g": "brain cipher",
      "n": 50
     },
     {
-     "g": "inc ransom",
-     "n": 43
+     "g": "rhysida",
+     "n": 45
     },
     {
-     "g": "rhysida",
-     "n": 43
+     "g": "inc ransom",
+     "n": 40
+    },
+    {
+     "g": "m3rx",
+     "n": 36
     },
     {
      "g": "alduin",
      "n": 36
-    },
-    {
-     "g": "m3rx",
-     "n": 35
     }
    ],
-   "yoy": 920
+   "yoy": 921
   },
   "365": {
    "countries": {
@@ -5387,19 +5398,19 @@
     "BR": 170,
     "CA": 291,
     "CH": 95,
-    "DE": 319,
+    "DE": 318,
     "ES": 132,
     "FR": 203,
-    "GB": 267,
+    "GB": 265,
     "IN": 169,
-    "IT": 191,
+    "IT": 190,
     "JP": 91,
-    "MX": 87,
+    "MX": 86,
     "TH": 88,
     "TW": 76,
-    "US": 2287,
-    "other": 1594,
-    "unknown": 6526
+    "US": 2289,
+    "other": 1589,
+    "unknown": 6530
    },
    "groups_active": 218,
    "lag": {
@@ -5415,28 +5426,28 @@
      "median": 38
     }
    },
-   "n": 12718,
+   "n": 12714,
    "outcome": {
     "disclosed": 130,
-    "mature": 10536,
+    "mature": 10542,
     "not_paid": 0,
     "paid": 0,
     "released": 98,
     "removed": 0,
     "restored": 3
    },
-   "prev": 8733,
+   "prev": 8741,
    "sectors": {
-    "education": 442,
+    "education": 443,
     "finance": 703,
-    "government": 411,
-    "healthcare": 1048,
-    "manufacturing": 2189,
-    "other": 291,
-    "professional_services": 1137,
-    "retail": 1041,
-    "technology": 862,
-    "unknown": 4594
+    "government": 410,
+    "healthcare": 1049,
+    "manufacturing": 2187,
+    "other": 289,
+    "professional_services": 1139,
+    "retail": 1039,
+    "technology": 863,
+    "unknown": 4592
    },
    "threat": {
     "deadline": {
@@ -5449,16 +5460,16 @@
      "known": 205,
      "median": 3
     },
-    "described": 6770,
+    "described": 6765,
     "kinds": {
-     "contracts": 973,
+     "contracts": 972,
      "credentials": 256,
      "customer": 380,
-     "financial": 1634,
+     "financial": 1633,
      "hr": 482,
-     "medical": 797,
+     "medical": 796,
      "other": 0,
-     "personal": 1030,
+     "personal": 1029,
      "technical": 267
     },
     "ransom": {
@@ -5466,24 +5477,24 @@
      "median_usd": 450000
     },
     "types": {
-     "data_theft": 2349,
+     "data_theft": 2351,
      "ddos": 1,
      "encryption": 63,
-     "publish": 1502,
-     "regulator": 141,
-     "sale": 234,
+     "publish": 1501,
+     "regulator": 142,
+     "sale": 233,
      "third_party": 6
     },
     "volume": {
      "buckets": {
       "100_1000": 607,
       "10_100": 624,
-      "gte1000": 182,
-      "lt10": 255
+      "gte1000": 183,
+      "lt10": 256
      },
-     "known": 1668,
+     "known": 1670,
      "median_gb": 82.5,
-     "p90_gb": 1024.0
+     "p90_gb": 1034.24
     }
    },
    "top_groups": [
@@ -5513,7 +5524,7 @@
     },
     {
      "g": "dragonforce",
-     "n": 340
+     "n": 337
     },
     {
      "g": "bavacai",
@@ -5533,8 +5544,8 @@
   "7": {
    "countries": {
     "AU": 10,
+    "BR": 4,
     "CA": 9,
-    "CH": 7,
     "DE": 19,
     "ES": 7,
     "FR": 9,
@@ -5546,11 +5557,11 @@
     "NZ": 5,
     "RU": 6,
     "TW": 5,
-    "US": 138,
-    "other": 70,
-    "unknown": 180
+    "US": 142,
+    "other": 68,
+    "unknown": 183
    },
-   "groups_active": 77,
+   "groups_active": 78,
    "lag": {
     "claim_to_release": {
      "known": 0,
@@ -5564,7 +5575,7 @@
      "median": -19
     }
    },
-   "n": 505,
+   "n": 507,
    "outcome": {
     "disclosed": 0,
     "mature": 0,
@@ -5574,18 +5585,18 @@
     "removed": 0,
     "restored": 0
    },
-   "prev": 677,
+   "prev": 664,
    "sectors": {
-    "education": 19,
-    "finance": 46,
-    "government": 20,
-    "healthcare": 63,
+    "education": 21,
+    "finance": 48,
+    "government": 16,
+    "healthcare": 64,
     "manufacturing": 106,
-    "other": 17,
-    "professional_services": 37,
+    "other": 16,
+    "professional_services": 39,
     "retail": 39,
-    "technology": 35,
-    "unknown": 123
+    "technology": 36,
+    "unknown": 122
    },
    "threat": {
     "deadline": {
@@ -5598,41 +5609,41 @@
      "known": 14,
      "median": 1.0
     },
-    "described": 347,
+    "described": 348,
     "kinds": {
-     "contracts": 57,
-     "credentials": 24,
-     "customer": 11,
-     "financial": 87,
+     "contracts": 50,
+     "credentials": 18,
+     "customer": 9,
+     "financial": 84,
      "hr": 36,
-     "medical": 47,
+     "medical": 45,
      "other": 0,
      "personal": 33,
-     "technical": 21
+     "technical": 18
     },
     "ransom": {
-     "known": 12,
-     "median_usd": 425000
+     "known": 10,
+     "median_usd": 1200000
     },
     "types": {
-     "data_theft": 183,
+     "data_theft": 178,
      "ddos": 0,
-     "encryption": 5,
-     "publish": 76,
+     "encryption": 4,
+     "publish": 70,
      "regulator": 7,
-     "sale": 28,
+     "sale": 27,
      "third_party": 0
     },
     "volume": {
      "buckets": {
-      "100_1000": 77,
-      "10_100": 31,
-      "gte1000": 21,
-      "lt10": 20
+      "100_1000": 78,
+      "10_100": 29,
+      "gte1000": 22,
+      "lt10": 17
      },
-     "known": 149,
-     "median_gb": 230.0,
-     "p90_gb": 1126.4
+     "known": 146,
+     "median_gb": 253.5,
+     "p90_gb": 1200.0
     }
    },
    "top_groups": [
@@ -5646,11 +5657,11 @@
     },
     {
      "g": "2027 dataleaks",
-     "n": 33
+     "n": 30
     },
     {
      "g": "qilin",
-     "n": 27
+     "n": 28
     },
     {
      "g": "safepay",
@@ -5661,45 +5672,45 @@
      "n": 17
     },
     {
+     "g": "rhysida",
+     "n": 16
+    },
+    {
      "g": "redwire",
      "n": 14
     },
     {
-     "g": "rhysida",
+     "g": "exodus",
      "n": 13
     },
     {
      "g": "x corp",
-     "n": 13
-    },
-    {
-     "g": "exodus",
-     "n": 13
+     "n": 12
     }
    ],
-   "yoy": 183
+   "yoy": 178
   },
   "90": {
    "countries": {
-    "AE": 35,
-    "AU": 51,
-    "BR": 70,
+    "AE": 34,
+    "AU": 50,
+    "BR": 68,
     "CA": 157,
-    "CH": 58,
+    "CH": 57,
     "DE": 130,
-    "ES": 61,
-    "FR": 94,
+    "ES": 60,
+    "FR": 93,
     "GB": 159,
     "IN": 64,
-    "IT": 68,
+    "IT": 67,
     "JP": 38,
     "KR": 45,
     "MX": 36,
-    "US": 1189,
-    "other": 602,
-    "unknown": 1843
+    "US": 1187,
+    "other": 590,
+    "unknown": 1810
    },
-   "groups_active": 142,
+   "groups_active": 139,
    "lag": {
     "claim_to_release": {
      "known": 0,
@@ -5713,81 +5724,81 @@
      "median": 2.0
     }
    },
-   "n": 4700,
+   "n": 4645,
    "outcome": {
     "disclosed": 27,
-    "mature": 2518,
+    "mature": 2473,
     "not_paid": 0,
     "paid": 0,
     "released": 32,
     "removed": 0,
     "restored": 2
    },
-   "prev": 2926,
+   "prev": 2950,
    "sectors": {
-    "education": 176,
+    "education": 174,
     "finance": 356,
-    "government": 153,
-    "healthcare": 527,
-    "manufacturing": 754,
-    "other": 85,
+    "government": 150,
+    "healthcare": 518,
+    "manufacturing": 746,
+    "other": 84,
     "professional_services": 425,
-    "retail": 510,
-    "technology": 347,
-    "unknown": 1367
+    "retail": 506,
+    "technology": 344,
+    "unknown": 1342
    },
    "threat": {
     "deadline": {
      "hist": {
       "4_7": 6,
-      "8_14": 19,
+      "8_14": 15,
       "gt14": 3,
       "lt4": 100
      },
-     "known": 128,
+     "known": 124,
      "median": 2.0
     },
-    "described": 2633,
+    "described": 2604,
     "kinds": {
-     "contracts": 436,
-     "credentials": 184,
-     "customer": 175,
-     "financial": 801,
+     "contracts": 433,
+     "credentials": 183,
+     "customer": 173,
+     "financial": 797,
      "hr": 275,
-     "medical": 413,
+     "medical": 409,
      "other": 0,
-     "personal": 402,
+     "personal": 398,
      "technical": 122
     },
     "ransom": {
-     "known": 74,
-     "median_usd": 462500
+     "known": 73,
+     "median_usd": 475000
     },
     "types": {
-     "data_theft": 1199,
+     "data_theft": 1197,
      "ddos": 0,
      "encryption": 41,
-     "publish": 604,
+     "publish": 595,
      "regulator": 75,
-     "sale": 126,
+     "sale": 125,
      "third_party": 3
     },
     "volume": {
      "buckets": {
-      "100_1000": 326,
+      "100_1000": 325,
       "10_100": 261,
-      "gte1000": 101,
-      "lt10": 157
+      "gte1000": 102,
+      "lt10": 156
      },
-     "known": 845,
+     "known": 844,
      "median_gb": 100.0,
-     "p90_gb": 1200.0
+     "p90_gb": 1208.32
     }
    },
    "top_groups": [
     {
      "g": "n0n",
-     "n": 751
+     "n": 750
     },
     {
      "g": "the gentlemen",
@@ -5795,7 +5806,7 @@
     },
     {
      "g": "qilin",
-     "n": 297
+     "n": 295
     },
     {
      "g": "bavacai",
@@ -5807,11 +5818,11 @@
     },
     {
      "g": "inc ransom",
-     "n": 143
+     "n": 140
     },
     {
      "g": "rhysida",
-     "n": 92
+     "n": 95
     },
     {
      "g": "brain cipher",
@@ -5819,34 +5830,34 @@
     },
     {
      "g": "akira",
-     "n": 83
+     "n": 81
     },
     {
-     "g": "safepay",
-     "n": 83
+     "g": "leakeddata",
+     "n": 78
     }
    ],
-   "yoy": 2736
+   "yoy": 2738
   },
   "all": {
    "countries": {
-    "AU": 395,
+    "AU": 396,
     "BR": 465,
     "CA": 712,
     "CH": 198,
     "CO": 233,
-    "DE": 737,
-    "ES": 287,
+    "DE": 738,
+    "ES": 288,
     "FR": 496,
-    "GB": 645,
+    "GB": 646,
     "IN": 382,
     "IT": 534,
     "JP": 220,
     "MX": 229,
     "TH": 174,
-    "US": 4715,
-    "other": 3632,
-    "unknown": 25604
+    "US": 4724,
+    "other": 3638,
+    "unknown": 25602
    },
    "groups_active": 382,
    "lag": {
@@ -5856,16 +5867,16 @@
      "p90": null
     },
     "disclosure_vs_claim": {
-     "after": 241,
-     "before": 38,
+     "after": 242,
+     "before": 37,
      "known": 279,
-     "median": 45
+     "median": 46
     }
    },
-   "n": 39658,
+   "n": 39675,
    "outcome": {
     "disclosed": 266,
-    "mature": 37476,
+    "mature": 37503,
     "not_paid": 0,
     "paid": 0,
     "released": 445,
@@ -5874,16 +5885,16 @@
    },
    "prev": null,
    "sectors": {
-    "education": 1114,
-    "finance": 1353,
-    "government": 974,
-    "healthcare": 2042,
-    "manufacturing": 4433,
-    "other": 454,
-    "professional_services": 2303,
-    "retail": 1760,
-    "technology": 1528,
-    "unknown": 23697
+    "education": 1116,
+    "finance": 1355,
+    "government": 975,
+    "healthcare": 2046,
+    "manufacturing": 4438,
+    "other": 458,
+    "professional_services": 2307,
+    "retail": 1763,
+    "technology": 1534,
+    "unknown": 23683
    },
    "threat": {
     "deadline": {
@@ -5896,13 +5907,13 @@
      "known": 236,
      "median": 3.0
     },
-    "described": 15292,
+    "described": 15305,
     "kinds": {
      "contracts": 1877,
      "credentials": 365,
      "customer": 737,
-     "financial": 3141,
-     "hr": 769,
+     "financial": 3143,
+     "hr": 770,
      "medical": 1543,
      "other": 0,
      "personal": 1946,
@@ -5913,22 +5924,22 @@
      "median_usd": 150000
     },
     "types": {
-     "data_theft": 5134,
+     "data_theft": 5137,
      "ddos": 3,
      "encryption": 141,
-     "publish": 4471,
-     "regulator": 221,
+     "publish": 4472,
+     "regulator": 222,
      "sale": 473,
      "third_party": 14
     },
     "volume": {
      "buckets": {
-      "100_1000": 1310,
+      "100_1000": 1311,
       "10_100": 1272,
-      "gte1000": 446,
-      "lt10": 416
+      "gte1000": 447,
+      "lt10": 417
      },
-     "known": 3444,
+     "known": 3447,
      "median_gb": 100.0,
      "p90_gb": 1228.8
     }
@@ -5940,7 +5951,7 @@
     },
     {
      "g": "qilin",
-     "n": 2586
+     "n": 2588
     },
     {
      "g": "clop",

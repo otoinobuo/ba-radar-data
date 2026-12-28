@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-26. https://ba-cybersecurity.com/radar/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-27. https://ba-cybersecurity.com/radar/ .",
   "data": "https://ba-cybersecurity.com/radar/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,8 +11,210 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-26T23:51:20Z",
+ "generated": "2026-12-27T23:56:27Z",
  "incidents": [
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "o": "お名前.com デスクトップクラウド",
+   "oe": "Onamae.com",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-28",
+     "t": "「お名前.com デスクトップクラウド」12月24日付でサービス終了、不正アクセスの影響でデータ返却も不可",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/28/57180.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "当社開発環境への不正アクセス発生に関するお詫びとご報告",
+     "u": "https://corp.en-japan.com/newsrelease/2026/46720.html"
+    }
+   ],
+   "o": "エン開発環境",
+   "oe": "en Japan Inc.",
+   "on": "https://corp.en-japan.com/newsrelease/2026/46720.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-28",
+     "t": "エン開発環境に不正アクセス、今後は本番環境のデータを使用しない運用を徹底",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/28/57177.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "【第1報】旧チャプロにおける不正アクセスによる個人情報等の流出に関するお詫びとお知らせ",
+     "u": "https://expt7.com/info-1216"
+    },
+    {
+     "d": "",
+     "t": "【第2報】サービス再開および情報流出に関する現在の対応状況について",
+     "u": "https://expt7.com/info-1217"
+    },
+    {
+     "d": "",
+     "t": "【第3報】情報流出に関する調査状況とAPIキーの不正利用による被害の申告・補償について",
+     "u": "https://expt7.com/info-1218"
+    }
+   ],
+   "o": "株式会社エキスパート",
+   "oe": "Expert",
+   "on": "https://expt7.com/info-1216",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-28",
+     "t": "エキスパートが過去に提供していた「旧チャプロ」に不正アクセス、APIキーの不正利用と利用料金が発生",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/28/57176.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-16",
+     "t": "当社クラウドサービス「StageCrew」への不正アクセスによる情報漏洩について",
+     "u": "https://www.ctc-g.co.jp/news/release/20261216-02206.html"
+    }
+   ],
+   "o": "伊藤忠テクノソリューションズ株式会社",
+   "oe": "ITOCHU Techno-Solutions Corporation",
+   "on": "https://www.ctc-g.co.jp/news/release/20261216-02206.html",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-28",
+     "t": "伊藤忠テクノソリューションズ提供のクラウドサービス「StageCrew」に不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/28/57175.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-27",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-12",
+     "t": "オリエンタルランド 2026年12月12日付 お詫びとお知らせ（PDF）",
+     "u": "https://www.olc.co.jp/ja/news/news_olc/20261212_1/main/0/link/20261212.pdf"
+    }
+   ],
+   "o": "オリエンタルランド",
+   "oe": "Oriental Land Co., Ltd.",
+   "on": "https://www.olc.co.jp/ja/news/news_olc/20261212_1/main/0/link/20261212.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-27",
+     "t": "オリエンタルランドなど3社が委託先eventosの不正アクセスで個人情報漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/121681"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-27",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "REALITY株式会社 「【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ」",
+     "u": "https://reality.inc/news/000596"
+    }
+   ],
+   "o": "REALITY株式会社",
+   "oe": "REALITY Inc.",
+   "on": "https://reality.inc/news/000596",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-27",
+     "t": "REALITYのアバター配信アプリに不正アクセス、ユーザーID最大700万788件が流出",
+     "u": "https://cybersecurity-jp.com/news/121679"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-27",
+   "ls": "none_found",
+   "o": "イケア・ジャパン",
+   "oe": "IKEA Japan K.K.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-27",
+     "t": "イケア・ジャパンの委託先が不正アクセス被害 会員約288万人分の情報漏えいの可能性",
+     "u": "https://cybersecurity-jp.com/news/121662"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-27",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-25",
+     "t": "東京ガスファシリティサービス 公式発表（PDF）",
+     "u": "https://www.tgfs.co.jp/assets/images/news/20261225.pdf"
+    }
+   ],
+   "o": "東京ガスファシリティサービス",
+   "oe": "Tokyo Gas Facility Services",
+   "on": "https://www.tgfs.co.jp/assets/images/news/20261225.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-27",
+     "t": "東京ガスファシリティサービス、委託先へのランサム攻撃で個人情報約65万5千件流出の恐れ",
+     "u": "https://cybersecurity-jp.com/news/121680"
+    }
+   ],
+   "t": "ransomware",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
   {
    "d": "2026-12-27",
    "ls": "none_found",
@@ -23,9 +225,19 @@
      "u": "https://company.benesse.co.jp/notice/post.html"
     },
     {
+     "d": "2026-12-24",
+     "t": "【重要】弊社デジタルサービスの安全確認のための停止について",
+     "u": "https://bhso.benesse.ne.jp/sorry/index.html"
+    },
+    {
      "d": "2026-12-25",
      "t": "弊社デジタルサービス安全性確認のための停止について（GTEC・GELP）",
      "u": "https://www.benesse.co.jp/gtec/fs/cuet/news/pdf/nedws1225.pdf"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "【重要】弊社デジタルサービス安全性確認のための停止について",
+     "u": "https://classi.jp/news"
     },
     {
      "d": "2026-12-26",
@@ -63,10 +275,95 @@
      "p": "2026-12-27",
      "t": "ベネッセの会員サイトへの不正アクセスについてまとめてみた",
      "u": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-28",
+     "t": "ベネッセ、不正アクセス検知で「進研ゼミ」含む全デジタルサービスを停止",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/28/57178.html"
     }
    ],
    "t": "unauthorized_access",
    "v": "credential",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-26",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "セカンドリテイリング 公式発表PDF「不正アクセスによる個人情報漏えいに関するお詫びとお知らせ」",
+     "u": "https://2nd-rtl.com/wp-content/uploads/2026/12/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf"
+    },
+    {
+     "d": "",
+     "t": "セカンドリテイリング【第2報】第三者による「セカンドストリート公式サイト」への不正アクセスに伴うお客さま情報の漏洩に関するお詫びとお知らせ",
+     "u": "https://2nd-rtl.com/news/82784"
+    }
+   ],
+   "o": "セカンドリテイリング",
+   "oe": "2nd RETAILING Co., Ltd.",
+   "on": "https://2nd-rtl.com/wp-content/uploads/2026/12/%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-26",
+     "t": "セカンドリテイリング、セカスト通販の不正アクセスでカード情報5万4059件が漏えい",
+     "u": "https://cybersecurity-jp.com/news/121644"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-27",
+     "t": "ログにカード情報が残る危険とは？漏えいの原因と点検・対策",
+     "u": "https://cybersecurity-jp.com/column/121684"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-26",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-22",
+     "t": "【重要】緊急メンテナンスによる各種サービスの一時停止について | チューリッヒ生命",
+     "u": "https://www.zurichlife.co.jp/received/2026/20261222"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "当社システムへの不正アクセスに伴うお客さま情報の漏えいに関するお詫びとお知らせ（FAQ） | チューリッヒ生命",
+     "u": "https://www.zurichlife.co.jp/notice/info-20261225"
+    },
+    {
+     "d": "2026-12-25",
+     "t": "チューリッヒ生命保険 公式発表（第一報）",
+     "u": "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225"
+    }
+   ],
+   "o": "チューリッヒ生命保険",
+   "oe": "Zurich Life Insurance Company Ltd.",
+   "on": "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-26",
+     "t": "チューリッヒ生命保険が不正アクセスを受け最大150万件の顧客情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/121643"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-28",
+     "t": "チューリッヒ生命、顧客や募集人の情報最大150万件が漏えい 口座や健康情報は含まず",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/28/57179.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
    "x": "yes"
   },
   {
@@ -2907,15 +3204,34 @@
   {
    "d": "2026-12-14",
    "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-08",
+     "t": "ニッセン お知らせ（第一報、第二報掲載ページ）",
+     "u": "https://www.nissen.co.jp/oshirase/261208"
+    },
+    {
+     "d": "",
+     "t": "ニッセン",
+     "u": "https://www.nissen.co.jp/"
+    }
+   ],
    "o": "ニッセン",
    "oe": "Nissen Co., Ltd.",
-   "os": "candidate",
+   "on": "https://www.nissen.co.jp/oshirase/261208",
+   "os": "found",
    "s": [
     {
      "h": "security-next.com",
      "p": "2026-12-14",
      "t": "ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出",
      "u": "https://www.security-next.com/194015"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-27",
+     "t": "ニッセンオンライン不正アクセス第2報、ログイン閲覧中の10,012名の情報が漏えい",
+     "u": "https://cybersecurity-jp.com/news/121683"
     }
    ],
    "t": "unauthorized_access",

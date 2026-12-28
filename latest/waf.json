@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-27. https://ba-cybersecurity.com/radar/waf/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-28. https://ba-cybersecurity.com/radar/waf/ .",
   "data": "https://ba-cybersecurity.com/radar/waf/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,10 +11,10 @@
   "publisher": "ba-cybersecurity.com",
   "title": "WAF Rule Watch"
  },
- "asof": "2026-12-27",
+ "asof": "2026-12-28",
  "coverage": {
   "any": 23,
-  "kev90": 141,
+  "kev90": 140,
   "per_vendor": {
    "akamai": 0,
    "aws": 5,
@@ -2718,24 +2718,6 @@
     "src": "kev"
    },
    {
-    "added": "2026-09-29",
-    "c": "CVE-2026-86950",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Apple Multiple Products",
-    "src": "kev"
-   },
-   {
     "added": "",
     "c": "CVE-2026-72898",
     "cov": {
@@ -2952,12 +2934,12 @@
     "src": "radar"
    }
   ],
-  "targets": 150
+  "targets": 149
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-27T01:30:18Z",
+ "generated": "2026-12-28T01:30:14Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
