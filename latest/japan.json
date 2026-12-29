@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-27. https://ba-cybersecurity.com/radar/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-28. https://ba-cybersecurity.com/radar/ .",
   "data": "https://ba-cybersecurity.com/radar/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,8 +11,210 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-27T23:56:27Z",
+ "generated": "2026-12-28T23:55:28Z",
  "incidents": [
+  {
+   "d": "2026-12-29",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "",
+     "t": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+     "u": "https://www.jfa.jp/news/00037203"
+    }
+   ],
+   "o": "日本サッカー協会",
+   "oe": "Japan Football Association",
+   "on": "https://www.jfa.jp/news/00037203",
+   "os": "found",
+   "s": [
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-29",
+     "t": "日本サッカー協会（JFA）運営の複数のサービスに不正アクセス",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/29/57191.html"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "o": "イオンリテール",
+   "oe": "AEON Retail Co., Ltd.",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-28",
+     "t": "イオンのネットスーパーにサイバー攻撃 - サービスを一時停止",
+     "u": "https://www.security-next.com/194806"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "o": "三井不動産リアルティ",
+   "oe": "Mitsui Fudosan Realty",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-28",
+     "t": "不動産査定システムから顧客情報などが流出 - 三井不動産リアルティ",
+     "u": "https://www.security-next.com/194344"
+    }
+   ],
+   "t": "leak",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "o": "高桑美術印刷",
+   "oe": "Takakuwa Art Printing",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-28",
+     "t": "包装資材通販サイトで個人情報流出か - サイトの一部機能を悪用",
+     "u": "https://www.security-next.com/194466"
+    }
+   ],
+   "t": "leak",
+   "v": "webapp",
+   "x": "yes"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-28",
+     "t": "【速報】不正アクセスによる情報漏えいに関するお知らせとお詫び",
+     "u": "https://www.release.tdnet.info/inbs/140120261228504609.pdf"
+    }
+   ],
+   "o": "ファベル",
+   "oe": "Faber Company Inc.",
+   "on": "https://www.release.tdnet.info/inbs/140120261228504609.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-28",
+     "t": "【速報】不正アクセスによる情報漏えいに関するお知らせとお詫び",
+     "u": "https://www.release.tdnet.info/inbs/140120261228504609.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-28",
+     "t": "不正アクセスによるシステム障害発生のお知らせ（第１報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261228504583.pdf"
+    }
+   ],
+   "o": "インテリックスHD",
+   "oe": "Intellex Holdings Co., Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261228504583.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-28",
+     "t": "不正アクセスによるシステム障害発生のお知らせ（第１報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261228504583.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-28",
+     "t": "当社グループの業務システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び（第３報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261228504462.pdf"
+    }
+   ],
+   "o": "PI",
+   "oe": "PI",
+   "on": "https://www.release.tdnet.info/inbs/140120261228504462.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-28",
+     "t": "当社グループの業務システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び（第３報）",
+     "u": "https://www.release.tdnet.info/inbs/140120261228504462.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "unchecked",
+   "nn": [
+    {
+     "d": "2026-12-28",
+     "t": "当社連結子会社のEストアーにおける不正アクセスの発生及びサービス一時停止に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261228504571.pdf"
+    }
+   ],
+   "o": "BASE",
+   "oe": "BASE",
+   "on": "https://www.release.tdnet.info/inbs/140120261228504571.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-28",
+     "t": "当社連結子会社のEストアーにおける不正アクセスの発生及びサービス一時停止に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261228504571.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-28",
+   "ls": "none_found",
+   "o": "福岡県",
+   "oe": "Fukuoka Prefecture",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "security-next.com",
+     "p": "2026-12-28",
+     "t": "委託先が測量や登記関連の書類を紛失 - 福岡県",
+     "u": "https://www.security-next.com/194727"
+    }
+   ],
+   "t": "leak",
+   "v": "vendor_cloud",
+   "x": "no"
+  },
   {
    "d": "2026-12-28",
    "ls": "none_found",
@@ -90,8 +292,8 @@
     }
    ],
    "t": "unauthorized_access",
-   "v": "unknown",
-   "x": "unknown"
+   "v": "credential",
+   "x": "yes"
   },
   {
    "d": "2026-12-28",
@@ -169,7 +371,7 @@
    ],
    "t": "unauthorized_access",
    "v": "unknown",
-   "x": "unknown"
+   "x": "yes"
   },
   {
    "d": "2026-12-27",
@@ -2254,6 +2456,12 @@
      "p": "2026-12-18",
      "t": "コンタクトレンズ注文サービス「ClickMiru」に不正アクセス、一部顧客の情報が漏えいした可能性",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/18/57093.html"
+    },
+    {
+     "h": "security-next.com",
+     "p": "2026-12-28",
+     "t": "コンタクトレンズ関連の複数システムで侵害 - メニコン",
+     "u": "https://www.security-next.com/194463"
     }
    ],
    "t": "unauthorized_access",
@@ -3016,6 +3224,11 @@
      "d": "2026-12-17",
      "t": "【第二報】「証明書発行サービス」への不正アクセスについて",
      "u": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf"
+    },
+    {
+     "d": "2026-12-23",
+     "t": "【第三報】 「証明書発行サービス」への不正アクセスについて",
+     "u": "https://www.ntt-west.co.jp/newscms/news/15636/3_20261223.pdf"
     }
    ],
    "o": "NTT西日本",
@@ -3034,6 +3247,12 @@
      "p": "2026-12-15",
      "t": "NTT西日本の「証明書発行サービス」への不正アクセスについてまとめてみた",
      "u": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222"
+    },
+    {
+     "h": "scan.netsecurity.ne.jp",
+     "p": "2026-12-29",
+     "t": "NTT西日本「証明書発行サービス」に不正アクセス、一部の証明書が外部に漏えい",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/12/29/57189.html"
     }
    ],
    "t": "unauthorized_access",
@@ -5575,6 +5794,12 @@
      "p": "2026-12-10",
      "t": "資産形成情報メディア「MINKABU」への不正アクセス、資産状況に応じた悪用の恐れも",
      "u": "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-28",
+     "t": "当社システムへの不正アクセスによる個人情報等の漏洩に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261228504603.pdf"
     }
    ],
    "t": "unauthorized_access",
@@ -20502,11 +20727,6 @@
      "d": "2026-10-08",
      "t": "【重要】当社よりお送りした「個人情報の流出に関するお知らせ」メールについて",
      "u": "https://jp.adventurekk.com/news/apology-unauthorized-access-data-leak"
-    },
-    {
-     "d": "2026-10-09",
-     "t": "不正アクセスによるお客様情報の流出に関するお詫びとお知らせ",
-     "u": "https://jp.adventurekk.com/news/apology-notice-unauthorized-access-data-leak"
     },
     {
      "d": "2026-10-09",
