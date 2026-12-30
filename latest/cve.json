@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-28. https://ba-cybersecurity.com/radar/cve/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-29. https://ba-cybersecurity.com/radar/cve/ .",
   "data": "https://ba-cybersecurity.com/radar/cve/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Vulnerability Radar"
  },
- "asof": "2026-12-28",
+ "asof": "2026-12-29",
  "categories": [
   {
    "cloud": 0,
@@ -232,11 +232,75 @@
  ],
  "cve_notable": [
   {
+   "category": "cloud",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.02955,
+   "epss_disp": "3%",
+   "id": "CVE-2026-161211",
+   "kev": 1,
+   "kev_date": "2026-12-29",
+   "kev_disp": "あり",
+   "pdisp": "Nu.Validator",
+   "product": "Nu.Validator",
+   "published": "2026-12-28",
+   "title": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to…",
+   "vendor": "Validator"
+  },
+  {
+   "category": "middleware",
+   "cvss": 7.2,
+   "cvss_disp": "7.2",
+   "epss": 0.00685,
+   "epss_disp": "1%",
+   "id": "CVE-2026-52728",
+   "kev": 1,
+   "kev_date": "2026-12-29",
+   "kev_disp": "あり",
+   "pdisp": "GenericObject",
+   "product": "GenericObject",
+   "published": "2026-12-23",
+   "title": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types.…",
+   "vendor": "pluginsGLPI"
+  },
+  {
+   "category": "middleware",
+   "cvss": 7.4,
+   "cvss_disp": "7.4",
+   "epss": 0.69859,
+   "epss_disp": "70%",
+   "id": "CVE-2020-15175",
+   "kev": 1,
+   "kev_date": "2026-12-29",
+   "kev_disp": "あり",
+   "pdisp": "GLPI",
+   "product": "GLPI",
+   "published": "2020-10-07",
+   "title": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to…",
+   "vendor": "GLPI Project / Teclib"
+  },
+  {
+   "category": "webapp",
+   "cvss": null,
+   "cvss_disp": "—",
+   "epss": 0.0,
+   "epss_disp": "0%",
+   "id": "CVE-2026-149358",
+   "kev": 1,
+   "kev_date": "2026-12-29",
+   "kev_disp": "あり",
+   "pdisp": "boss Supervisors",
+   "product": "boss Supervisors",
+   "published": "",
+   "title": "",
+   "vendor": "CAREL"
+  },
+  {
    "category": "network",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.01991,
-   "epss_disp": "2%",
+   "epss": 0.02665,
+   "epss_disp": "3%",
    "id": "CVE-2026-152654",
    "kev": 1,
    "kev_date": "2026-12-28",
@@ -251,8 +315,8 @@
    "category": "webapp",
    "cvss": 9.3,
    "cvss_disp": "9.3",
-   "epss": 0.02231,
-   "epss_disp": "2%",
+   "epss": 0.08812,
+   "epss_disp": "9%",
    "id": "CVE-2026-139968",
    "kev": 1,
    "kev_date": "2026-12-28",
@@ -267,7 +331,7 @@
    "category": "webapp",
    "cvss": 7.2,
    "cvss_disp": "7.2",
-   "epss": 0.00584,
+   "epss": 0.01396,
    "epss_disp": "1%",
    "id": "CVE-2026-155261",
    "kev": 1,
@@ -328,70 +392,6 @@
    "vendor": "Six Apart"
   },
   {
-   "category": "webapp",
-   "cvss": 8.7,
-   "cvss_disp": "8.7",
-   "epss": 0.01298,
-   "epss_disp": "1%",
-   "id": "CVE-2026-144980",
-   "kev": 1,
-   "kev_date": "2026-12-23",
-   "kev_disp": "あり",
-   "pdisp": "Movable Type",
-   "product": "Movable Type",
-   "published": "2026-12-23",
-   "title": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote…",
-   "vendor": "Six Apart"
-  },
-  {
-   "category": "webapp",
-   "cvss": 10.0,
-   "cvss_disp": "10.0",
-   "epss": 0.03327,
-   "epss_disp": "3%",
-   "id": "CVE-2026-138442",
-   "kev": 1,
-   "kev_date": "2026-12-22",
-   "kev_disp": "あり",
-   "pdisp": "ServiceNow AI Platform",
-   "product": "ServiceNow AI Platform",
-   "published": "2026-12-17",
-   "title": "ServiceNow has remediated a sandbox escape security issue that was identified in the…",
-   "vendor": "ServiceNow"
-  },
-  {
-   "category": "os",
-   "cvss": 7.0,
-   "cvss_disp": "7.0",
-   "epss": 0.01835,
-   "epss_disp": "2%",
-   "id": "CVE-2026-145459",
-   "kev": 1,
-   "kev_date": "2026-12-22",
-   "kev_disp": "あり",
-   "pdisp": "iOS and iPadOS",
-   "product": "iOS and iPadOS",
-   "published": "2026-12-21",
-   "title": "The issue was addressed by restricting folders where SQLite databases are processed…",
-   "vendor": "Apple"
-  },
-  {
-   "category": "os",
-   "cvss": 8.8,
-   "cvss_disp": "8.8",
-   "epss": 0.00916,
-   "epss_disp": "1%",
-   "id": "CVE-2026-152070",
-   "kev": 1,
-   "kev_date": "2026-12-18",
-   "kev_disp": "あり",
-   "pdisp": "Acronis Backup",
-   "product": "Acronis Backup",
-   "published": "2026-12-17",
-   "title": "Local privilege escalation due to improper authorization in system log collection. The…",
-   "vendor": "Acronis"
-  },
-  {
    "category": "middleware",
    "cvss": 6.5,
    "cvss_disp": "6.5",
@@ -427,7 +427,7 @@
    "category": "os",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.99221,
+   "epss": 0.99205,
    "epss_disp": "99%",
    "id": "CVE-2025-1974",
    "kev": 0,
@@ -520,7 +520,7 @@
    "vendor": "F5"
   }
  ],
- "generated": "2026-12-29T04:31:00Z",
+ "generated": "2026-12-30T04:31:00Z",
  "monthly": [
   {
    "kev": 16,
@@ -645,10 +645,10 @@
  ],
  "stats": [
   {
-   "epss50_disp": "3,534",
-   "epss90_disp": "346",
-   "kev30_disp": "62",
-   "kev7_disp": "9"
+   "epss50_disp": "3,533",
+   "epss90_disp": "345",
+   "kev30_disp": "66",
+   "kev7_disp": "13"
   }
  ],
  "vendors": [
@@ -664,7 +664,7 @@
   },
   {
    "cve_30d": 13,
-   "kev_90d": 5,
+   "kev_90d": 4,
    "vendor": "Apple"
   },
   {
