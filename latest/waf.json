@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-29. https://ba-cybersecurity.com/radar/waf/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). WAF Rule Watch, data as of 2026-12-30. https://ba-cybersecurity.com/radar/waf/ .",
   "data": "https://ba-cybersecurity.com/radar/waf/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,10 +11,10 @@
   "publisher": "ba-cybersecurity.com",
   "title": "WAF Rule Watch"
  },
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "coverage": {
   "any": 23,
-  "kev90": 142,
+  "kev90": 145,
   "per_vendor": {
    "akamai": 0,
    "aws": 5,
@@ -26,9 +26,81 @@
    "imperva": 6,
    "wafcharm": 7
   },
-  "radar_obs": 13,
+  "radar_obs": 14,
   "radar_only": 9,
   "rows": [
+   {
+    "added": "2026-12-29",
+    "c": "CVE-2026-52728",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "pluginsGLPI GenericObject",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-29",
+    "c": "CVE-2026-161211",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "Validator Nu.Validator",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-29",
+    "c": "CVE-2026-149358",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "CAREL boss Supervisors",
+    "src": "kev"
+   },
+   {
+    "added": "2026-12-29",
+    "c": "CVE-2020-15175",
+    "cov": {
+     "akamai": null,
+     "aws": null,
+     "azure": null,
+     "cloudflare": null,
+     "crowdsec": null,
+     "crs": null,
+     "gcp": null,
+     "imperva": null,
+     "wafcharm": null
+    },
+    "obs": [],
+    "p": "GLPI Project / Teclib GLPI",
+    "src": "kev"
+   },
    {
     "added": "2026-12-28",
     "c": "CVE-2026-155261",
@@ -1677,7 +1749,9 @@
      "imperva": null,
      "wafcharm": null
     },
-    "obs": [],
+    "obs": [
+     "us"
+    ],
     "p": "Apache Axis",
     "src": "kev"
    },
@@ -2736,24 +2810,6 @@
     "src": "kev"
    },
    {
-    "added": "2026-10-01",
-    "c": "CVE-2026-104286",
-    "cov": {
-     "akamai": null,
-     "aws": null,
-     "azure": null,
-     "cloudflare": null,
-     "crowdsec": null,
-     "crs": null,
-     "gcp": null,
-     "imperva": null,
-     "wafcharm": null
-    },
-    "obs": [],
-    "p": "Fortinet FortiMail",
-    "src": "kev"
-   },
-   {
     "added": "",
     "c": "CVE-2026-72898",
     "cov": {
@@ -2970,12 +3026,12 @@
     "src": "radar"
    }
   ],
-  "targets": 151
+  "targets": 154
  },
  "edition": "waf",
  "feeds_n": 11,
  "feeds_ok": 11,
- "generated": "2026-12-29T01:30:16Z",
+ "generated": "2026-12-30T01:30:13Z",
  "method": {
   "coverage": "The target CVEs are the CISA KEV entries added in the last 90 days plus CVEs named as exploited in the sister Breach Radars (Japan, US). A cell shows the earliest date on which a vendor text above names the CVE. A dash means no such text was found in the sources read; it does not mean the vendor lacks a rule, and a vendor can protect without naming the CVE.",
   "coverage_ja": "対象 CVE は、直近 90 日に CISA KEV に追加されたものと、姉妹の侵害レーダー(日本・米国)が悪用されたと名指しした CVE。セルは、上の各社の文面がその CVE を名指しした最も早い日付。ダッシュは「読んだ範囲に該当文面が無い」の意味で、ルールが無いという意味ではない。名指しせずに防御している場合もある。",
@@ -3120,8 +3176,8 @@
  ],
  "totals": {
   "items_all": 472,
-  "n30": 43,
-  "n90": 141,
+  "n30": 41,
+  "n90": 140,
   "since": "2022-02-01",
   "vendors30": 6
  },
@@ -4653,17 +4709,6 @@
    "u": "https://github.com/coreruleset/coreruleset/releases/tag/v4.30.0",
    "v": "crs",
    "ver": "4.30.0"
-  },
-  {
-   "cve": [
-    "CVE-2026-88771"
-   ],
-   "d": "2026-10-01",
-   "k": "rules_update",
-   "t": "WAF - WAF Release - 2026-10-01 - Emergency",
-   "u": "https://developers.cloudflare.com/changelog/post/2026-10-01-emergency-waf-release/",
-   "v": "cloudflare",
-   "ver": "2026-10-01 Emergency"
   }
  ],
  "vendor_table": [
@@ -4678,7 +4723,7 @@
    "lt": "Rules, WAF - Add response headers to block responses and custom errors",
    "lu": "https://developers.cloudflare.com/changelog/post/2026-12-22-custom-response-headers/",
    "n30": 12,
-   "n90": 46,
+   "n90": 45,
    "name": "Cloudflare",
    "v": "cloudflare",
    "ver": ""
@@ -4761,7 +4806,7 @@
    "last": "2026-12-17",
    "lt": "Imperva Protects Against CVE-2026-151070 and CVE-2026-151113 PHP Vulnerabilities",
    "lu": "https://www.imperva.com/blog/imperva-protects-against-cve-2026-151070-and-cve-2026-151113-php-vulnerabilities/",
-   "n30": 5,
+   "n30": 4,
    "n90": 17,
    "name": "Imperva",
    "v": "imperva",
@@ -4789,7 +4834,7 @@
    "last": "2026-12-21",
    "lt": "Add vpatch for CVE-2026-42271 (LiteLLM unauthenticated RCE via MCP stdio server test) (#2075)",
    "lu": "https://github.com/crowdsecurity/hub/commit/2d3399dde5a8ca4f7b4a027331a47ede4235c7ac",
-   "n30": 11,
+   "n30": 10,
    "n90": 26,
    "name": "CrowdSec",
    "v": "crowdsec",

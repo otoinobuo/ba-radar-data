@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-30",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-28. https://ba-cybersecurity.com/radar/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Breach Radar, data as of 2026-12-30. https://ba-cybersecurity.com/radar/ .",
   "data": "https://ba-cybersecurity.com/radar/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,8 +11,57 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-28T23:55:28Z",
+ "generated": "2026-12-30T00:39:45Z",
  "incidents": [
+  {
+   "d": "2026-12-30",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-29",
+     "t": "小学館eコミックストア 小学館IDへの不正アクセスによる個人情報漏えいのおそれについて",
+     "u": "https://e-comi.shogakukan.co.jp/announcements/service-failure-20261229"
+    },
+    {
+     "d": "",
+     "t": "小学館 不正アクセスによる個人情報漏えいのおそれについて",
+     "u": "https://www.shogakukan.co.jp/news/477810"
+    }
+   ],
+   "o": "小学館",
+   "oe": "Shogakukan Inc.",
+   "on": "https://e-comi.shogakukan.co.jp/announcements/service-failure-20261229",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-30",
+     "t": "小学館が小学館IDなどへの不正アクセスを公表、推計約228万人分の個人情報が漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/121796"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "credential",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-29",
+   "ls": "none_found",
+   "o": "福島市上下水道局",
+   "oe": "Fukushima City Water and Sewerage Bureau",
+   "os": "candidate",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-29",
+     "t": "福島市上下水道局の委託先が不正アクセス、水道使用者の情報最大12万9,055件漏えいか",
+     "u": "https://cybersecurity-jp.com/news/121774"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "yes"
+  },
   {
    "d": "2026-12-29",
    "ls": "none_found",
@@ -1304,6 +1353,11 @@
      "d": "",
      "t": "日本専門医機構（公式発表）",
      "u": "https://jmsb.or.jp/kiko_news/%E3%80%88new%E3%80%89%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%A8%E3%81%8A%E8%A9%AB%E3%81%B3"
+    },
+    {
+     "d": "",
+     "t": "日本専門医機構 個人情報漏えいに関するお知らせとお詫び（第2報）",
+     "u": "https://jmsb.or.jp/kiko_news/72050"
     }
    ],
    "o": "日本専門医機構",
@@ -1316,6 +1370,12 @@
      "p": "2026-12-23",
      "t": "日本専門医機構の委託先がサイバー攻撃を受け医師の個人情報が漏えい",
      "u": "https://cybersecurity-jp.com/news/121458"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-29",
+     "t": "日本専門医機構、委託先攻撃で医師20万4,664人分の情報漏えいを確認",
+     "u": "https://cybersecurity-jp.com/news/121773"
     }
    ],
    "t": "leak",
@@ -1620,6 +1680,12 @@
      "p": "2026-12-25",
      "t": "デジタル庁がマイナポータル電子申請への不正アクセスで約30万人の個人情報漏えいの可能性を発表",
      "u": "https://cybersecurity-jp.com/news/121630"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2026-12-29",
+     "t": "マイナンバー漏洩で悪用はされる？便乗詐欺の手口と企業の対策",
+     "u": "https://cybersecurity-jp.com/column/121722"
     }
    ],
    "t": "unauthorized_access",
@@ -7107,6 +7173,12 @@
      "p": "2026-11-30",
      "t": "当社システムへの不正アクセスによる個人情報漏えいに関する調査結果及び再発防止策について（最終報）",
      "u": "https://www.release.tdnet.info/inbs/140120261130588555.pdf"
+    },
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-29",
+     "t": "当社ECサイトへの不正アクセスによる個人情報漏えいのおそれに関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261229504936.pdf"
     }
    ],
    "t": "unauthorized_access",
