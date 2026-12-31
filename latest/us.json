@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-29. https://ba-cybersecurity.com/radar/us/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). US Breach Radar, data as of 2026-12-30. https://ba-cybersecurity.com/radar/us/ .",
   "data": "https://ba-cybersecurity.com/radar/us/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,7 +11,7 @@
   "publisher": "ba-cybersecurity.com",
   "title": "US Breach Radar"
  },
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "coverage": {
   "ca": "2023-10-12",
   "full_from": "2023-12-18",
@@ -21,8 +21,272 @@
   "sec8k": "2023-12-18"
  },
  "edition": "us",
- "generated": "2026-12-30T00:53:08Z",
+ "generated": "2026-12-31T00:48:49Z",
  "incidents": [
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-30",
+   "dd": "",
+   "id": 4121,
+   "nd": "",
+   "nn": [],
+   "o": "ezTaxReturn",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-30",
+     "t": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+     "u": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+    }
+   ],
+   "sec": "other",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-30",
+   "dd": "",
+   "id": 4120,
+   "nd": "",
+   "nn": [],
+   "o": "Oscar Health",
+   "on": "",
+   "s": [
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-30",
+     "t": "Oscar Health Data Breaches Impact 8.1 Million People",
+     "u": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+    }
+   ],
+   "sec": "healthcare",
+   "st": "",
+   "t": "data_breach",
+   "v": "credential",
+   "vl": [],
+   "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-30",
+   "dd": "",
+   "id": 4119,
+   "nd": "",
+   "nn": [],
+   "o": "Apache Software Foundation",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-30",
+     "t": "Apache Software Foundation discloses breach, resets credentials",
+     "u": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-30",
+   "dd": "",
+   "id": 4118,
+   "nd": "",
+   "nn": [],
+   "o": "Rhode Island Judiciary",
+   "on": "",
+   "s": [
+    {
+     "h": "therecord.media",
+     "p": "2026-12-30",
+     "t": "Rhode Island cancels New Year court dates after cyberattack",
+     "u": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+    }
+   ],
+   "sec": "other",
+   "st": "",
+   "t": "ransomware",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-29",
+   "dd": "",
+   "id": 4117,
+   "nd": "",
+   "nn": [],
+   "o": "Red Hat",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-29",
+     "t": "Red Hat takes Ansible Galaxy offline following security breach",
+     "u": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-29",
+     "t": "Red Hat Investigating Ansible Galaxy Hack",
+     "u": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-29",
+   "dd": "",
+   "id": 4116,
+   "nd": "",
+   "nn": [],
+   "o": "Citrix",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-29",
+     "t": "Citrix discloses breach, urges customers to rotate credentials",
+     "u": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    },
+    {
+     "h": "therecord.media",
+     "p": "2026-12-29",
+     "t": "Citrix says breach exposed customers’ device management credentials",
+     "u": "https://therecord.media/citrix-cyberattack-breach-cloud"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "email_phishing",
+   "vl": [
+    {
+     "b": "report",
+     "c": "CVE-2026-90436",
+     "p": "",
+     "s": "https://therecord.media/citrix-cyberattack-breach-cloud",
+     "v": ""
+    }
+   ],
+   "x": "unknown"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-29",
+   "dd": "",
+   "id": 4115,
+   "nd": "",
+   "nn": [],
+   "o": "Wyoming",
+   "on": "",
+   "s": [
+    {
+     "h": "databreaches.net",
+     "p": "2026-12-29",
+     "t": "Wyoming Governor Gordon declares state of emergency in response to cyberattacks",
+     "u": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-29",
+     "t": "Wyoming declares state of emergency after flood of cyberattacks",
+     "u": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+    }
+   ],
+   "sec": "government",
+   "st": "",
+   "t": "data_breach",
+   "v": "webapp_vuln",
+   "vl": [],
+   "x": "yes"
+  },
+  {
+   "a": null,
+   "bd": "",
+   "ch": [
+    "press"
+   ],
+   "cl": "no",
+   "d": "2026-12-29",
+   "dd": "",
+   "id": 4114,
+   "nd": "",
+   "nn": [],
+   "o": "Google",
+   "on": "",
+   "s": [
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-29",
+     "t": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "u": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+     "h": "securityweek.com",
+     "p": "2026-12-29",
+     "t": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+     "u": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+    }
+   ],
+   "sec": "technology",
+   "st": "",
+   "t": "data_breach",
+   "v": "unknown",
+   "vl": [],
+   "x": "unknown"
+  },
   {
    "a": null,
    "bd": "",
@@ -983,6 +1247,12 @@
      "p": "2026-12-28",
      "t": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
      "u": "https://therecord.media/coinbase-crypto-theft-cyberattack"
+    },
+    {
+     "h": "bleepingcomputer.com",
+     "p": "2026-12-30",
+     "t": "Coinbase says Christmas Day hack didn't affect customer funds",
+     "u": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
     }
    ],
    "sec": "finance",
@@ -122007,15 +122277,15 @@
   {
    "hhs": 0,
    "m": "2026-12",
-   "n": 110,
+   "n": 118,
    "pc": {
     "hhs": 0,
-    "press": 52,
+    "press": 60,
     "sec8k": 2,
     "stateag": 56
    },
-   "press": 58,
-   "ransomware": 4,
+   "press": 66,
+   "ransomware": 5,
    "sec8k": 2,
    "stateag": 56
   }
@@ -122118,20 +122388,20 @@
     "p90": 0,
     "sum": 0
    },
-   "both": 8,
+   "both": 6,
    "ch": {
-    "ca": 59,
+    "ca": 56,
     "hhs": 0,
     "me": 0,
-    "press": 60,
+    "press": 66,
     "sec8k": 2,
-    "stateag": 59
+    "stateag": 56
    },
    "claim": 11,
-   "claim_checked": 113,
+   "claim_checked": 118,
    "ext_no": 2,
-   "ext_unknown": 92,
-   "ext_yes": 19,
+   "ext_unknown": 93,
+   "ext_yes": 23,
    "lag": {
     "by_ch": {
      "ca": {
@@ -122152,37 +122422,37 @@
     "median": 52,
     "p90": 151
    },
-   "n": 113,
-   "official_only": 53,
-   "press_only": 52,
-   "prev": 128,
-   "route_unknown": 75,
+   "n": 118,
+   "official_only": 52,
+   "press_only": 60,
+   "prev": 131,
+   "route_unknown": 76,
    "routes": {
-    "credential": 4,
+    "credential": 5,
     "email_phishing": 11,
     "insider": 1,
     "misdirected": 1,
     "third_party": 9,
-    "unknown": 75,
-    "webapp_vuln": 12
+    "unknown": 76,
+    "webapp_vuln": 15
    },
    "sectors": {
     "education": 8,
-    "finance": 15,
-    "government": 14,
-    "healthcare": 24,
+    "finance": 14,
+    "government": 15,
+    "healthcare": 23,
     "manufacturing": 5,
-    "other": 6,
+    "other": 8,
     "professional_services": 7,
     "retail": 7,
-    "technology": 27
+    "technology": 31
    },
    "types": {
-    "data_breach": 101,
+    "data_breach": 106,
     "intrusion": 7,
     "ransomware": 5
    },
-   "vuln": 5,
+   "vuln": 6,
    "vulns_top": [
     {
      "c": "",
@@ -122213,45 +122483,51 @@
      "kev": false,
      "n": 1,
      "p": "eRAD"
+    },
+    {
+     "c": "CVE-2026-90436",
+     "kev": true,
+     "n": 1,
+     "p": ""
     }
    ],
-   "yoy": 79
+   "yoy": 83
   },
   "365": {
    "affected": {
     "buckets": {
      "100k": 45,
-     "10k": 134,
+     "10k": 133,
      "1k": 223,
      "1m": 24,
      "lt1k": 135
     },
-    "known": 561,
+    "known": 560,
     "max": 15000000,
-    "median": 4725,
-    "p90": 145221,
-    "sum": 103530759
+    "median": 4719,
+    "p90": 145270,
+    "sum": 103460548
    },
    "both": 20,
    "ch": {
-    "ca": 588,
-    "hhs": 561,
+    "ca": 585,
+    "hhs": 560,
     "me": 0,
-    "press": 135,
+    "press": 143,
     "sec8k": 21,
-    "stateag": 588
+    "stateag": 585
    },
    "claim": 25,
-   "claim_checked": 569,
+   "claim_checked": 577,
    "ext_no": 41,
    "ext_unknown": 1104,
-   "ext_yes": 68,
+   "ext_yes": 72,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 300,
+      "known": 298,
       "median": 98,
-      "p90": 356
+      "p90": 357
      },
      "hhs": {
       "known": 49,
@@ -122266,50 +122542,50 @@
     },
     "hist": {
      "31_60": 67,
-     "61_90": 37,
+     "61_90": 36,
      "8_30": 36,
      "91_180": 70,
-     "gt180": 87,
+     "gt180": 86,
      "lt8": 3
     },
-    "known": 300,
+    "known": 298,
     "median": 98,
-    "p90": 356
+    "p90": 357
    },
-   "n": 1213,
-   "official_only": 1078,
-   "press_only": 115,
-   "prev": 826,
+   "n": 1217,
+   "official_only": 1074,
+   "press_only": 123,
+   "prev": 829,
    "route_unknown": 895,
    "routes": {
     "cloud_misconfig": 3,
-    "credential": 30,
+    "credential": 31,
     "device": 3,
-    "email_phishing": 154,
+    "email_phishing": 155,
     "insider": 8,
     "misdirected": 26,
     "physical": 4,
-    "third_party": 57,
+    "third_party": 56,
     "unknown": 895,
-    "webapp_vuln": 33
+    "webapp_vuln": 36
    },
    "sectors": {
     "education": 55,
     "finance": 100,
-    "government": 45,
-    "healthcare": 697,
+    "government": 46,
+    "healthcare": 696,
     "manufacturing": 25,
-    "other": 49,
+    "other": 50,
     "professional_services": 80,
-    "retail": 39,
-    "technology": 123
+    "retail": 38,
+    "technology": 127
    },
    "types": {
-    "data_breach": 646,
-    "intrusion": 544,
-    "ransomware": 23
+    "data_breach": 650,
+    "intrusion": 543,
+    "ransomware": 24
    },
-   "vuln": 17,
+   "vuln": 18,
    "vulns_top": [
     {
      "c": "",
@@ -122372,7 +122648,7 @@
      "p": "Oracle E-Business Suite (EBS)"
     }
    ],
-   "yoy": 826
+   "yoy": 829
   },
   "7": {
    "affected": {
@@ -122394,15 +122670,15 @@
     "ca": 0,
     "hhs": 0,
     "me": 0,
-    "press": 7,
+    "press": 13,
     "sec8k": 0,
     "stateag": 0
    },
    "claim": 1,
-   "claim_checked": 7,
+   "claim_checked": 13,
    "ext_no": 0,
-   "ext_unknown": 7,
-   "ext_yes": 0,
+   "ext_unknown": 9,
+   "ext_yes": 4,
    "lag": {
     "by_ch": {},
     "hist": {
@@ -122417,62 +122693,74 @@
     "median": 0,
     "p90": 0
    },
-   "n": 7,
+   "n": 13,
    "official_only": 0,
-   "press_only": 7,
-   "prev": 42,
-   "route_unknown": 7,
+   "press_only": 13,
+   "prev": 37,
+   "route_unknown": 8,
    "routes": {
-    "unknown": 7
+    "credential": 1,
+    "email_phishing": 1,
+    "unknown": 8,
+    "webapp_vuln": 3
    },
    "sectors": {
     "education": 3,
-    "finance": 1,
     "government": 1,
-    "healthcare": 2
+    "healthcare": 3,
+    "other": 2,
+    "technology": 4
    },
    "types": {
-    "data_breach": 7
+    "data_breach": 12,
+    "ransomware": 1
    },
-   "vuln": 0,
-   "vulns_top": [],
-   "yoy": 13
+   "vuln": 1,
+   "vulns_top": [
+    {
+     "c": "CVE-2026-90436",
+     "kev": true,
+     "n": 1,
+     "p": ""
+    }
+   ],
+   "yoy": 14
   },
   "90": {
    "affected": {
     "buckets": {
-     "100k": 8,
+     "100k": 7,
      "10k": 20,
-     "1k": 54,
+     "1k": 51,
      "1m": 9,
-     "lt1k": 42
+     "lt1k": 41
     },
-    "known": 133,
+    "known": 128,
     "max": 8179772,
-    "median": 3047,
-    "p90": 226107,
-    "sum": 30153826
+    "median": 2832,
+    "p90": 210735,
+    "sum": 29897231
    },
-   "both": 19,
+   "both": 18,
    "ch": {
-    "ca": 179,
-    "hhs": 133,
+    "ca": 176,
+    "hhs": 128,
     "me": 0,
-    "press": 131,
+    "press": 138,
     "sec8k": 2,
-    "stateag": 179
+    "stateag": 176
    },
    "claim": 24,
    "claim_checked": 403,
    "ext_no": 15,
-   "ext_unknown": 346,
-   "ext_yes": 42,
+   "ext_unknown": 342,
+   "ext_yes": 46,
    "lag": {
     "by_ch": {
      "ca": {
-      "known": 97,
-      "median": 64,
-      "p90": 294
+      "known": 96,
+      "median": 62,
+      "p90": 296
      },
      "hhs": {
       "known": 13,
@@ -122485,47 +122773,47 @@
      "61_90": 10,
      "8_30": 19,
      "91_180": 18,
-     "gt180": 22,
+     "gt180": 21,
      "lt8": 0
     },
-    "known": 97,
-    "median": 64,
-    "p90": 294
+    "known": 96,
+    "median": 62,
+    "p90": 296
    },
    "n": 403,
-   "official_only": 272,
-   "press_only": 112,
-   "prev": 295,
-   "route_unknown": 281,
+   "official_only": 265,
+   "press_only": 120,
+   "prev": 302,
+   "route_unknown": 279,
    "routes": {
     "cloud_misconfig": 2,
-    "credential": 16,
+    "credential": 17,
     "device": 2,
-    "email_phishing": 42,
+    "email_phishing": 41,
     "insider": 1,
     "misdirected": 10,
     "physical": 2,
-    "third_party": 25,
-    "unknown": 281,
-    "webapp_vuln": 22
+    "third_party": 24,
+    "unknown": 279,
+    "webapp_vuln": 25
    },
    "sectors": {
     "education": 31,
     "finance": 29,
-    "government": 29,
-    "healthcare": 180,
+    "government": 30,
+    "healthcare": 175,
     "manufacturing": 9,
-    "other": 12,
-    "professional_services": 28,
+    "other": 13,
+    "professional_services": 27,
     "retail": 16,
-    "technology": 69
+    "technology": 73
    },
    "types": {
-    "data_breach": 266,
-    "intrusion": 123,
-    "ransomware": 14
+    "data_breach": 270,
+    "intrusion": 118,
+    "ransomware": 15
    },
-   "vuln": 10,
+   "vuln": 11,
    "vulns_top": [
     {
      "c": "",
@@ -122580,9 +122868,15 @@
      "kev": false,
      "n": 1,
      "p": "eRAD"
+    },
+    {
+     "c": "CVE-2026-90436",
+     "kev": true,
+     "n": 1,
+     "p": ""
     }
    ],
-   "yoy": 217
+   "yoy": 218
   },
   "all": {
    "affected": {
@@ -122604,15 +122898,15 @@
     "ca": 1789,
     "hhs": 922,
     "me": 0,
-    "press": 135,
+    "press": 143,
     "sec8k": 65,
     "stateag": 1789
    },
    "claim": 25,
-   "claim_checked": 569,
+   "claim_checked": 577,
    "ext_no": 95,
-   "ext_unknown": 2516,
-   "ext_yes": 181,
+   "ext_unknown": 2520,
+   "ext_yes": 185,
    "lag": {
     "by_ch": {
      "ca": {
@@ -122643,40 +122937,40 @@
     "median": 122,
     "p90": 348
    },
-   "n": 2792,
+   "n": 2800,
    "official_only": 2657,
-   "press_only": 115,
+   "press_only": 123,
    "prev": null,
-   "route_unknown": 2074,
+   "route_unknown": 2077,
    "routes": {
     "cloud_misconfig": 10,
-    "credential": 80,
+    "credential": 81,
     "device": 10,
-    "email_phishing": 309,
+    "email_phishing": 310,
     "insider": 20,
     "misdirected": 57,
     "physical": 8,
     "third_party": 135,
-    "unknown": 2074,
-    "webapp_vuln": 89
+    "unknown": 2077,
+    "webapp_vuln": 92
    },
    "sectors": {
     "education": 149,
     "finance": 309,
-    "government": 91,
-    "healthcare": 1347,
+    "government": 92,
+    "healthcare": 1348,
     "manufacturing": 68,
-    "other": 211,
+    "other": 213,
     "professional_services": 218,
     "retail": 112,
-    "technology": 287
+    "technology": 291
    },
    "types": {
-    "data_breach": 1791,
+    "data_breach": 1798,
     "intrusion": 904,
-    "ransomware": 97
+    "ransomware": 98
    },
-   "vuln": 67,
+   "vuln": 68,
    "vulns_top": [
     {
      "c": "",

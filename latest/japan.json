@@ -11,8 +11,86 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2026-12-30T00:39:45Z",
+ "generated": "2026-12-30T23:48:56Z",
  "incidents": [
+  {
+   "d": "2026-12-30",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-30",
+     "t": "当社システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261230505055.pdf"
+    }
+   ],
+   "o": "マツダ",
+   "oe": "Mazda Motor Corporation",
+   "on": "https://www.release.tdnet.info/inbs/140120261230505055.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-30",
+     "t": "当社システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261230505055.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-30",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-30",
+     "t": "当社子会社への不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261230505050.pdf"
+    }
+   ],
+   "o": "鎌倉新書",
+   "oe": "Kamakura Shinsho, Ltd.",
+   "on": "https://www.release.tdnet.info/inbs/140120261230505050.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-30",
+     "t": "当社子会社への不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261230505050.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "vendor_cloud",
+   "x": "unknown"
+  },
+  {
+   "d": "2026-12-30",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-30",
+     "t": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261229504883.pdf"
+    }
+   ],
+   "o": "TOKIUM",
+   "oe": "TOKIUM",
+   "on": "https://www.release.tdnet.info/inbs/140120261229504883.pdf",
+   "os": "tdnet",
+   "s": [
+    {
+     "h": "release.tdnet.info",
+     "p": "2026-12-30",
+     "t": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお知らせ",
+     "u": "https://www.release.tdnet.info/inbs/140120261229504883.pdf"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
   {
    "d": "2026-12-30",
    "ls": "none_found",
@@ -9441,19 +9519,14 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "2026-11-21",
-     "t": "【第二報】「六花亭オンラインショップ」への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ",
-     "u": "https://www.rokkatei.co.jp/news/info/20261121-25796/"
-    },
-    {
-     "d": "2026-11-21",
-     "t": "六花亭 第二報「六花亭オンラインショップ」への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ",
-     "u": "https://www.rokkatei.co.jp/news/info/20261121-25796"
+     "d": "2026-11-18",
+     "t": "「六花亭オンラインショップ」への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ（六花亭）",
+     "u": "https://www.rokkatei.co.jp/news/info/20261118-25760"
     }
    ],
    "o": "六花亭",
    "oe": "Rokkatei",
-   "on": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
+   "on": "https://www.rokkatei.co.jp/news/info/20261118-25760",
    "os": "found",
    "s": [
     {
@@ -16450,18 +16523,13 @@
    "nn": [
     {
      "d": "",
-     "t": "東日本三菱自動車販売 なりすましメール送信に関するお知らせとお詫び（第1報）",
-     "u": "https://www.east-mitsubishi-motor-sales.com/custom"
-    },
-    {
-     "d": "",
      "t": "東日本三菱自動車販売 当社社員のメールアカウントへの不正アクセスに関するお知らせとお詫び（第2報）",
      "u": "https://www.east-mitsubishi-motor-sales.com/custom/fuseiaccess2"
     }
    ],
    "o": "東日本三菱自動車販売",
    "oe": "East Mitsubishi Motor Sales",
-   "on": "https://www.east-mitsubishi-motor-sales.com/custom",
+   "on": "https://www.east-mitsubishi-motor-sales.com/custom/fuseiaccess2",
    "os": "found",
    "s": [
     {
@@ -22047,16 +22115,6 @@
      "d": "2026-09-26",
      "t": "ランサムウェア攻撃によるシステム障害に関するお知らせとお詫び",
      "u": "https://www.keio.co.jp/news/update/announce/nr260926v13404"
-    },
-    {
-     "d": "2026-09-28",
-     "t": "「お問合せフォーム」のシステム障害について",
-     "u": "https://www.keio.co.jp/news/update/announce/announce2026/pdf/20260928_otoiawase_form.pdf"
-    },
-    {
-     "d": "2026-10-16",
-     "t": "京王電鉄「ランサムウェア攻撃によるシステム障害に関するお知らせ 第2報」",
-     "u": "https://www.keio.co.jp/news/update/news_release/news_release2026/pdf/nr20261016_newsrelease.pdf"
     }
    ],
    "o": "京王電鉄グループ",
