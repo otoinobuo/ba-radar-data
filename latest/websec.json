@@ -1,5 +1,17 @@
 {
- "asof": "2026-12-01",
+ "about": {
+  "archive": "https://github.com/otoinobuo/ba-radar-data",
+  "as_of": "2027-01-01",
+  "author": "Nobuo Otoi (ba-cybersecurity.com)",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Japan Web Infrastructure Posture, data as of 2027-01-01. https://ba-cybersecurity.com/radar/websec/ .",
+  "data": "https://ba-cybersecurity.com/radar/websec/data.json",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
+  "page": "https://ba-cybersecurity.com/radar/websec/",
+  "publisher": "ba-cybersecurity.com",
+  "title": "Japan Web Infrastructure Posture"
+ },
+ "asof": "2027-01-01",
  "context": {
   "finance": "金融庁 金融分野サイバーセキュリティガイドライン(2024)",
   "gov": "国家サイバー統括室 対策基準ガイドライン 令和7年度版(2026改定)",
@@ -9,7 +21,7 @@
  "cross_sector": [
   {
    "dnssec": 15,
-   "foreign": 85,
+   "foreign": 90,
    "ipv6": 85,
    "n": 20,
    "pqc": 95,
@@ -18,26 +30,26 @@
   },
   {
    "dnssec": 7,
-   "foreign": 85,
-   "ipv6": 31,
+   "foreign": 84,
+   "ipv6": 24,
    "n": 68,
-   "pqc": 75,
+   "pqc": 74,
    "rpki": 97,
    "sector": "金融/Finance"
   },
   {
-   "dnssec": 2,
-   "foreign": 72,
-   "ipv6": 18,
+   "dnssec": 5,
+   "foreign": 74,
+   "ipv6": 20,
    "n": 61,
-   "pqc": 72,
-   "rpki": 85,
+   "pqc": 74,
+   "rpki": 90,
    "sector": "重要インフラ/Critical infra"
   },
   {
    "dnssec": 0,
    "foreign": 70,
-   "ipv6": 30,
+   "ipv6": 20,
    "n": 10,
    "pqc": 100,
    "rpki": 100,
@@ -46,32 +58,32 @@
   {
    "dnssec": 1,
    "foreign": 63,
-   "ipv6": 1,
+   "ipv6": 6,
    "n": 1741,
    "pqc": null,
    "rpki": 97,
    "sector": "自治体/Municipalities"
   },
   {
-   "dnssec": 5,
+   "dnssec": 7,
    "foreign": 30,
-   "ipv6": 3,
+   "ipv6": 7,
    "n": 3000,
-   "pqc": 20,
+   "pqc": 21,
    "rpki": 63,
    "sector": "民間/Private (.co.jp)"
   },
   {
    "dnssec": 2,
    "foreign": 20,
-   "ipv6": 6,
+   "ipv6": 13,
    "n": 892,
-   "pqc": 21,
+   "pqc": 22,
    "rpki": 78,
    "sector": "大学等/Universities"
   }
  ],
- "edition": "2026-12",
+ "edition": "2027-01",
  "gap_broad": [
   {
    "by": {
@@ -80,7 +92,7 @@
     "官庁/Central gov": 100,
     "民間/Private (.co.jp)": 63,
     "自治体/Municipalities": 97,
-    "重要インフラ/Critical infra": 85,
+    "重要インフラ/Critical infra": 90,
     "金融/Finance": 97
    },
    "req": "ROA登録(経路検証)",
@@ -91,9 +103,9 @@
     "地方/Prefectures": 0,
     "大学等/Universities": 2,
     "官庁/Central gov": 15,
-    "民間/Private (.co.jp)": 5,
+    "民間/Private (.co.jp)": 7,
     "自治体/Municipalities": 1,
-    "重要インフラ/Critical infra": 2,
+    "重要インフラ/Critical infra": 5,
     "金融/Finance": 7
    },
    "req": "DNSSEC署名",
@@ -150,13 +162,13 @@
    "src": "IPA GL"
   },
   {
-   "finance": 54,
-   "gov": 80,
+   "finance": 50,
+   "gov": 83,
    "req": "OCSP Stapling",
    "src": "IPA GL 推奨(7.4.2)"
   }
  ],
- "generated": "2026-11-30T21:50:08Z",
+ "generated": "2026-12-31T21:47:08Z",
  "method": {
   "en": "Passive measurement of public data only (DNS, certificate transparency, routing/VRP, single TLS connection). Aggregates only; no organisation is named.",
   "ja": "公開データのみの受動観測（DNS・証明書透明性ログ・経路/VRP・TLS接続1回）。"
@@ -208,16 +220,16 @@
  "pqc_note": "PQC(耐量子ハイブリッド鍵交換 X25519MLKEM768)対応率。2025戦略のPQC移行の先行指標。高い対応は大手CDN/クラウド既定化の副産物で、自前基盤の業種は低い。",
  "prefectures": [
   {
-   "n": 19,
-   "pref": "山口県",
+   "n": 38,
+   "pref": "新潟県",
    "share": 100,
    "vendor": "Akamai"
   },
   {
-   "n": 24,
-   "pref": "徳島県",
+   "n": 19,
+   "pref": "山口県",
    "share": 100,
-   "vendor": "J-Stream"
+   "vendor": "Akamai"
   },
   {
    "n": 17,
@@ -242,6 +254,12 @@
    "pref": "沖縄県",
    "share": 98,
    "vendor": "Akamai"
+  },
+  {
+   "n": 24,
+   "pref": "徳島県",
+   "share": 96,
+   "vendor": "J-Stream"
   },
   {
    "n": 20,
@@ -280,6 +298,12 @@
    "vendor": "HTCN"
   },
   {
+   "n": 40,
+   "pref": "青森県",
+   "share": 92,
+   "vendor": "Akamai"
+  },
+  {
    "n": 39,
    "pref": "奈良県",
    "share": 92,
@@ -288,6 +312,12 @@
   {
    "n": 77,
    "pref": "長野県",
+   "share": 92,
+   "vendor": "Akamai"
+  },
+  {
+   "n": 59,
+   "pref": "福島県",
    "share": 92,
    "vendor": "Akamai"
   },
@@ -336,13 +366,7 @@
   {
    "n": 25,
    "pref": "秋田県",
-   "share": 80,
-   "vendor": "Akamai"
-  },
-  {
-   "n": 59,
-   "pref": "福島県",
-   "share": 80,
+   "share": 84,
    "vendor": "Akamai"
   },
   {
@@ -364,6 +388,18 @@
    "vendor": "Imperva"
   },
   {
+   "n": 33,
+   "pref": "岩手県",
+   "share": 76,
+   "vendor": "Akamai"
+  },
+  {
+   "n": 35,
+   "pref": "山形県",
+   "share": 74,
+   "vendor": "Akamai"
+  },
+  {
    "n": 44,
    "pref": "茨城県",
    "share": 73,
@@ -376,10 +412,10 @@
    "vendor": "Cloudflare"
   },
   {
-   "n": 38,
-   "pref": "新潟県",
-   "share": 68,
-   "vendor": "Google"
+   "n": 40,
+   "pref": "宮城県",
+   "share": 70,
+   "vendor": "Akamai"
   },
   {
    "n": 31,
@@ -406,22 +442,10 @@
    "vendor": "Akamai"
   },
   {
-   "n": 35,
-   "pref": "山形県",
-   "share": 66,
-   "vendor": "Akamai"
-  },
-  {
    "n": 70,
    "pref": "愛知県",
    "share": 66,
    "vendor": "Imperva"
-  },
-  {
-   "n": 33,
-   "pref": "岩手県",
-   "share": 64,
-   "vendor": "Google"
   },
   {
    "n": 19,
@@ -430,22 +454,10 @@
    "vendor": "J-Stream"
   },
   {
-   "n": 40,
-   "pref": "宮城県",
-   "share": 60,
-   "vendor": "Akamai"
-  },
-  {
    "n": 62,
    "pref": "東京都",
    "share": 58,
    "vendor": "Amazon"
-  },
-  {
-   "n": 40,
-   "pref": "青森県",
-   "share": 58,
-   "vendor": "Akamai"
   },
   {
    "n": 30,
@@ -462,7 +474,7 @@
   {
    "n": 49,
    "pref": "熊本県",
-   "share": 49,
+   "share": 45,
    "vendor": "Sakura"
   },
   {
@@ -503,37 +515,37 @@
  },
  "size_tiers": [
   {
-   "conc": 45,
+   "conc": 40,
    "foreign": 45,
-   "ipv6": 20,
+   "ipv6": 15,
    "n": 20,
    "tier": "政令市/Designated"
   },
   {
    "conc": 30,
    "foreign": 35,
-   "ipv6": 0,
+   "ipv6": 30,
    "n": 23,
    "tier": "特別区/Tokyo wards"
   },
   {
-   "conc": 77,
+   "conc": 79,
    "foreign": 60,
-   "ipv6": 1,
+   "ipv6": 6,
    "n": 772,
    "tier": "市/Cities"
   },
   {
-   "conc": 80,
+   "conc": 84,
    "foreign": 67,
-   "ipv6": 2,
+   "ipv6": 5,
    "n": 743,
    "tier": "町/Towns"
   },
   {
-   "conc": 79,
+   "conc": 82,
    "foreign": 69,
-   "ipv6": 3,
+   "ipv6": 5,
    "n": 183,
    "tier": "村/Villages"
   }
