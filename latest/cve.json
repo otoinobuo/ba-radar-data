@@ -1,9 +1,9 @@
 {
  "about": {
   "archive": "https://github.com/otoinobuo/ba-radar-data",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "author": "Nobuo Otoi (ba-cybersecurity.com)",
-  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-30. https://ba-cybersecurity.com/radar/cve/ .",
+  "cite_as": "Nobuo Otoi (ba-cybersecurity.com). Vulnerability Radar, data as of 2026-12-31. https://ba-cybersecurity.com/radar/cve/ .",
   "data": "https://ba-cybersecurity.com/radar/cve/data.json",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "note": "Please credit ba-cybersecurity.com and link the page above when quoting figures from this file. Titles and figures quoted from third parties remain with their owners.",
@@ -11,17 +11,8 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Vulnerability Radar"
  },
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "categories": [
-  {
-   "cloud": 0,
-   "library": 0,
-   "middleware": 4,
-   "month": "2024-12",
-   "network": 7,
-   "os": 2,
-   "webapp": 3
-  },
   {
    "cloud": 0,
    "library": 1,
@@ -228,14 +219,39 @@
    "network": 9,
    "os": 2,
    "webapp": 10
+  },
+  {
+   "cloud": 3,
+   "library": 4,
+   "middleware": 23,
+   "month": "2026-12",
+   "network": 11,
+   "os": 6,
+   "webapp": 26
   }
  ],
  "cve_notable": [
   {
    "category": "webapp",
+   "cvss": 9.8,
+   "cvss_disp": "9.8",
+   "epss": 0.01446,
+   "epss_disp": "1%",
+   "id": "CVE-2026-160777",
+   "kev": 1,
+   "kev_date": "2026-12-31",
+   "kev_disp": "あり",
+   "pdisp": "HaloPSA",
+   "product": "HaloPSA",
+   "published": "2026-12-28",
+   "title": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication…",
+   "vendor": "Halo Service Solutions"
+  },
+  {
+   "category": "webapp",
    "cvss": 9.1,
    "cvss_disp": "9.1",
-   "epss": 0.00798,
+   "epss": 0.01399,
    "epss_disp": "1%",
    "id": "CVE-2026-107105",
    "kev": 1,
@@ -251,8 +267,8 @@
    "category": "middleware",
    "cvss": 7.2,
    "cvss_disp": "7.2",
-   "epss": 0.01263,
-   "epss_disp": "1%",
+   "epss": 0.02206,
+   "epss_disp": "2%",
    "id": "CVE-2026-149566",
    "kev": 1,
    "kev_date": "2026-12-30",
@@ -267,8 +283,8 @@
    "category": "webapp",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.00679,
-   "epss_disp": "1%",
+   "epss": 0.0167,
+   "epss_disp": "2%",
    "id": "CVE-2026-13403",
    "kev": 1,
    "kev_date": "2026-12-30",
@@ -283,7 +299,7 @@
    "category": "webapp",
    "cvss": 10.0,
    "cvss_disp": "10.0",
-   "epss": 0.00808,
+   "epss": 0.01346,
    "epss_disp": "1%",
    "id": "CVE-2026-107101",
    "kev": 1,
@@ -299,8 +315,8 @@
    "category": "webapp",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.0076,
-   "epss_disp": "1%",
+   "epss": 0.01693,
+   "epss_disp": "2%",
    "id": "CVE-2026-94182",
    "kev": 1,
    "kev_date": "2026-12-30",
@@ -315,7 +331,7 @@
    "category": "webapp",
    "cvss": 6.5,
    "cvss_disp": "6.5",
-   "epss": 0.0054,
+   "epss": 0.00983,
    "epss_disp": "1%",
    "id": "CVE-2026-160616",
    "kev": 1,
@@ -331,7 +347,7 @@
    "category": "webapp",
    "cvss": 4.9,
    "cvss_disp": "4.9",
-   "epss": 0.00613,
+   "epss": 0.01024,
    "epss_disp": "1%",
    "id": "CVE-2026-160618",
    "kev": 1,
@@ -347,8 +363,8 @@
    "category": "webapp",
    "cvss": 9.8,
    "cvss_disp": "9.8",
-   "epss": 0.01479,
-   "epss_disp": "1%",
+   "epss": 0.03891,
+   "epss_disp": "4%",
    "id": "CVE-2026-160619",
    "kev": 1,
    "kev_date": "2026-12-30",
@@ -374,22 +390,6 @@
    "published": "2026-12-28",
    "title": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to…",
    "vendor": "Validator"
-  },
-  {
-   "category": "middleware",
-   "cvss": 7.2,
-   "cvss_disp": "7.2",
-   "epss": 0.02113,
-   "epss_disp": "2%",
-   "id": "CVE-2026-52728",
-   "kev": 1,
-   "kev_date": "2026-12-29",
-   "kev_disp": "あり",
-   "pdisp": "GenericObject",
-   "product": "GenericObject",
-   "published": "2026-12-23",
-   "title": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types.…",
-   "vendor": "pluginsGLPI"
   },
   {
    "category": "middleware",
@@ -520,13 +520,8 @@
    "vendor": "F5"
   }
  ],
- "generated": "2026-12-31T04:31:29Z",
+ "generated": "2027-01-01T04:30:40Z",
  "monthly": [
-  {
-   "kev": 16,
-   "month": "2024-12",
-   "total": 3431
-  },
   {
    "kev": 14,
    "month": "2025-01",
@@ -641,14 +636,19 @@
    "kev": 44,
    "month": "2026-11",
    "total": 17226
+  },
+  {
+   "kev": 73,
+   "month": "2026-12",
+   "total": 21482
   }
  ],
  "stats": [
   {
    "epss50_disp": "3,531",
-   "epss90_disp": "345",
-   "kev30_disp": "74",
-   "kev7_disp": "19"
+   "epss90_disp": "346",
+   "kev30_disp": "73",
+   "kev7_disp": "16"
   }
  ],
  "vendors": [
@@ -679,7 +679,7 @@
   },
   {
    "cve_30d": 11,
-   "kev_90d": 4,
+   "kev_90d": 3,
    "vendor": "Fortinet"
   },
   {
