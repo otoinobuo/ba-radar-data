@@ -11,8 +11,60 @@
   "publisher": "ba-cybersecurity.com",
   "title": "Japan Breach Radar"
  },
- "generated": "2027-01-01T00:00:04Z",
+ "generated": "2027-01-01T23:51:13Z",
  "incidents": [
+  {
+   "d": "2027-01-01",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-30",
+     "t": "ベル少額短期保険（公式発表PDF）",
+     "u": "https://www.bell-shotan.co.jp/wp/wp-content/uploads/2026/12/pressrelease_20261230.pdf"
+    }
+   ],
+   "o": "ベル少額短期保険",
+   "oe": "Bell Small-Amount Short-Term Insurance",
+   "on": "https://www.bell-shotan.co.jp/wp/wp-content/uploads/2026/12/pressrelease_20261230.pdf",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2027-01-01",
+     "t": "鎌倉新書子会社のベル少額短期保険で不正アクセス、延べ約9万6千人分の情報漏えいのおそれ",
+     "u": "https://cybersecurity-jp.com/news/121835"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "unknown",
+   "x": "unknown"
+  },
+  {
+   "d": "2027-01-01",
+   "ls": "none_found",
+   "nn": [
+    {
+     "d": "2026-12-28",
+     "t": "株式会社Eストアー",
+     "u": "https://estore.jp/press/20261228"
+    }
+   ],
+   "o": "Eストアー",
+   "oe": "E Store",
+   "on": "https://estore.jp/press/20261228",
+   "os": "found",
+   "s": [
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2027-01-01",
+     "t": "Eストアーがショップサーブ含む全6サービスを停止、不正アクセスで情報流出の可能性",
+     "u": "https://cybersecurity-jp.com/news/121832"
+    }
+   ],
+   "t": "unauthorized_access",
+   "v": "webapp",
+   "x": "yes"
+  },
   {
    "d": "2026-12-31",
    "ls": "none_found",
@@ -114,14 +166,14 @@
    "ls": "none_found",
    "nn": [
     {
-     "d": "2026-12-30",
-     "t": "当社システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
-     "u": "https://www.release.tdnet.info/inbs/140120261230505055.pdf"
+     "d": "",
+     "t": "マツダ株式会社 公式発表",
+     "u": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf"
     }
    ],
    "o": "マツダ",
    "oe": "Mazda Motor Corporation",
-   "on": "https://www.release.tdnet.info/inbs/140120261230505055.pdf",
+   "on": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf",
    "os": "tdnet",
    "s": [
     {
@@ -129,6 +181,12 @@
      "p": "2026-12-30",
      "t": "当社システムへの不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
      "u": "https://www.release.tdnet.info/inbs/140120261230505055.pdf"
+    },
+    {
+     "h": "cybersecurity-jp.com",
+     "p": "2027-01-01",
+     "t": "マツダの認証システムに不正アクセスを受け従業員らの情報最大1万831件漏えいか",
+     "u": "https://cybersecurity-jp.com/news/121834"
     }
    ],
    "t": "unauthorized_access",
@@ -6677,11 +6735,6 @@
      "d": "",
      "t": "【お知らせ】エコ・アクション・ポイントにおける不正アクセス及び個人情報漏えいの可能性に関するご報告とお詫び",
      "u": "https://www.tm-erde.co.jp/2026/11/24/3533"
-    },
-    {
-     "d": "",
-     "t": "【お知らせ】エコ・アクション・ポイントサービス緊急停止のお知らせ",
-     "u": "https://www.tm-erde.co.jp/2026/11/16/3513"
     }
    ],
    "o": "ティーエムエルデ株式会社",
